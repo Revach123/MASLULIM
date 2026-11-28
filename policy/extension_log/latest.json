@@ -1,7 +1,7 @@
 {
  "extension_version": "2.53.0",
  "started": "2026-11-28T15:18:26.483Z",
- "updated": "2026-11-28T15:42:26.663Z",
+ "updated": "2026-11-28T15:45:26.659Z",
  "final": false,
  "stopped": false,
  "rules_from_github": true,
@@ -24,7 +24,7 @@
   "_note_returns": "returns_rx: קבצי מרכיבי תשואה לאתרי kind=returns (מוגדרים ב-extension_sites.json מ-returns_extension בהגדרות האתר); נשמרים ב-policy/inbox/<id>/returns/"
  },
  "total_sites": 22,
- "done_sites": 18,
+ "done_sites": 19,
  "new_docs": 0,
  "skipped_complete": [
   {
@@ -42,11 +42,11 @@
  ],
  "active": [
   {
-   "name": "החברה המנהלת של מינהל קרן ההשתלמות לפקידים עובדי המנהל והשירותים בע\"מ",
-   "page": "https://minhal.org/%d7%94%d7%a8%d7%9b%d7%91-%d7%a0%d7%9b%d7%a1%d7%99%d7%9d/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%9e%d7%99%d7%a0%d7%94%d7%9c-%d7%9e%d7%a0%d7%99%d7%95%d7%aa/",
-   "page_no": 5,
-   "pages": 8,
-   "step": "פותח אקורדיונים ואוסף קישורים"
+   "name": "החברה המנהלת של מינהל קרן ההשתלמות לפקידים עובדי המנהל והשירותים בע\"מ - מרכיבי תשואה",
+   "page": "https://minhal.org/%d7%a0%d7%9b%d7%a1%d7%99-%d7%94%d7%a7%d7%a8%d7%9f/%d7%94%d7%aa%d7%a4%d7%9c%d7%92%d7%95%d7%aa-%d7%90%d7%a4%d7%99%d7%a7%d7%99-%d7%94%d7%a9%d7%a7%d7%a2%d7%94/",
+   "page_no": 19,
+   "pages": 22,
+   "step": "בודק אם העמוד השתנה"
   }
  ],
  "sites": [
@@ -40148,6 +40148,315 @@
     "   ? אמנת-השירות-גמל-2026.pdf | לאמנת השירות לחצו כאן | ",
     "איילון חברה לביטוח: links=3 files=0 clicked=0 captured=0 selected=0",
     "איילון חברה לביטוח: links=93 files=0 clicked=0 captured=0 selected=0"
+   ],
+   "new_files": []
+  },
+  {
+   "legal_id": "520030990",
+   "name": "החברה המנהלת של מינהל קרן ההשתלמות לפקידים עובדי המנהל והשירותים בע\"מ",
+   "pages": [
+    {
+     "url": "https://minhal.org/הרכב-נכסים/",
+     "cache": "hit",
+     "links": 242,
+     "followed": [
+      "https://minhal.org/%d7%94%d7%a8%d7%9b%d7%91-%d7%a0%d7%9b%d7%a1%d7%99%d7%9d/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%9e%d7%99%d7%a0%d7%94%d7%9c-%d7%9b%d7%9c%d7%9c%d7%99/",
+      "https://minhal.org/%d7%94%d7%a8%d7%9b%d7%91-%d7%a0%d7%9b%d7%a1%d7%99%d7%9d/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%90%d7%a9%d7%a8%d7%90%d7%99-%d7%95%d7%90%d7%92%d7%97/",
+      "https://minhal.org/%d7%94%d7%a8%d7%9b%d7%91-%d7%a0%d7%9b%d7%a1%d7%99%d7%9d/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%9e%d7%99%d7%a0%d7%94%d7%9c-%d7%9e%d7%a0%d7%99%d7%95%d7%aa/",
+      "https://minhal.org/%d7%94%d7%a8%d7%9b%d7%91-%d7%a0%d7%9b%d7%a1%d7%99%d7%9d/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%9e%d7%99%d7%a0%d7%94%d7%9c-%d7%94%d7%9c%d7%9b%d7%94/",
+      "https://minhal.org/%d7%94%d7%a8%d7%9b%d7%91-%d7%a0%d7%9b%d7%a1%d7%99%d7%9d/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%a2%d7%95%d7%a7%d7%91-%d7%9e%d7%93%d7%93-500-ps/"
+     ],
+     "files": 1,
+     "clicked": 0,
+     "captured": 0,
+     "selected": [],
+     "unselected_files": [
+      {
+       "file": "https://minhal.org/wp-content/uploads/2026/08/מדיניות-פרטיות.pdf",
+       "text": "מדיניות פרטיות",
+       "ctx": ""
+      }
+     ]
+    },
+    {
+     "url": "https://minhal.org/הרכב-נכסים/מסלול-עוקב-מדד-500-ps/",
+     "cache": "hit",
+     "links": 242,
+     "followed": [],
+     "files": 1,
+     "clicked": 0,
+     "captured": 0,
+     "selected": [],
+     "unselected_files": [
+      {
+       "file": "https://minhal.org/wp-content/uploads/2026/08/מדיניות-פרטיות.pdf",
+       "text": "מדיניות פרטיות",
+       "ctx": ""
+      }
+     ]
+    },
+    {
+     "url": "https://minhal.org/%d7%94%d7%a8%d7%9b%d7%91-%d7%a0%d7%9b%d7%a1%d7%99%d7%9d/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%9e%d7%99%d7%a0%d7%94%d7%9c-%d7%9b%d7%9c%d7%9c%d7%99/",
+     "cache": "hit",
+     "links": 93,
+     "followed": [],
+     "files": 1,
+     "clicked": 0,
+     "captured": 0,
+     "selected": [],
+     "unselected_files": [
+      {
+       "file": "https://minhal.org/wp-content/uploads/2026/08/מדיניות-פרטיות.pdf",
+       "text": "מדיניות פרטיות",
+       "ctx": ""
+      }
+     ]
+    },
+    {
+     "url": "https://minhal.org/%d7%94%d7%a8%d7%9b%d7%91-%d7%a0%d7%9b%d7%a1%d7%99%d7%9d/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%90%d7%a9%d7%a8%d7%90%d7%99-%d7%95%d7%90%d7%92%d7%97/",
+     "cache": "sig-mismatch",
+     "links": 415,
+     "followed": [
+      "https://minhal.org/%d7%94%d7%a8%d7%9b%d7%91-%d7%a0%d7%9b%d7%a1%d7%99%d7%9d/"
+     ],
+     "files": 145,
+     "clicked": 0,
+     "captured": 0,
+     "selected": [
+      "https://minhal.org/wp-content/uploads/2026/02/mediniyut_zfuya_agah2026.xlsx.pdf",
+      "https://minhal.org/wp-content/uploads/2025/01/mediniyut_zfuya_agah2025xlsx.pdf",
+      "https://minhal.org/wp-content/uploads/2024/07/mediniyut_zfuya_agah2024.xlsx",
+      "https://minhal.org/wp-content/uploads/2024/07/mediniyut_zfuya_agah2024-1.xlsx",
+      "https://minhal.org/wp-content/uploads/2024/07/mediniyut_zfuya_agah2023-3.xlsx",
+      "https://minhal.org/wp-content/uploads/2024/07/mediniyut_zfuya_lelomenayot2023-2.xlsx",
+      "https://minhal.org/wp-content/uploads/2024/07/mediniyut_zfuya_agah22-1.xlsx",
+      "https://minhal.org/wp-content/uploads/2024/07/mediniyut_zfuya_agah2022.xlsx-1.xls",
+      "https://minhal.org/wp-content/uploads/2026/02/mediniyut_zfuya_agah2026.xlsx",
+      "https://minhal.org/wp-content/uploads/2025/08/mediniyut_zfuya_agah2025.xlsx",
+      "https://minhal.org/wp-content/uploads/2024/07/mediniyut_zfuya_agah2022.xlsx"
+     ],
+     "unselected_files": [
+      {
+       "file": "https://minhal.org/wp-content/uploads/2026/03/dohot_ozar_agh_mekutzar_0126.xls.xlsx",
+       "text": "דוח לאוצר 01.2026",
+       "ctx": "שנת 2026 דוח לאוצר 01.2026דוח לאוצר 02.2026דוח לאוצר 03.2026דוח לאוצר 04.2026דוח לאוצר 05.2026דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2026/04/dohot_ozar_agh_mekutzar_0226.xls.xlsx",
+       "text": "דוח לאוצר 02.2026",
+       "ctx": "שנת 2026 דוח לאוצר 01.2026דוח לאוצר 02.2026דוח לאוצר 03.2026דוח לאוצר 04.2026דוח לאוצר 05.2026דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2026/05/dohot_ozar_agh_mekutzar_0326.xls.xlsx",
+       "text": "דוח לאוצר 03.2026",
+       "ctx": "שנת 2026 דוח לאוצר 01.2026דוח לאוצר 02.2026דוח לאוצר 03.2026דוח לאוצר 04.2026דוח לאוצר 05.2026דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2026/06/dohot_ozar_agh_mekutzar_0426.xls.xlsx",
+       "text": "דוח לאוצר 04.2026",
+       "ctx": "שנת 2026 דוח לאוצר 01.2026דוח לאוצר 02.2026דוח לאוצר 03.2026דוח לאוצר 04.2026דוח לאוצר 05.2026דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2026/07/dohot_ozar_agh_mekutzar_0526.xls.xlsx",
+       "text": "דוח לאוצר 05.2026",
+       "ctx": "שנת 2026 דוח לאוצר 01.2026דוח לאוצר 02.2026דוח לאוצר 03.2026דוח לאוצר 04.2026דוח לאוצר 05.2026דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2026/08/dohot_ozar_agh_mekutzar_0626.xls.xlsx",
+       "text": "דוח לאוצר 06.2026",
+       "ctx": "שנת 2026 דוח לאוצר 01.2026דוח לאוצר 02.2026דוח לאוצר 03.2026דוח לאוצר 04.2026דוח לאוצר 05.2026דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2026/09/ממונה-ערכי-נכסים_20260730_v1_1385_6451.xlsx",
+       "text": "דוח לאוצר 07.2026",
+       "ctx": "שנת 2026 דוח לאוצר 01.2026דוח לאוצר 02.2026דוח לאוצר 03.2026דוח לאוצר 04.2026דוח לאוצר 05.2026דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2026/10/dohot_ozar_lelo_menayot_mekutzar_0826.xlsx",
+       "text": "דוח לאוצר 08.2026",
+       "ctx": "שנת 2026 דוח לאוצר 01.2026דוח לאוצר 02.2026דוח לאוצר 03.2026דוח לאוצר 04.2026דוח לאוצר 05.2026דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2026/10/dohot_ozar_agh_mekutzar_0926.xls.xlsx",
+       "text": "דוח לאוצר 09.2026",
+       "ctx": "שנת 2026 דוח לאוצר 01.2026דוח לאוצר 02.2026דוח לאוצר 03.2026דוח לאוצר 04.2026דוח לאוצר 05.2026דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2025/03/dohot_ozar_agh_mekutzar_0125.xls.xlsx",
+       "text": "דוח לאוצר 01.2025",
+       "ctx": "שנת 2025 דוח לאוצר 01.2025דוח לאוצר 02.2025דוח לאוצר 03.2025דוח לאוצר 04.2025דוח לאוצר 05.2025דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2025/03/ממונה-ערכי-נכסים_20250227_v1_1385_6451.xlsx",
+       "text": "דוח לאוצר 02.2025",
+       "ctx": "שנת 2025 דוח לאוצר 01.2025דוח לאוצר 02.2025דוח לאוצר 03.2025דוח לאוצר 04.2025דוח לאוצר 05.2025דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2025/05/ממונה-ערכי-נכסים_20250331_v1_1385_6451.xlsx",
+       "text": "דוח לאוצר 03.2025",
+       "ctx": "שנת 2025 דוח לאוצר 01.2025דוח לאוצר 02.2025דוח לאוצר 03.2025דוח לאוצר 04.2025דוח לאוצר 05.2025דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2025/06/dohot_ozar_agh_mekutzar_0425.xls.xlsx",
+       "text": "דוח לאוצר 04.2025",
+       "ctx": "שנת 2025 דוח לאוצר 01.2025דוח לאוצר 02.2025דוח לאוצר 03.2025דוח לאוצר 04.2025דוח לאוצר 05.2025דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2025/07/dohot_ozar_agh_mekutzar_0525.xls.xlsx",
+       "text": "דוח לאוצר 05.2025",
+       "ctx": "שנת 2025 דוח לאוצר 01.2025דוח לאוצר 02.2025דוח לאוצר 03.2025דוח לאוצר 04.2025דוח לאוצר 05.2025דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2025/08/ממונה-ערכי-נכסים_20250630_v1_1385_6451.xlsx",
+       "text": "דוח לאוצר 06.2025",
+       "ctx": "שנת 2025 דוח לאוצר 01.2025דוח לאוצר 02.2025דוח לאוצר 03.2025דוח לאוצר 04.2025דוח לאוצר 05.2025דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2025/09/ממונה-ערכי-נכסים_20250731_v1_1385_6451.xlsx",
+       "text": "דוח לאוצר 07.2025",
+       "ctx": "שנת 2025 דוח לאוצר 01.2025דוח לאוצר 02.2025דוח לאוצר 03.2025דוח לאוצר 04.2025דוח לאוצר 05.2025דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2025/10/dohot_ozar_agh_mekutzar_0825.xls.xlsx",
+       "text": "דוח לאוצר 08.2025",
+       "ctx": "שנת 2025 דוח לאוצר 01.2025דוח לאוצר 02.2025דוח לאוצר 03.2025דוח לאוצר 04.2025דוח לאוצר 05.2025דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2025/11/dohot_ozar_agh_mekutzar_0925.xls.xlsx",
+       "text": "דוח לאוצר 09.2025",
+       "ctx": "שנת 2025 דוח לאוצר 01.2025דוח לאוצר 02.2025דוח לאוצר 03.2025דוח לאוצר 04.2025דוח לאוצר 05.2025דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2025/11/dohot_ozar_agh_mekutzar_1025.xls.xlsx",
+       "text": "דוח לאוצר 10.2025",
+       "ctx": "שנת 2025 דוח לאוצר 01.2025דוח לאוצר 02.2025דוח לאוצר 03.2025דוח לאוצר 04.2025דוח לאוצר 05.2025דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2026/01/dohot_ozar_titanyum_mekutzar_1125.xls.xlsx",
+       "text": "דוח לאוצר 11.2025",
+       "ctx": "שנת 2025 דוח לאוצר 01.2025דוח לאוצר 02.2025דוח לאוצר 03.2025דוח לאוצר 04.2025דוח לאוצר 05.2025דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2026/02/dohot_ozar_agh_mekutzar_1225.xls.xlsx",
+       "text": "דוח לאוצר 12.2025",
+       "ctx": "שנת 2025 דוח לאוצר 01.2025דוח לאוצר 02.2025דוח לאוצר 03.2025דוח לאוצר 04.2025דוח לאוצר 05.2025דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2025/02/דוח-לאוצר-אגח-12.24.xlsx",
+       "text": "דוח לאוצר  12",
+       "ctx": "שנת 2024 דוח לאוצר 12.2024דוח לאוצר 11.2024דוח לאוצר 10.2024דוח לאוצר 09.2024דוח לאוצר 08.2024דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2024/12/dohot_ozar_agh_mekutzar_1124.xls-1.xlsx",
+       "text": ".2024",
+       "ctx": "שנת 2024 דוח לאוצר 12.2024דוח לאוצר 11.2024דוח לאוצר 10.2024דוח לאוצר 09.2024דוח לאוצר 08.2024דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2024/12/dohot_ozar_agh_mekutzar_1124.xls-1.xlsx",
+       "text": "דוח לאוצר  11",
+       "ctx": "שנת 2024 דוח לאוצר 12.2024דוח לאוצר 11.2024דוח לאוצר 10.2024דוח לאוצר 09.2024דוח לאוצר 08.2024דוח לא"
+      },
+      {
+       "file": "https://minhal.org/wp-content/uploads/2024/12/dohot_ozar_agh_mekutzar_1124.xls-1.xlsx",
+       "text": ".2024",
+       "ctx": "שנת 2024 דוח לאוצר 12.2024דוח לאוצר 11.2024דוח לאוצר 10.2024דוח לאוצר 09.2024דוח לאוצר 08.2024דוח לא"
+      }
+     ]
+    },
+    {
+     "url": "https://minhal.org/%d7%94%d7%a8%d7%9b%d7%91-%d7%a0%d7%9b%d7%a1%d7%99%d7%9d/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%9e%d7%99%d7%a0%d7%94%d7%9c-%d7%9e%d7%a0%d7%99%d7%95%d7%aa/",
+     "cache": "sig-mismatch",
+     "links": 0,
+     "followed": [],
+     "files": 0,
+     "clicked": 0,
+     "captured": 0,
+     "selected": [],
+     "unselected_files": []
+    },
+    {
+     "url": "https://minhal.org/%d7%94%d7%a8%d7%9b%d7%91-%d7%a0%d7%9b%d7%a1%d7%99%d7%9d/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%9e%d7%99%d7%a0%d7%94%d7%9c-%d7%94%d7%9c%d7%9b%d7%94/",
+     "cache": "hit",
+     "links": 93,
+     "followed": [],
+     "files": 1,
+     "clicked": 0,
+     "captured": 0,
+     "selected": [],
+     "unselected_files": [
+      {
+       "file": "https://minhal.org/wp-content/uploads/2026/08/מדיניות-פרטיות.pdf",
+       "text": "מדיניות פרטיות",
+       "ctx": ""
+      }
+     ]
+    },
+    {
+     "url": "https://minhal.org/%d7%94%d7%a8%d7%9b%d7%91-%d7%a0%d7%9b%d7%a1%d7%99%d7%9d/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%a2%d7%95%d7%a7%d7%91-%d7%9e%d7%93%d7%93-500-ps/",
+     "cache": "hit",
+     "links": 242,
+     "followed": [],
+     "files": 1,
+     "clicked": 0,
+     "captured": 0,
+     "selected": [],
+     "unselected_files": [
+      {
+       "file": "https://minhal.org/wp-content/uploads/2026/08/מדיניות-פרטיות.pdf",
+       "text": "מדיניות פרטיות",
+       "ctx": ""
+      }
+     ]
+    },
+    {
+     "url": "https://minhal.org/%d7%94%d7%a8%d7%9b%d7%91-%d7%a0%d7%9b%d7%a1%d7%99%d7%9d/",
+     "cache": "hit",
+     "links": 242,
+     "followed": [],
+     "files": 1,
+     "clicked": 0,
+     "captured": 0,
+     "selected": [],
+     "unselected_files": [
+      {
+       "file": "https://minhal.org/wp-content/uploads/2026/08/מדיניות-פרטיות.pdf",
+       "text": "מדיניות פרטיות",
+       "ctx": ""
+      }
+     ]
+    }
+   ],
+   "new_docs": 0,
+   "found": 151,
+   "selected": 11,
+   "had": 8,
+   "head_skip": 0,
+   "page_cache": 6,
+   "cache_hit": 6,
+   "cache_sig-mismatch": 2,
+   "old_skip": 8,
+   "mode": "map",
+   "errors": [
+    "mediniyut_zfuya_agah2026.xlsx -> 404",
+    "mediniyut_zfuya_agah2025.xlsx -> 404",
+    "mediniyut_zfuya_agah2022.xlsx -> 404"
+   ],
+   "diag": [
+    "החברה המנהלת של מי: wp-media 0 files",
+    "החברה המנהלת של מי: links=242 files=1 clicked=0 captured=0 selected=0",
+    "   ? מדיניות-פרטיות.pdf | מדיניות פרטיות | ",
+    "החברה המנהלת של מי: links=242 files=1 clicked=0 captured=0 selected=0",
+    "   ? מדיניות-פרטיות.pdf | מדיניות פרטיות | ",
+    "החברה המנהלת של מי: links=93 files=1 clicked=0 captured=0 selected=0",
+    "   ? מדיניות-פרטיות.pdf | מדיניות פרטיות | ",
+    "החברה המנהלת של מי: links=415 files=145 clicked=0 captured=0 selected=11",
+    "החברה המנהלת של מי: links=0 files=0 clicked=0 captured=0 selected=0",
+    "החברה המנהלת של מי: links=93 files=1 clicked=0 captured=0 selected=0",
+    "   ? מדיניות-פרטיות.pdf | מדיניות פרטיות | ",
+    "החברה המנהלת של מי: links=242 files=1 clicked=0 captured=0 selected=0",
+    "   ? מדיניות-פרטיות.pdf | מדיניות פרטיות | ",
+    "החברה המנהלת של מי: links=242 files=1 clicked=0 captured=0 selected=0",
+    "   ? מדיניות-פרטיות.pdf | מדיניות פרטיות | "
    ],
    "new_files": []
   }
