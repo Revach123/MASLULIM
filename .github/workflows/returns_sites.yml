@@ -77,7 +77,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: |
-          pip install -q requests beautifulsoup4 pdfplumber openpyxl python-docx xlrd playwright
+          pip install -q --prefer-binary requests beautifulsoup4 pdfplumber openpyxl python-docx xlrd playwright
           if [ "${{ needs.matrix.outputs.mode }}" != "parse" ]; then python -m playwright install --with-deps chromium >/dev/null; fi
       - name: Crawl
         if: needs.matrix.outputs.mode != 'parse'
