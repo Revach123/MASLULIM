@@ -1,7 +1,7 @@
 {
  "extension_version": "2.55.0",
  "started": "2026-11-29T09:08:08.710Z",
- "updated": "2026-11-29T09:30:04.744Z",
+ "updated": "2026-11-29T09:32:08.804Z",
  "final": false,
  "stopped": false,
  "rules_from_github": true,
@@ -112,7 +112,15 @@
    "last_ok": ""
   }
  ],
- "active": [],
+ "active": [
+  {
+   "name": "עגור חברה לניהול קופות גמל וקרנות השתלמות בע\"מ - מרכיבי תשואה",
+   "page": "https://kereni.co.il/%d7%93%d7%91%d7%a8%d7%99-%d7%99%d7%95%d7%a8-%d7%a7%d7%a8%d7%9f-%d7%94%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/",
+   "page_no": 2,
+   "pages": 6,
+   "step": "לוחץ על כפתורי הורדה"
+  }
+ ],
  "sites": [
   {
    "legal_id": "513910703",
