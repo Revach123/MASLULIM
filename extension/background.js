@@ -1,5 +1,7 @@
 import {
   REPORT_TYPE,
+  GUARANTEED_RETURN_REPORT_TYPE,
+  GUARANTEED_RETURN_SYSTEM_CODE,
   CMA_ORIGIN,
   CMA_PAGE,
   currentQuarter,
@@ -127,16 +129,31 @@ function stopKeepAlive() {
 
 // מושך רבעון עם ניסיונות חוזרים, כדי שגם אם הטאב עוד "מתחמם" - לחיצה אחת
 // תספיק. 403 אמיתי לא מנסים שוב.
-async function fetchQuarterResilient(year, quarter) {
+async function fetchReportsResilient(year, quarter, reportType) {
   let last;
   for (let attempt = 1; attempt <= 5; attempt++) {
-    const resp = await execInTab(pageFetchQuarter, [year, quarter, REPORT_TYPE]);
+    const resp = await execInTab(pageFetchQuarter, [year, quarter, reportType]);
     if (resp && !resp.__error) return resp;
     last = resp;
     if (resp && resp.status === 403) return resp; // חסימת WAF אמיתית - אין טעם לנסות שוב
     await sleep(1500 * attempt); // 1.5s, 3s, 4.5s, 6s
   }
   return last;
+}
+
+// דוחות הבטחת תשואה (71100187) נמשכים בבקשה נפרדת, כי ה-SystemName של
+// הפריטים הוא "פנסיה" בדיוק כמו הדוח הרגיל - מתייגים כל פריט ב-__sys כדי
+// שה-dedup ושם הקובץ יבדילו אותם (ca) מהדוח הרגיל של אותה חברה/רבעון.
+// כישלון במשיכה הזו לא עוצר את הריצה הראשית - רק מדלגים על הרבעון הזה.
+async function fetchQuarterResilient(year, quarter) {
+  const main = await fetchReportsResilient(year, quarter, REPORT_TYPE);
+  if (!main || main.__error) return main;
+  const gr = await fetchReportsResilient(year, quarter, GUARANTEED_RETURN_REPORT_TYPE);
+  const items = main.items || [];
+  if (gr && !gr.__error) {
+    for (const it of gr.items || []) items.push({ ...it, __sys: GUARANTEED_RETURN_SYSTEM_CODE });
+  }
+  return { items };
 }
 
 // הפונקציות הבאות מוזרקות ורצות בתוך הדף עצמו:
@@ -292,7 +309,7 @@ async function collectAndCommit(mode) {
 
       const items = latestPerCompanyInQuarter(resp.items || []);
       const qKey = `${year}Q${quarter}`;
-      submittedByQ[qKey] = new Set(items.map((it) => `${it.LegalId}_${it.SystemName}`));
+      submittedByQ[qKey] = new Set(items.map((it) => `${it.LegalId}_${it.__sys || it.SystemName}`));
       orderedQ.push(qKey);
       quarterItems[qKey] = items;
       await updateDashboard(manifest, submittedByQ, orderedQ); // בונה את הדשבורד תוך כדי הסריקה
