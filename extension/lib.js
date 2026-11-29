@@ -3,7 +3,8 @@
 // ה-bookmarklet - זה מה שעובר את חסימת ה-WAF.
 
 export const SYSTEM_CODE = { "ביטוח": "in", "גמל": "gm", "פנסיה": "pn" };
-export const REPORT_TYPE = "71100184,71100185,71100190";
+// 71100187 = נכס בודד PUBLIC אפיק השקעה מובטח תשואה (דוחות הבטחת תשואה)
+export const REPORT_TYPE = "71100184,71100185,71100187,71100190";
 export const CMA_ORIGIN = "https://cmainfo.cma.gov.il";
 export const CMA_PAGE = "https://cmainfo.cma.gov.il/publicreports";
 

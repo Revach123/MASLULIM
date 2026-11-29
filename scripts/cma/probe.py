@@ -18,7 +18,7 @@ import requests
 ORIGIN = "https://cmainfo.cma.gov.il"
 PAGE = f"{ORIGIN}/publicreports"
 API = f"{ORIGIN}/api/PublicReporting/GetPublicReports"
-REPORT_TYPE = "71100184,71100185,71100190"
+REPORT_TYPE = "71100184,71100185,71100187,71100190"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36")
 OUT = Path("probe_out")
