@@ -39,6 +39,27 @@ extension/      קוד התוסף
    - GitHub Token (Fine-grained PAT, ראה למטה)
 4. לחץ "שמור ובדוק חיבור" - צריך להופיע ✓.
 
+### עדכון אוטומטי של התוסף (מומלץ)
+
+במקום לשכפל את כל הריפו (אלפי קבצי דוחות, pull איטי), מריצים פעם אחת מתוך שכפול קיים:
+
+```
+powershell -ExecutionPolicy Bypass -File scripts\extension_setup.ps1
+```
+
+הסקריפט יוצר ב-`%LOCALAPPDATA%\MASLULIM-extension` שכפול קל שמכיל רק את `extension/`,
+ומשימה מתוזמנת שמעדכנת אותו מ-GitHub בכל כניסה למחשב ופעם בשעה. אחרי שינוי קוד,
+התוסף מזהה תוך כ-5 דקות את הגרסה החדשה בדיסק וטוען את עצמו מחדש.
+בפעם הראשונה: להסיר ב-`chrome://extensions` את העותק הישן, לטעון את
+`%LOCALAPPDATA%\MASLULIM-extension\extension`, ולהזין שוב את הטוקן (תיקייה חדשה =
+מזהה תוסף חדש, וההגדרות לא עוברות).
+
+### סוגי הדוחות
+
+רשימת סוגי הדוחות שנמשכים נמצאת ב-[`cma/report_sources.json`](cma/report_sources.json)
+ונקראת מחדש בכל ריצה, כך ששינוי בה לא דורש עדכון של התוסף. דוחות הבטחת תשואה
+(פנסיה מקיפה) נשמרים בקוד `ca`: `{LegalId}_ca_{QQ}{YY}.xlsx`.
+
 ### הפקת טוקן GitHub
 
 GitHub → Settings → Developer settings → Fine-grained personal access tokens
