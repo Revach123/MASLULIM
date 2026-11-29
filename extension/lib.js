@@ -3,8 +3,13 @@
 // ה-bookmarklet - זה מה שעובר את חסימת ה-WAF.
 
 export const SYSTEM_CODE = { "ביטוח": "in", "גמל": "gm", "פנסיה": "pn" };
-// 71100187 = נכס בודד PUBLIC אפיק השקעה מובטח תשואה (דוחות הבטחת תשואה)
-export const REPORT_TYPE = "71100184,71100185,71100187,71100190";
+export const REPORT_TYPE = "71100184,71100185,71100190";
+// 71100187 = נכס בודד PUBLIC אפיק השקעה מובטח תשואה - רק חברות פנסיה מקיפה
+// (כ-9 חברות), קובץ אחד לרבעון. נמשך בנפרד מהרשימה הראשית כי ה-SystemName
+// של הפריטים הוא "פנסיה" כמו הדוח הרגיל - בלי קוד ייעודי הוא היה מתבלבל
+// (ב-dedup וגם בשם הקובץ) עם הדוח הרגיל של אותה חברה/רבעון.
+export const GUARANTEED_RETURN_REPORT_TYPE = "71100187";
+export const GUARANTEED_RETURN_SYSTEM_CODE = "ca";
 export const CMA_ORIGIN = "https://cmainfo.cma.gov.il";
 export const CMA_PAGE = "https://cmainfo.cma.gov.il/publicreports";
 
@@ -30,7 +35,7 @@ export function recentQuarters(count) {
 export function latestPerCompanyInQuarter(items) {
   const byKey = {};
   for (const item of items) {
-    const key = `${item.LegalId}_${item.SystemName}`;
+    const key = `${item.LegalId}_${item.__sys || item.SystemName}`;
     const existing = byKey[key];
     if (!existing || new Date(item.StatusDate || 0) > new Date(existing.StatusDate || 0)) {
       byKey[key] = item;
@@ -52,7 +57,7 @@ export function yearCode(periodDesc) {
 
 // שם קובץ זהה בדיוק ל-bookmarklet הישן: {LegalId}_{sys}_{QQ}{YY}
 export function buildBaseFilename(item) {
-  const sys = SYSTEM_CODE[item.SystemName] || item.SystemName || "xx";
+  const sys = item.__sys || SYSTEM_CODE[item.SystemName] || item.SystemName || "xx";
   const period = item.ReportPeriodDesc || "";
   return `${item.LegalId || item.DocumentId}_${sys}_${quarterCode(period)}${yearCode(period)}`;
 }
