@@ -1,7 +1,8 @@
 import {
-  REPORT_TYPE,
-  GUARANTEED_RETURN_REPORT_TYPE,
-  GUARANTEED_RETURN_SYSTEM_CODE,
+  REPORT_SOURCES_PATH,
+  DEFAULT_REPORT_SOURCES,
+  parseReportSources,
+  base64ToUtf8,
   CMA_ORIGIN,
   CMA_PAGE,
   currentQuarter,
@@ -141,19 +142,33 @@ async function fetchReportsResilient(year, quarter, reportType) {
   return last;
 }
 
-// דוחות הבטחת תשואה (71100187) נמשכים בבקשה נפרדת, כי ה-SystemName של
-// הפריטים הוא "פנסיה" בדיוק כמו הדוח הרגיל - מתייגים כל פריט ב-__sys כדי
-// שה-dedup ושם הקובץ יבדילו אותם (ca) מהדוח הרגיל של אותה חברה/רבעון.
-// כישלון במשיכה הזו לא עוצר את הריצה הראשית - רק מדלגים על הרבעון הזה.
-async function fetchQuarterResilient(year, quarter) {
-  const main = await fetchReportsResilient(year, quarter, REPORT_TYPE);
-  if (!main || main.__error) return main;
-  const gr = await fetchReportsResilient(year, quarter, GUARANTEED_RETURN_REPORT_TYPE);
-  const items = main.items || [];
-  if (gr && !gr.__error) {
-    for (const it of gr.items || []) items.push({ ...it, __sys: GUARANTEED_RETURN_SYSTEM_CODE });
+// כל מקור בבקשה נפרדת. המקור הראשון הוא הראשי: שגיאה בו מוחזרת כמו קודם (זיהוי
+// חסימה). כישלון במקור משני רק מדלג עליו ברבעון הזה. פריטים ממקור עם sys מתויגים
+// ב-__sys כדי שה-dedup ושם הקובץ יבדילו אותם מהדוח הרגיל של אותה חברה/רבעון.
+async function fetchQuarterResilient(year, quarter, sources) {
+  const items = [];
+  for (let i = 0; i < sources.length; i++) {
+    const src = sources[i];
+    const resp = await fetchReportsResilient(year, quarter, src.reportType);
+    if (!resp || resp.__error) {
+      if (i === 0) return resp;
+      continue;
+    }
+    for (const it of resp.items || []) items.push(src.sys ? { ...it, __sys: src.sys } : it);
   }
   return { items };
+}
+
+async function loadReportSources(cfg, branch) {
+  try {
+    const b64 = await getFileBase64(cfg.token, cfg.owner, cfg.repo, branch, REPORT_SOURCES_PATH);
+    const parsed = parseReportSources(JSON.parse(base64ToUtf8(b64)));
+    if (parsed) return parsed;
+    notify("קובץ סוגי הדוחות לא תקין", `${REPORT_SOURCES_PATH} - משתמש ברשימת ברירת המחדל שבתוסף.`);
+  } catch (e) {
+    console.warn("report sources load failed - using defaults", e);
+  }
+  return DEFAULT_REPORT_SOURCES;
 }
 
 // הפונקציות הבאות מוזרקות ורצות בתוך הדף עצמו:
@@ -258,6 +273,7 @@ async function collectAndCommit(mode) {
   try {
     const manifest = await readManifest(cfg.token, cfg.owner, cfg.repo, branch);
     if (!manifest.documents) manifest.documents = {};
+    const sources = await loadReportSources(cfg, branch);
 
     const quarters = mode === "backfill" ? buildBackfillQuarters() : recentQuarters(INCREMENTAL_QUARTERS);
 
@@ -294,7 +310,7 @@ async function collectAndCommit(mode) {
     for (const { year, quarter } of quarters) {
       if (stopRequested) break;
       await setStatus({ progress: `סורק את הרשימה: ${year}Q${quarter}...` });
-      const resp = await fetchQuarterResilient(year, quarter);
+      const resp = await fetchQuarterResilient(year, quarter, sources);
       if (!resp || resp.__error) {
         const status = resp?.status;
         if (status === 403 || (firstQuarter && resp?.nonJson)) {

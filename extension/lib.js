@@ -3,13 +3,33 @@
 // ה-bookmarklet - זה מה שעובר את חסימת ה-WAF.
 
 export const SYSTEM_CODE = { "ביטוח": "in", "גמל": "gm", "פנסיה": "pn" };
-export const REPORT_TYPE = "71100184,71100185,71100190";
-// 71100187 = נכס בודד PUBLIC אפיק השקעה מובטח תשואה - רק חברות פנסיה מקיפה
-// (כ-9 חברות), קובץ אחד לרבעון. נמשך בנפרד מהרשימה הראשית כי ה-SystemName
-// של הפריטים הוא "פנסיה" כמו הדוח הרגיל - בלי קוד ייעודי הוא היה מתבלבל
-// (ב-dedup וגם בשם הקובץ) עם הדוח הרגיל של אותה חברה/רבעון.
-export const GUARANTEED_RETURN_REPORT_TYPE = "71100187";
-export const GUARANTEED_RETURN_SYSTEM_CODE = "ca";
+
+// סוגי הדוחות נקראים בכל ריצה מ-REPORT_SOURCES_PATH ב-GitHub (שינוי שם לא דורש
+// עדכון תוסף). הרשימה כאן היא גיבוי בלבד - אם הקובץ חסר או לא תקין.
+// כל מקור נמשך בבקשה נפרדת; sys דורס את הקוד שנגזר מ-SystemName (בשם הקובץ
+// וב-dedup) - נחוץ ל-71100187, שהפריטים שלו מסומנים "פנסיה" כמו הדוח הרגיל.
+export const REPORT_SOURCES_PATH = "cma/report_sources.json";
+export const DEFAULT_REPORT_SOURCES = [
+  { name: "נכס בודד - ביטוח/גמל/פנסיה", reportType: "71100184,71100185,71100190" },
+  { name: "הבטחת תשואה - פנסיה מקיפה", reportType: "71100187", sys: "ca" },
+];
+
+// מחזיר רשימת מקורות תקינה, או null אם המבנה לא תקין. sys עובר לשם קובץ ולכן מוגבל.
+export function parseReportSources(json) {
+  const list = json && json.sources;
+  if (!Array.isArray(list) || list.length === 0) return null;
+  const out = [];
+  for (const s of list) {
+    if (!s || typeof s.reportType !== "string" || !/^\d+(,\d+)*$/.test(s.reportType)) return null;
+    if (s.sys !== undefined && (typeof s.sys !== "string" || !/^[a-z0-9]{1,8}$/.test(s.sys))) return null;
+    out.push({ name: typeof s.name === "string" ? s.name : s.reportType, reportType: s.reportType, ...(s.sys ? { sys: s.sys } : {}) });
+  }
+  return out;
+}
+
+export function base64ToUtf8(b64) {
+  return new TextDecoder().decode(Uint8Array.from(atob(b64), (c) => c.charCodeAt(0)));
+}
 export const CMA_ORIGIN = "https://cmainfo.cma.gov.il";
 export const CMA_PAGE = "https://cmainfo.cma.gov.il/publicreports";
 
