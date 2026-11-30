@@ -202,17 +202,47 @@ function pageFetchQuarter(year, quarter, reportType) {
 }
 
 function pageDownloadDoc(documentId, ext) {
+  // פותח zip עם קובץ בודד (כמו ה-bookmarklet); xlsx אמיתי הוא גם zip ולכן מזוהה לפי שמות הקבצים הפנימיים.
+  const unz = async (buf) => {
+    const dv = new DataView(buf), u8 = new Uint8Array(buf);
+    let e = u8.length - 22;
+    while (e >= 0 && dv.getUint32(e, true) !== 0x06054b50) e--;
+    if (e < 0) return null;
+    const cd = dv.getUint32(e + 16, true);
+    if (dv.getUint32(cd, true) !== 0x02014b50) return null;
+    const method = dv.getUint16(cd + 10, true), csize = dv.getUint32(cd + 20, true), nlen = dv.getUint16(cd + 28, true), lh = dv.getUint32(cd + 42, true);
+    const name = new TextDecoder().decode(u8.subarray(cd + 46, cd + 46 + nlen));
+    const start = lh + 30 + dv.getUint16(lh + 26, true) + dv.getUint16(lh + 28, true);
+    const data = u8.subarray(start, start + csize);
+    if (method === 0) return { name, bytes: data };
+    if (method === 8) {
+      const out = await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream("deflate-raw"))).arrayBuffer();
+      return { name, bytes: new Uint8Array(out) };
+    }
+    return null;
+  };
   return fetch(`/api/PublicReporting/downloadFiles?IdDoc=${documentId}&extention=${ext}`, {
     credentials: "include",
   })
     .then(async (r) => {
       if (!r.ok) return { __error: true, status: r.status };
-      const buf = await r.arrayBuffer();
+      let buf = await r.arrayBuffer();
+      let outExt = String(ext || "xlsx").toLowerCase();
+      const head = new Uint8Array(buf, 0, 2);
+      if (head[0] === 80 && head[1] === 75) {
+        const z = await unz(buf);
+        if (z && !/^(\[Content_Types\]|_rels\/|xl\/|docProps\/)/.test(z.name)) {
+          buf = z.bytes.buffer.slice(z.bytes.byteOffset, z.bytes.byteOffset + z.bytes.byteLength);
+          outExt = z.name.split(".").pop().toLowerCase();
+        } else if (outExt === "zip") {
+          outExt = "xlsx"; // zip שהוא בעצם חוברת xlsx
+        }
+      }
       const bytes = new Uint8Array(buf);
       let binary = "";
       const chunk = 0x8000;
       for (let i = 0; i < bytes.length; i += chunk) binary += String.fromCharCode.apply(null, bytes.subarray(i, i + chunk));
-      return { base64: btoa(binary) };
+      return { base64: btoa(binary), ext: outExt };
     })
     .catch((e) => ({ __error: true, message: String(e) }));
 }
@@ -277,7 +307,7 @@ async function collectAndCommit(mode) {
 
     const quarters = mode === "backfill" ? buildBackfillQuarters() : recentQuarters(INCREMENTAL_QUARTERS);
 
-    let downloaded = 0, failed = 0, emptyStreak = 0, batch = [];
+    let downloaded = 0, failed = 0, skippedExt = 0, emptyStreak = 0, batch = [];
     const newNames = [];
     // איסוף רשימת החברות שהגישו בכל רבעון, לחישוב הדשבורד
     const submittedByQ = {}; // "YYYYQn" -> Set(LegalId_System)
@@ -348,20 +378,28 @@ async function collectAndCommit(mode) {
         if (stopRequested) break;
         if (!item.DocumentId) continue;
         const key = String(item.DocumentId);
-        if (manifest.documents[key]) continue;
+        // קובץ שנשמר בעבר כ-zip יימשך שוב וימיר ל-xlsx.
+        if (manifest.documents[key] && !/\.zip$/i.test(manifest.documents[key].path)) continue;
 
-        const ext = item.fileExt || "xlsx";
+        // רק קבצי אקסל. כל סיומת אחרת (zip, pdf, ...) מדולגת ולא נשמרת.
+        const reqExt = String(item.fileExt || "xlsx").toLowerCase().replace(/^\./, "");
         const base = buildBaseFilename(item);
-        let path = `reports/${year}Q${quarter}/${base}.${ext}`;
-        if (Object.values(manifest.documents).some((d) => d.path === path)) {
-          path = `reports/${year}Q${quarter}/${base}_${key}.${ext}`;
-        }
+        // הדוח העדכני ביותר גובר: דוחות קודמים של אותה חברה/סוג/רבעון יוצאים מה-manifest,
+        // והחדש נשמר תחת אותו שם (דורס, בלי סיומת DocumentId).
+        const dir = `reports/${year}Q${quarter}/`;
+        const superseded = Object.entries(manifest.documents).filter(([, d]) => d.path.startsWith(dir + base + ".") || d.path.startsWith(dir + base + "_"));
+        if (superseded.some(([, d]) => new Date(d.StatusDate || 0) > new Date(item.StatusDate || 0))) continue;
 
         await setStatus({ progress: `מוריד ${year}Q${quarter}: ${item.ParentCorpName || key}` });
-        const dl = await execInTab(pageDownloadDoc, [item.DocumentId, ext]);
+        const dl = await execInTab(pageDownloadDoc, [item.DocumentId, reqExt]);
+        const ext = dl && dl.ext;
         if (!dl || dl.__error || !dl.base64) {
           failed++;
+        } else if (ext !== "xlsx" && ext !== "xls") {
+          skippedExt++; // לא אקסל (גם אחרי פתיחת zip) - מדולג
         } else {
+          const path = `reports/${year}Q${quarter}/${base}.${ext}`;
+          for (const [k] of superseded) delete manifest.documents[k];
           batch.push({ path, base64: dl.base64 });
           await saveLocal(dl.base64, path.split("/").pop()); // עותק מקומי שטוח
           manifest.documents[key] = {
