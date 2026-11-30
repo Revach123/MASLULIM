@@ -1,7 +1,7 @@
 {
  "legal_id": "520024647",
  "company": "כלל חברה לביטוח בע\"מ",
- "run": "2026-11-14T12:52:59+00:00",
+ "run": "2026-11-30T18:25:39+00:00",
  "errors": [],
  "seeds": {
   "config": 1,
@@ -24,11 +24,11 @@
   ],
   "urls": []
  },
- "pages": 11,
+ "pages": 12,
  "pages_failed": [],
- "candidates": 23,
- "docs": 23,
- "new_docs": 0,
- "index_size": 41,
- "seconds": 1150
+ "candidates": 26,
+ "docs": 26,
+ "new_docs": 1,
+ "index_size": 42,
+ "seconds": 1204
 }
