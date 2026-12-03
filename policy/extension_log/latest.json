@@ -1,7 +1,7 @@
 {
  "extension_version": "2.55.0",
- "started": "2026-12-03T18:04:07.924Z",
- "updated": "2026-12-03T18:22:19.355Z",
+ "started": "2026-12-03T19:04:07.724Z",
+ "updated": "2026-12-03T19:07:08.043Z",
  "final": false,
  "stopped": false,
  "rules_from_github": true,
@@ -115,10 +115,10 @@
  "active": [
   {
    "name": "עגור חברה לניהול קופות גמל וקרנות השתלמות בע\"מ - מרכיבי תשואה",
-   "page": "https://kereni.co.il/%d7%aa%d7%a9%d7%95%d7%90%d7%94-%d7%a2%d7%9c-%d7%9e%d7%a8%d7%9b%d7%99%d7%91%d7%99%d7%94-%d7%93%d7%9e%d7%99-%d7%a0%d7%99%d7%94%d7%95%d7%9c-%d7%95%d7%94%d7%95%d7%a6%d7%90%d7%95%d7%aa-%d7%99%d7%a9%d7%99/",
-   "page_no": 6,
+   "page": "https://kereni.co.il/%d7%93%d7%91%d7%a8%d7%99-%d7%99%d7%95%d7%a8-%d7%a7%d7%a8%d7%9f-%d7%94%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/",
+   "page_no": 2,
    "pages": 6,
-   "step": "מוריד קובץ 61/108"
+   "step": "פותח אקורדיונים ואוסף קישורים"
   }
  ],
  "sites": [
@@ -1902,8 +1902,8 @@
     },
     {
      "url": "https://www.ayalon-ins.co.il/investor",
-     "cache": "expired",
-     "links": 413,
+     "cache": "hit",
+     "links": 96,
      "followed": [],
      "files": 4,
      "clicked": 0,
@@ -1934,8 +1934,8 @@
     },
     {
      "url": "https://www.ayalon-ins.co.il/about-us/investor-relations-english/",
-     "cache": "expired",
-     "links": 433,
+     "cache": "hit",
+     "links": 114,
      "followed": [],
      "files": 21,
      "clicked": 0,
@@ -2051,8 +2051,8 @@
     },
     {
      "url": "https://www.ayalon-ins.co.il/about-us/about-ayalon/investments/",
-     "cache": "expired",
-     "links": 403,
+     "cache": "hit",
+     "links": 93,
      "followed": [],
      "files": 1,
      "clicked": 0,
@@ -2068,8 +2068,8 @@
     },
     {
      "url": "https://www.ayalon-ins.co.il/financial",
-     "cache": "expired",
-     "links": 402,
+     "cache": "hit",
+     "links": 91,
      "followed": [],
      "files": 0,
      "clicked": 0,
@@ -2079,8 +2079,8 @@
     },
     {
      "url": "https://www.ayalon-ins.co.il/investments-provident",
-     "cache": "expired",
-     "links": 404,
+     "cache": "hit",
+     "links": 94,
      "followed": [],
      "files": 1,
      "clicked": 0,
@@ -2096,8 +2096,8 @@
     },
     {
      "url": "https://www.ayalon-ins.co.il/investment-structure",
-     "cache": "expired",
-     "links": 402,
+     "cache": "hit",
+     "links": 92,
      "followed": [],
      "files": 0,
      "clicked": 0,
@@ -2107,8 +2107,8 @@
     },
     {
      "url": "https://www.ayalon-ins.co.il/investments-directorate",
-     "cache": "expired",
-     "links": 402,
+     "cache": "hit",
+     "links": 92,
      "followed": [],
      "files": 0,
      "clicked": 0,
@@ -2118,8 +2118,8 @@
     },
     {
      "url": "https://www.ayalon-ins.co.il/investment-committees",
-     "cache": "expired",
-     "links": 402,
+     "cache": "hit",
+     "links": 92,
      "followed": [],
      "files": 0,
      "clicked": 0,
@@ -2133,9 +2133,8 @@
    "selected": 0,
    "had": 0,
    "head_skip": 0,
-   "page_cache": 21,
-   "cache_hit": 21,
-   "cache_expired": 8,
+   "page_cache": 29,
+   "cache_hit": 29,
    "errors": [],
    "diag": [
     "איילון קופות גמל ב: links=103 files=8 clicked=0 captured=0 selected=0",
@@ -2202,26 +2201,26 @@
     "   ? הצהרת-מדיניות-השקעה-איילון-השתלמות-2026-סופי.xlsx | הצהרת מדיניות השקעה איילון קרן השתלמות | ",
     "איילון קופות גמל ב: links=92 files=0 clicked=0 captured=0 selected=0",
     "איילון קופות גמל ב: links=88 files=0 clicked=0 captured=0 selected=0",
-    "איילון קופות גמל ב: links=413 files=4 clicked=0 captured=0 selected=0",
+    "איילון קופות גמל ב: links=96 files=4 clicked=0 captured=0 selected=0",
     "   ? מצגת-משקיעים-רבעון-1-2026.pdf | מצגת משקיעים רבעון 1 2026 | ",
     "   ? investors_q2_2026.pdf | מצגת משקיעים רבעון 2 2026 | ",
     "   ? investors-q3-2026.pdf | מצגת משקיעים רבעון 3 2026 | ",
     "   ? ayalon_mashkim_q4_2025.pdf | מצגת משקיעים - סיכום תוצאות כספיות רבעון | ",
-    "איילון קופות גמל ב: links=433 files=21 clicked=0 captured=0 selected=0",
+    "איילון קופות גמל ב: links=114 files=21 clicked=0 captured=0 selected=0",
     "   ? מצגת-משקיעים-באנגלית.pdf | Summary of Financial Results l Q1 2026 - | ",
     "   ? mashkim_q2_2026.pdf | Summary of Financial Results l Q2 2026 - | ",
     "   ? קשרי-משקיעים-en.pdf | Summary of Financial Results l Q3 2026 - | ",
     "   ? en_q3-2025.pdf | summary of the financial results Q3 2025 | ",
     "   ? q2_agu_2025_en.pdf | Summary of Financial Results l Q2 2025 - | ",
     "   ? ayalon_insurance_compony_investory_q12025_en.pdf | Summary of Financial Results l Q1 2025 - | ",
-    "איילון קופות גמל ב: links=403 files=1 clicked=0 captured=0 selected=0",
+    "איילון קופות גמל ב: links=93 files=1 clicked=0 captured=0 selected=0",
     "   ? amitim_03_2026.pdf | עקרונות נוהל העברת זכויות עמיתים שלא במז | ",
-    "איילון קופות גמל ב: links=402 files=0 clicked=0 captured=0 selected=0",
-    "איילון קופות גמל ב: links=404 files=1 clicked=0 captured=0 selected=0",
+    "איילון קופות גמל ב: links=91 files=0 clicked=0 captured=0 selected=0",
+    "איילון קופות גמל ב: links=94 files=1 clicked=0 captured=0 selected=0",
     "   ? amitim_03_2026.pdf | עקרונות נוהל העברת זכויות עמיתים שלא במז | ",
-    "איילון קופות גמל ב: links=402 files=0 clicked=0 captured=0 selected=0",
-    "איילון קופות גמל ב: links=402 files=0 clicked=0 captured=0 selected=0",
-    "איילון קופות גמל ב: links=402 files=0 clicked=0 captured=0 selected=0"
+    "איילון קופות גמל ב: links=92 files=0 clicked=0 captured=0 selected=0",
+    "איילון קופות גמל ב: links=92 files=0 clicked=0 captured=0 selected=0",
+    "איילון קופות גמל ב: links=92 files=0 clicked=0 captured=0 selected=0"
    ],
    "new_files": []
   },
