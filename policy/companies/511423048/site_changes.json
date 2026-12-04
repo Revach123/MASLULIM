@@ -1,12 +1,21 @@
 [
  {
-  "kind": "page_changed",
-  "page": "https://www.harel-group.co.il/about/harel-group/harel-pensia-gemel/atidit",
-  "text": "טקסט העמוד השתנה (אותם קישורים)",
-  "href": "https://www.harel-group.co.il/about/harel-group/harel-pensia-gemel/atidit",
+  "kind": "new_item",
+  "page": "https://www.harel-group.co.il/long-term-savings/pension/funds/atidit",
+  "text": "רשימת נכסים נכון לתאריך 30.09.2026",
+  "href": "https://media.harel-group.co.il/media/bjmhmzqf/511423048_pn_p_0326.xlsx",
   "legal_id": "511423048",
   "company": "לעתיד חברה לניהול קרנות פנסיה בע\"מ",
-  "detected": "2026-12-03T03:46:26+00:00"
+  "detected": "2026-12-04T05:28:33+00:00"
+ },
+ {
+  "kind": "new_item",
+  "page": "https://www.harel-group.co.il/about/harel-group/harel-pensia-gemel/atidit",
+  "text": "(html)",
+  "href": "https://media.harel-group.co.il/media/bjmhmzqf/511423048_pn_p_0326.xlsx",
+  "legal_id": "511423048",
+  "company": "לעתיד חברה לניהול קרנות פנסיה בע\"מ",
+  "detected": "2026-12-04T05:28:33+00:00"
  },
  {
   "kind": "page_changed",
@@ -15,6 +24,6 @@
   "href": "https://www.harel-group.co.il/about/harel-group/harel-pensia-gemel/gemel-pensia/investment-policy",
   "legal_id": "511423048",
   "company": "לעתיד חברה לניהול קרנות פנסיה בע\"מ",
-  "detected": "2026-12-03T03:46:26+00:00"
+  "detected": "2026-12-04T05:28:33+00:00"
  }
 ]
