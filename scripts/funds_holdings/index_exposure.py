@@ -449,6 +449,22 @@ def _swap_index(row, full_names: dict[str, str] | None = None) -> tuple[str, str
     return f"basket:{country}", f"סל מניות - {country}" if country else "סל מניות"
 
 
+# קוד חוזה עתידי בסוף שם ("12/2026 JPM TPZ6 התחייבות", "ESZ6"): שורש + אות חודש + ספרת שנה
+_FUT_CODE = re.compile(r"\b([A-Z]{1,3})[FGHJKMNQUVXZ]\d{1,2}\b")
+
+
+def _futures_index(d: dict) -> tuple[str, str]:
+    """מדד של חוזה עתידי: שורש החוזה שזוהה; בלעדיו - הקוד שבשם השורה (TPZ6 -> TOPIX, ESZ6 -> S&P 500,
+    VGZ6 -> יורוסטוקס 50), כדי שחוזה על מדד לא יישאר "מדד" בשם השורה; אחרת - שם השורה."""
+    root = d["root"]
+    name = d["row"].get(NAME_COL)
+    if root not in CONTRACT_SPECS:
+        m = _FUT_CODE.search(str(name or "").upper())
+        if m and m.group(1) in CONTRACT_SPECS:
+            root = m.group(1)
+    return classify_index(root) if root in CONTRACT_SPECS else classify_index(name)
+
+
 def build_index_exposure(source: list[dict], funds: list[dict], funds_ref: list[dict],
                          isin_fractions: dict[str, dict[str, float]], resolve_online: bool = False,
                          trace: dict | None = None, fund_exposure: dict[str, float] | None = None,
@@ -516,8 +532,7 @@ def build_index_exposure(source: list[dict], funds: list[dict], funds_ref: list[
     # 3. חוזים עתידיים - אותה חשיפה לשורה כמו ב-derivatives_exposure
     fut_detail: list[dict] = []
     fut_eq = _futures_exposure(source, totals, fut_detail)[1]
-    _add_derivative(acc, fut_detail, fut_eq, "futures",
-                    lambda d: classify_index(d["root"]) if d["root"] in CONTRACT_SPECS else classify_index(d["row"].get(NAME_COL)))
+    _add_derivative(acc, fut_detail, fut_eq, "futures", _futures_index)
 
     # 4. עסקאות החלף - רק "סוג הנכס" = מניות (כמו validate_equity_exposure)
     swap_detail: list[dict] = []
