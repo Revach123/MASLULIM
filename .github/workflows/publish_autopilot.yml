@@ -12,6 +12,8 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -30,6 +32,14 @@ jobs:
           REVACH_MATCH_KEY: ${{ secrets.REVACH_MATCH_KEY }}
           PAT: ${{ secrets.PAT }}
         run: python -m scripts.funds_holdings.main --reports-dir reports --out-dir out
+      - name: Dump Clal data for inspection
+        continue-on-error: true
+        run: |
+          python -m scripts.funds_holdings.dump_company --out-dir out --company כלל --track 1534
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add debug
+          git diff --cached --quiet || (git commit -m "debug: Clal exposure data from latest build" && git push)
       - name: Build D1 SQL
         run: python -m scripts.funds_holdings.build_d1 --out-dir out
       - name: Verify CF token
