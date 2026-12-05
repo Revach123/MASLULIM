@@ -1,11 +1,11 @@
 {
  "legal_id": "514767490",
  "company": "סלייס גמל בע\"מ",
- "taken": "2026-12-04T05:43:34+00:00",
+ "taken": "2026-12-05T13:40:44+00:00",
  "pages": {
   "https://slice.co.il": {
    "product": null,
-   "status": 200,
+   "status": "browser:Error:Page.goto: net::ERR_CERT_DATE_INVALID at https://slice.co.il/",
    "method": "browser",
    "text_hash": null,
    "text_head": "",
