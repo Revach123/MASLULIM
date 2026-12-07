@@ -1,7 +1,7 @@
 {
  "legal_id": "520004896",
  "company": "מגדל חברה לביטוח בע\"מ",
- "run": "2026-12-03T06:31:23+00:00",
+ "run": "2026-12-07T18:19:48+00:00",
  "errors": [],
  "seeds": {
   "config": 0,
@@ -21,12 +21,11 @@
  "pages_failed": [
   "https://www.migdal.co.il/regulations/: 404",
   "https://undefined/: browser:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://undefined/",
-  "https://www.migdal.co.il/regulations/provident-funds-funds-transfer: ERR",
   "http://my.migdal.co.il/mymigdal/onlinepurchase/retirementpensionsimulation: ERR"
  ],
- "candidates": 477,
- "docs": 477,
+ "candidates": 508,
+ "docs": 508,
  "new_docs": 1,
  "index_size": 509,
- "seconds": 995
+ "seconds": 860
 }
