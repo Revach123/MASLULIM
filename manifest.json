@@ -11594,17 +11594,6 @@
       "quarter": 3,
       "path": "reports/2026Q3/512267592_gm_0326.xlsx"
     },
-    "3282099": {
-      "DocumentId": "3282099",
-      "LegalId": "512065202",
-      "ParentCorpName": "מיטב גמל ופנסיה בע\"מ",
-      "SystemName": "גמל",
-      "ReportPeriodDesc": "2026 רבעון 3",
-      "StatusDate": "2026-12-03T10:31:31+02:00",
-      "year": 2026,
-      "quarter": 3,
-      "path": "reports/2026Q3/512065202_gm_0326.xlsx"
-    },
     "3282281": {
       "DocumentId": "3282281",
       "LegalId": "511423048",
@@ -11681,6 +11670,94 @@
       "year": 2026,
       "quarter": 3,
       "path": "reports/2026Q3/517085874_gm_0326.xlsx"
+    },
+    "3283495": {
+      "DocumentId": "3283495",
+      "LegalId": "510806870",
+      "ParentCorpName": "רעות חברה לניהול קופות גמל בע\"מ",
+      "SystemName": "גמל",
+      "ReportPeriodDesc": "2026 רבעון 3",
+      "StatusDate": "2026-12-06T11:04:26+02:00",
+      "year": 2026,
+      "quarter": 3,
+      "path": "reports/2026Q3/510806870_gm_0326.xlsx"
+    },
+    "3283568": {
+      "DocumentId": "3283568",
+      "LegalId": "512711409",
+      "ParentCorpName": "גל -ניהול קופות גמל לעובדי הוראה בע\"מ",
+      "SystemName": "גמל",
+      "ReportPeriodDesc": "2026 רבעון 3",
+      "StatusDate": "2026-12-06T12:02:56+02:00",
+      "year": 2026,
+      "quarter": 3,
+      "path": "reports/2026Q3/512711409_gm_0326.xlsx"
+    },
+    "3283589": {
+      "DocumentId": "3283589",
+      "LegalId": "520042607",
+      "ParentCorpName": "הנדסאים וטכנאים - חברה לניהול קופות גמל בע\"מ",
+      "SystemName": "גמל",
+      "ReportPeriodDesc": "2026 רבעון 3",
+      "StatusDate": "2026-12-06T12:02:15+02:00",
+      "year": 2026,
+      "quarter": 3,
+      "path": "reports/2026Q3/520042607_gm_0326.xlsx"
+    },
+    "3283598": {
+      "DocumentId": "3283598",
+      "LegalId": "520028556",
+      "ParentCorpName": "החברה לניהול קרן ההשתלמות להנדסאים וטכנאים בע\"מ",
+      "SystemName": "גמל",
+      "ReportPeriodDesc": "2026 רבעון 3",
+      "StatusDate": "2026-12-06T12:01:54+02:00",
+      "year": 2026,
+      "quarter": 3,
+      "path": "reports/2026Q3/520028556_gm_0326.xlsx"
+    },
+    "3283617": {
+      "DocumentId": "3283617",
+      "LegalId": "520029620",
+      "ParentCorpName": "החברה לניהול קרן השתלמות לביוכימאים  ומקרוביולוגים בע\"מ",
+      "SystemName": "גמל",
+      "ReportPeriodDesc": "2026 רבעון 3",
+      "StatusDate": "2026-12-06T12:16:53+02:00",
+      "year": 2026,
+      "quarter": 3,
+      "path": "reports/2026Q3/520029620_gm_0326.xlsx"
+    },
+    "3283658": {
+      "DocumentId": "3283658",
+      "LegalId": "512065202",
+      "ParentCorpName": "מיטב גמל ופנסיה בע\"מ",
+      "SystemName": "גמל",
+      "ReportPeriodDesc": "2026 רבעון 3",
+      "StatusDate": "2026-12-06T12:30:40+02:00",
+      "year": 2026,
+      "quarter": 3,
+      "path": "reports/2026Q3/512065202_gm_0326.xlsx"
+    },
+    "3283958": {
+      "DocumentId": "3283958",
+      "LegalId": "512065202",
+      "ParentCorpName": "מיטב גמל ופנסיה בע\"מ",
+      "SystemName": "פנסיה",
+      "ReportPeriodDesc": "2026 רבעון 3",
+      "StatusDate": "2026-12-06T16:02:45+02:00",
+      "year": 2026,
+      "quarter": 3,
+      "path": "reports/2026Q3/512065202_pn_0326.xlsx"
+    },
+    "3283960": {
+      "DocumentId": "3283960",
+      "LegalId": "512065202",
+      "ParentCorpName": "מיטב גמל ופנסיה בע\"מ",
+      "SystemName": "פנסיה",
+      "ReportPeriodDesc": "2026 רבעון 3",
+      "StatusDate": "2026-12-06T16:01:58+02:00",
+      "year": 2026,
+      "quarter": 3,
+      "path": "reports/2026Q3/512065202_ca_0326.xlsx"
     }
   },
   "backfill": {
