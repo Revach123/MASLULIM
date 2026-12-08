@@ -54,6 +54,13 @@ async function getConfig() {
   if (c.repo) c.repo = c.repo.trim();
   return c;
 }
+// התקדמות מובנית לריצות הדוחות (בדיקה, היסטוריה, סנכרון מקומי) - לפס ההתקדמות בחלונית.
+// pct: 0-100; head: שורת שלב; detail: שורת פירוט; startedAt: לזמן שעבר.
+let runStartedAt = 0;
+async function setProg(pct, head, detail) {
+  await setStatus({ progress: detail || head, prog: { pct: Math.max(0, Math.min(100, Math.round(pct))), head, detail: detail || "", startedAt: runStartedAt } });
+}
+
 async function setStatus(patch) {
   const { status } = await chrome.storage.local.get("status");
   await chrome.storage.local.set({ status: { ...(status || {}), ...patch } });
@@ -276,7 +283,9 @@ async function collectAndCommit(mode) {
   }
   const branch = cfg.branch || "main";
   stopRequested = false;
-  await setStatus({ running: true, needsSetup: false, blocked: false, tokenInvalid: false, lastError: null, mode, progress: "בודק חיבור ל-GitHub..." });
+  runStartedAt = Date.now();
+  await setStatus({ running: true, needsSetup: false, blocked: false, tokenInvalid: false, lastError: null, mode, progress: "בודק חיבור ל-GitHub...",
+    prog: { pct: 0, head: mode === "backfill" ? "משיכת היסטוריה" : "בדיקה ומשיכה", detail: "בודק חיבור ל-GitHub...", startedAt: runStartedAt } });
 
   // בדיקת טוקן מראש (fail-fast) - כדי לא לבזבז הורדות אם הטוקן לא תקף/בלי כתיבה
   try {
@@ -297,7 +306,7 @@ async function collectAndCommit(mode) {
     return;
   }
 
-  await setStatus({ progress: "פותח את אתר רשות שוק ההון..." });
+  await setProg(0, "הכנה", "פותח את אתר רשות שוק ההון...");
   startKeepAlive();
   const { createdByUs } = await ensureCmaTab();
   try {
@@ -337,9 +346,11 @@ async function collectAndCommit(mode) {
     // ===== שלב 1: סריקת הרשימה המלאה ובניית הדשבורד לפני שמתחילים להוריד =====
     const quarterItems = {}; // qKey -> items[]
     let firstQuarter = true;
+    let scanned = 0;
     for (const { year, quarter } of quarters) {
       if (stopRequested) break;
-      await setStatus({ progress: `סורק את הרשימה: ${year}Q${quarter}...` });
+      scanned++;
+      await setProg(20 * (scanned - 1) / quarters.length, `שלב 1/2: סריקת רשימות (${scanned})`, `סורק את הרשימה: ${year}Q${quarter}...`);
       const resp = await fetchQuarterResilient(year, quarter, sources);
       if (!resp || resp.__error) {
         const status = resp?.status;
@@ -368,6 +379,10 @@ async function collectAndCommit(mode) {
     }
 
     // ===== שלב 2: הורדה ודחיפה, לפי הרשימה שנסרקה =====
+    const totalItems = orderedQ.reduce((a, k) => a + (quarterItems[k] || []).length, 0);
+    let checked = 0;
+    const dlHead = () => `שלב 2/2: נבדקו ${checked}/${totalItems} · הורדו ${downloaded}` + (failed ? ` · נכשלו ${failed}` : "");
+    const dlPct = () => 20 + 78 * (totalItems ? checked / totalItems : 1);
     for (const qKey of orderedQ) {
       if (stopRequested || commitError) break;
       const items = quarterItems[qKey] || [];
@@ -376,6 +391,8 @@ async function collectAndCommit(mode) {
 
       for (const item of items) {
         if (stopRequested) break;
+        checked++;
+        if (checked % 25 === 0) await setProg(dlPct(), dlHead(), `בודק ${qKey}...`);
         if (!item.DocumentId) continue;
         const key = String(item.DocumentId);
         // קובץ שנשמר בעבר כ-zip יימשך שוב וימיר ל-xlsx.
@@ -390,7 +407,7 @@ async function collectAndCommit(mode) {
         const superseded = Object.entries(manifest.documents).filter(([, d]) => d.path.startsWith(dir + base + ".") || d.path.startsWith(dir + base + "_"));
         if (superseded.some(([, d]) => new Date(d.StatusDate || 0) > new Date(item.StatusDate || 0))) continue;
 
-        await setStatus({ progress: `מוריד ${year}Q${quarter}: ${item.ParentCorpName || key}` });
+        await setProg(dlPct(), dlHead(), `מוריד ${year}Q${quarter}: ${item.ParentCorpName || key}`);
         const dl = await execInTab(pageDownloadDoc, [item.DocumentId, reqExt]);
         const ext = dl && dl.ext;
         if (!dl || dl.__error || !dl.base64) {
@@ -421,7 +438,7 @@ async function collectAndCommit(mode) {
     }
 
     enqueueFlush();
-    await setStatus({ progress: "משלים דחיפה ל-GitHub..." });
+    await setProg(98, dlHead(), "משלים דחיפה ל-GitHub...");
     await commitChain; // ממתין לסיום כל הדחיפות שברקע
     if (commitError) throw commitError;
 
@@ -503,7 +520,9 @@ async function syncLocalFromArchive() {
   }
   const branch = cfg.branch || "main";
   stopRequested = false;
-  await setStatus({ running: true, needsSetup: false, tokenInvalid: false, lastError: null, progress: "קורא רשימה מ-GitHub..." });
+  runStartedAt = Date.now();
+  await setStatus({ running: true, needsSetup: false, tokenInvalid: false, lastError: null, progress: "קורא רשימה מ-GitHub...",
+    prog: { pct: 0, head: "סנכרון עותק מקומי", detail: "קורא רשימה מ-GitHub...", startedAt: runStartedAt } });
   startKeepAlive();
   try {
     const manifest = await readManifest(cfg.token, cfg.owner, cfg.repo, branch);
@@ -512,7 +531,7 @@ async function syncLocalFromArchive() {
     for (const d of docs) {
       if (stopRequested) break;
       i++;
-      await setStatus({ progress: `שומר מקומית ${i}/${docs.length}: ${d.ParentCorpName || d.DocumentId}` });
+      await setProg(100 * (i - 1) / docs.length, `סנכרון מקומי: ${i}/${docs.length}` + (failed ? ` · נכשלו ${failed}` : ""), `שומר: ${d.ParentCorpName || d.DocumentId}`);
       try {
         const b64 = await getFileBase64(cfg.token, cfg.owner, cfg.repo, branch, d.path);
         await saveLocal(b64, d.path.split("/").pop());

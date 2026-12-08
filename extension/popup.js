@@ -123,7 +123,8 @@ async function render() {
   document.getElementById("backfill").disabled = !!s.running;
   document.getElementById("sync-local").disabled = !!s.running;
   document.getElementById("stop").hidden = !s.running;
-  if (s.running && s.progress) document.getElementById("msg").textContent = s.progress;
+  renderRunState(s);
+  if (s.running && s.progress && !s.prog) document.getElementById("msg").textContent = s.progress;
   if (!s.running && s.stopped) document.getElementById("msg").textContent = s.progress || "נעצר";
 }
 
@@ -131,6 +132,20 @@ async function render() {
 chrome.storage.onChanged.addListener((changes, area) => {
   if (area === "local" && (changes.status || changes.dashboard)) render();
 });
+
+// פס התקדמות לריצות הדוחות (בדיקה, היסטוריה, סנכרון מקומי) - מתחת לכפתורים
+function renderRunState(s) {
+  const box = document.getElementById("run-state");
+  const p = s.running && s.prog;
+  box.hidden = !p;
+  if (!p) return;
+  document.getElementById("msg").textContent = "";
+  document.getElementById("rs-head").textContent = p.head || "";
+  document.getElementById("rs-detail").textContent = p.detail || "";
+  document.getElementById("rs-bar").style.width = (p.pct || 0) + "%";
+  const secs = p.startedAt ? Math.max(0, Math.floor((Date.now() - p.startedAt) / 1000)) : 0;
+  document.getElementById("rs-time").textContent = `${p.pct || 0}% · ${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, "0")}`;
+}
 
 function busy(on, text) {
   document.getElementById("run").disabled = on;

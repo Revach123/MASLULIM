@@ -54,6 +54,13 @@
   <button id="run">🔄 בדוק ומשוך עכשיו</button>
   <button id="backfill">⬇ משיכת כל ההיסטוריה (פעם אחת)</button>
   <button id="sync-local">💾 סנכרן עותק מקומי (מ-git)</button>
+  <div class="card" id="run-state" hidden style="margin-top:8px">
+    <div style="display:flex;justify-content:space-between;font-size:12px"><b id="rs-head"></b><span id="rs-time" style="color:#777"></span></div>
+    <div style="background:#eee;border-radius:4px;height:8px;overflow:hidden;margin:4px 0"><div id="rs-bar" style="background:#00539b;height:100%;width:0;transition:width .4s"></div></div>
+    <div id="rs-detail" style="font-size:11px;color:#555;word-break:break-word"></div>
+    <button id="stop" hidden>⏹ עצור</button>
+  </div>
+  <div id="msg"></div>
   <button id="run-policy" style="background:#6a1b9a;color:#fff">📑 משוך מדיניות השקעה (אתרים חסומים)</button>
   <div class="card" id="policy-card"><div class="row"><span>מדיניות - ריצה אחרונה:</span><b id="policy-last">—</b></div>
     <div class="row"><span>מסמכים חדשים:</span><b id="policy-docs">—</b></div>
@@ -65,10 +72,7 @@
       <div id="ps-finished" style="font-size:11px;color:#2e7d32;line-height:1.5;margin-top:2px"></div>
     </div><div id="policy-progress" style="font-size:11px;color:#555;white-space:pre-line"></div>
     <div id="policy-err" style="font-size:11px;color:#c00;word-break:break-word"></div></div>
-  <button id="stop" hidden>⏹ עצור</button>
   <button id="setup">⚙ הגדרות</button>
-
-  <div id="msg"></div>
 
   <div id="dashboard"></div>
 
