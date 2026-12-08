@@ -2,7 +2,7 @@
 
 מה הסקריפט עושה (הקובץ המקורי לא משתנה):
   1. מחליף בקובץ את מקור_גליונות בגרסה החדשה (FileList המקורית נשארת כמו שהיא).
-  2. מוסיף את השאילתות החדשות (הגדרות, עדה - גיליון, כשרות מסלולים, קרנות בפיקוח הרב דביר, רשימת הרב לוין, fnבנה_גליון) ושאילתה לכל גליון פלט (Connection only).
+  2. מוסיף את השאילתות החדשות (הגדרות, עדה - גיליון, כשרות מסלולים, קרנות בפיקוח הרב דביר, רשימת הרב לוין, fnבנה_גליון) ושאילתה לכל גליון פלט, טעונה לטבלה בגליון משלה.
 
 שימוש:
     python AUTOPILOT/tools/build_workbook.py [--check-only]
@@ -41,8 +41,8 @@ QUERIES = [
 OUTPUT_SHEETS = [
     ("מזומנים ושווי מזומנים", ["מזומנים ושווי מזומנים"], None),
     ("פיקדונות מעל 3 חודשים", ["פיקדונות מעל 3 חודשים"], None),
-    ('אג"ח קונצרני - פירוט', ["איגרות חוב", "ניירות ערך מסחריים", "לא סחיר איגרות חוב", "לא סחיר ניירות ערך מסחריים"], "אגח קונצרני"),
-    ('אג"ח ממשלתי - פירוט', ["איגרות חוב ממשלתיות", "לא סחיר איגרות חוב ממשלתיות", "לא סחיר איגרות חוב מיועדות"], "אגח ממשלתי"),
+    ("אגח קונצרני - פירוט", ["איגרות חוב", "ניירות ערך מסחריים", "לא סחיר איגרות חוב", "לא סחיר ניירות ערך מסחריים"], "אגח קונצרני"),
+    ("אגח ממשלתי - פירוט", ["איגרות חוב ממשלתיות", "לא סחיר איגרות חוב ממשלתיות", "לא סחיר איגרות חוב מיועדות"], "אגח ממשלתי"),
     ("מניות מבכ ויהש", ["מניות מבכ ויהש"], None),
     ("לא סחיר מניות מבכ ויהש", ["לא סחיר מניות מבכ ויהש"], None),
     ("קרנות סל", ["קרנות סל"], "קרנות"),
@@ -121,11 +121,22 @@ def build_section(old_section: str) -> tuple[str, list[tuple[str, str]]]:
     return head + "".join(out_blocks), added
 
 
+OUTPUT_NAMES = {n for n, _, _ in OUTPUT_SHEETS}
+
+
+def table_name(query: str) -> str:
+    """שם טבלה חוקי באקסל: אותיות/ספרות/קו תחתון."""
+    return re.sub(r"_+", "_", re.sub(r"[^\w]", "_", query)).strip("_")
+
+
 def meta_item(name: str, rtype: str) -> str:
     path = "Section1/" + urllib.parse.quote(name, safe="_")
+    if name in OUTPUT_NAMES:
+        fill = [("FillEnabled", "l1"), ("FillObjectType", "sTable"), ("FillTarget", "s" + table_name(name))]
+    else:
+        fill = [("FillEnabled", "l0"), ("FillObjectType", "sConnectionOnly")]
     entries = [
-        ("IsPrivate", "l0"), ("QueryID", "s" + str(uuid.uuid4())), ("FillEnabled", "l0"),
-        ("FillObjectType", "sConnectionOnly"), ("FillToDataModelEnabled", "l0"),
+        ("IsPrivate", "l0"), ("QueryID", "s" + str(uuid.uuid4()))] + fill + [("FillToDataModelEnabled", "l0"),
         ("NavigationStepName", "sNavigation"), ("NameUpdatedAfterFill", "l0"),
         ("ResultType", rtype), ("BufferNextRefresh", "l1"), ("FilledCompleteResultToWorksheet", "l0"),
         ("AddedToDataModel", "l0"), ("FillErrorCode", "sUnknown"), ("FillStatus", "sComplete"),
@@ -179,6 +190,95 @@ def patch_mashup(item_xml: bytes) -> tuple[bytes, str]:
     return b"\xff\xfe" + new_text.encode("utf-16-le"), section
 
 
+XQ = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
+REL = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+PLACEHOLDER = "מפתח"  # עמודה שקיימת בכל גליונות הפלט; ברענון הראשון אקסל מעדכן את הטבלה לכל העמודות
+
+
+def add_loaded_tables(parts: dict) -> None:
+    """מוסיף לכל שאילתת גליון פלט גליון + טבלה מקושרת (queryTable) + חיבור, כמו Load To > Table."""
+    wb = parts["xl/workbook.xml"].decode("utf-8")
+    rels = parts["xl/_rels/workbook.xml.rels"].decode("utf-8")
+    conns = parts["xl/connections.xml"].decode("utf-8")
+    ct = parts["[Content_Types].xml"].decode("utf-8")
+
+    def nums(pattern, text):
+        return [int(x) for x in re.findall(pattern, text)]
+
+    tables_text = "".join(v.decode("utf-8") for k, v in parts.items() if k.startswith("xl/tables/table"))
+    existing_tables = set(re.findall(r'<table [^>]*\bname="([^"]+)"', tables_text))
+    next_rid = max(nums(r'Id="rId(\d+)"', rels)) + 1
+    next_sheet_id = max(nums(r'sheetId="(\d+)"', wb)) + 1
+    next_sheet_file = max(nums(r"xl/worksheets/sheet(\d+)\.xml", "\n".join(parts))) + 1
+    next_table_file = max(nums(r"xl/tables/table(\d+)\.xml", "\n".join(parts))) + 1
+    next_qt_file = max(nums(r"xl/queryTables/queryTable(\d+)\.xml", "\n".join(parts))) + 1
+    next_table_id = max(nums(r'<table [^>]*\bid="(\d+)"', tables_text)) + 1
+    next_conn_id = max(nums(r'<connection id="(\d+)"', conns)) + 1
+    next_ext = max(nums(r"ExternalData_(\d+)", wb + "".join(v.decode("utf-8", "ignore") for k, v in parts.items() if k.startswith("xl/queryTables/")))) + 1
+    sheet_index = len(re.findall(r"<sheet ", wb))
+
+    new_sheets, new_rels, new_defs, new_conns, new_ct = [], [], [], [], []
+    for name, _, _ in OUTPUT_SHEETS:
+        tname = table_name(name)
+        if tname in existing_tables or name in re.findall(r'<sheet name="([^"]+)"', wb):
+            raise SystemExit(f"שם תפוס: {name}")
+        sf, tf, qf = next_sheet_file, next_table_file, next_qt_file
+        rid, cid, tid, ext = next_rid, next_conn_id, next_table_id, f"ExternalData_{next_ext}"
+        loc = name if re.fullmatch(r"\w+", name) else f"&quot;{escape(name)}&quot;"
+        guid = lambda: "{" + str(uuid.uuid4()).upper() + "}"
+
+        parts[f"xl/worksheets/sheet{sf}.xml"] = (
+            f'<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'
+            f'<worksheet xmlns="{XQ}" xmlns:r="{REL}"><dimension ref="A1:A2"/>'
+            f'<sheetViews><sheetView rightToLeft="1" workbookViewId="0"/></sheetViews>'
+            f'<sheetFormatPr defaultRowHeight="13.8"/>'
+            f'<sheetData><row r="1"><c r="A1" t="inlineStr"><is><t>{PLACEHOLDER}</t></is></c></row></sheetData>'
+            f'<pageMargins left="0.7" right="0.7" top="0.75" bottom="0.75" header="0.3" footer="0.3"/>'
+            f'<tableParts count="1"><tablePart r:id="rId1"/></tableParts></worksheet>').encode("utf-8")
+        parts[f"xl/worksheets/_rels/sheet{sf}.xml.rels"] = (
+            f'<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'
+            f'<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
+            f'<Relationship Id="rId1" Type="{REL}/table" Target="../tables/table{tf}.xml"/></Relationships>').encode("utf-8")
+        parts[f"xl/tables/table{tf}.xml"] = (
+            f'<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'
+            f'<table xmlns="{XQ}" id="{tid}" name="{tname}" displayName="{tname}" ref="A1:A2" '
+            f'tableType="queryTable" totalsRowShown="0"><autoFilter ref="A1:A2"/>'
+            f'<tableColumns count="1"><tableColumn id="1" uniqueName="1" name="{PLACEHOLDER}" queryTableFieldId="1"/></tableColumns>'
+            f'<tableStyleInfo name="TableStyleMedium7" showFirstColumn="0" showLastColumn="0" showRowStripes="1" showColumnStripes="0"/></table>').encode("utf-8")
+        parts[f"xl/tables/_rels/table{tf}.xml.rels"] = (
+            f'<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'
+            f'<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
+            f'<Relationship Id="rId1" Type="{REL}/queryTable" Target="../queryTables/queryTable{qf}.xml"/></Relationships>').encode("utf-8")
+        parts[f"xl/queryTables/queryTable{qf}.xml"] = (
+            f'<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'
+            f'<queryTable xmlns="{XQ}" name="{ext}" connectionId="{cid}" autoFormatId="16" applyNumberFormats="0" '
+            f'applyBorderFormats="0" applyFontFormats="0" applyPatternFormats="0" applyAlignmentFormats="0" applyWidthHeightFormats="0">'
+            f'<queryTableRefresh nextId="2"><queryTableFields count="1">'
+            f'<queryTableField id="1" name="{PLACEHOLDER}" tableColumnId="1"/></queryTableFields></queryTableRefresh></queryTable>').encode("utf-8")
+        new_conns.append(
+            f'<connection id="{cid}" keepAlive="1" name="Query - {escape(name)}" '
+            f'description="Connection to the \'{escape(name)}\' query in the workbook." type="5" refreshedVersion="8" background="1" saveData="1">'
+            f'<dbPr connection="Provider=Microsoft.Mashup.OleDb.1;Data Source=$Workbook$;Location={loc};Extended Properties=&quot;&quot;" '
+            f'command="SELECT * FROM [{escape(name)}]"/></connection>')
+        new_sheets.append(f'<sheet name="{escape(name)}" sheetId="{next_sheet_id}" r:id="rId{rid}"/>')
+        new_rels.append(f'<Relationship Id="rId{rid}" Type="{REL}/worksheet" Target="worksheets/sheet{sf}.xml"/>')
+        new_defs.append(f'<definedName name="{ext}" localSheetId="{sheet_index}" hidden="1">\'{escape(name)}\'!$A$1:$A$2</definedName>')
+        new_ct += [
+            f'<Override PartName="/xl/worksheets/sheet{sf}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>',
+            f'<Override PartName="/xl/tables/table{tf}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.table+xml"/>',
+            f'<Override PartName="/xl/queryTables/queryTable{qf}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.queryTable+xml"/>']
+        next_rid += 1; next_sheet_id += 1; next_sheet_file += 1; next_table_file += 1; next_qt_file += 1
+        next_table_id += 1; next_conn_id += 1; next_ext += 1; sheet_index += 1
+
+    wb = wb.replace("</sheets>", "".join(new_sheets) + "</sheets>", 1)
+    wb = wb.replace("</definedNames>", "".join(new_defs) + "</definedNames>", 1) if "</definedNames>" in wb \
+        else wb.replace("</sheets>", "</sheets><definedNames>" + "".join(new_defs) + "</definedNames>", 1)
+    parts["xl/workbook.xml"] = wb.encode("utf-8")
+    parts["xl/_rels/workbook.xml.rels"] = rels.replace("</Relationships>", "".join(new_rels) + "</Relationships>").encode("utf-8")
+    parts["xl/connections.xml"] = conns.replace("</connections>", "".join(new_conns) + "</connections>").encode("utf-8")
+    parts["[Content_Types].xml"] = ct.replace("</Types>", "".join(new_ct) + "</Types>").encode("utf-8")
+
+
 def main():
     check_only = "--check-only" in sys.argv
     zin = zipfile.ZipFile(SRC)
@@ -188,14 +288,11 @@ def main():
         print("נכתב", PQ / "_Section1.m")
         return
 
+    parts = {n: (new_item if n == "customXml/item1.xml" else zin.read(n)) for n in zin.namelist()}
+    add_loaded_tables(parts)
     with zipfile.ZipFile(OUT, "w", zipfile.ZIP_DEFLATED) as zout:
-        for info in zin.infolist():
-            n = info.filename
-            if n == "customXml/item1.xml":
-                data = new_item
-            else:
-                data = zin.read(n)
-            zout.writestr(info, data)
+        for n, data in parts.items():
+            zout.writestr(n, data)
     print("נכתב", OUT)
 
 
