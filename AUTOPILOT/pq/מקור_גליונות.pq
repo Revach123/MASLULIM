@@ -121,7 +121,9 @@ let
     Norm = (data0 as table, legalId as text, reportType as text) as table =>
         let
             // כמו במקור: רק 63 העמודות הראשונות (יש קבצים עם אלפי עמודות ריקות; הטבלה הרחבה ביותר מסתיימת בעמודה 54)
-            data   = Table.SelectColumns(data0, List.FirstN(Table.ColumnNames(data0), 63)),
+            data63 = Table.SelectColumns(data0, List.FirstN(Table.ColumnNames(data0), 63)),
+            // תאי שגיאה בקובץ המקור (#N/A, #VALUE! ...) -> ריק, אחרת כל השאילתה נכשלת ב-DataFormat.Error
+            data   = Table.ReplaceErrorValues(data63, List.Transform(Table.ColumnNames(data63), each {_, null})),
             cols0  = Table.ColumnNames(data),
             // תחילת הטבלה לא תמיד ב-A1: מחפשים את שורת הכותרות ב-50 השורות וה-20 העמודות הראשונות.
             scanN  = List.Min({20, List.Count(cols0)}),
