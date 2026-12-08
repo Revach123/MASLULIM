@@ -1,9 +1,9 @@
 // fnבנה_גליון - בונה גליון פלט אחד מכל הדוחות: כל העמודות מהקבצים, ובנוסף:
 //   חברה, סוג דוח, סוג קרן, שם מסלול, סוג מסלול (מנורמל, מ-Masterlist), גליון מקור,
-//   כשרות המסלול (עמודה לכל כשרות, מהשאילתה "כשרות מסלולים - revach").
+//   כשרות המסלול (עמודה לכל כשרות, מהשאילתה "כשרות מסלולים").
 // kind:
 //   "רגיל"         - בלי תוספות.
-//   "קרנות"        - כשרות הקרן לכל שורה (מנתוני קרנות): עמודה לכל כשרות.
+//   "קרנות"        - כשרות הקרן לכל שורה (מנתוני קרנות): עמודה לכל כשרות, ו"בפיקוח הרב דביר" (מקובץ הכשרות).
 //   "אגח קונצרני"  - סחירות, סוג נייר, ורשימת הרב לוין / עדה / פתרון.
 //   "אגח ממשלתי"   - סחירות, סדרה (שחר/גליל/גילון/מק"מ/מט"ח/ערד...), ורשימת הרב לוין / עדה / פתרון.
 (cats as list, optional kind as nullable text) as table =>
@@ -41,8 +41,8 @@ let
              {"חברה", "חברה (לפי ח.פ.)"}),
     J4 = Table.RenameColumns(J3, {{"חברה_", "חברה"}}),
 
-    // ── 3. כשרות המסלול (מהריפו revach, לפי מספר מסלול) ──
-    KR     = try Table.Buffer(#"כשרות מסלולים - revach") otherwise #table({"מספר מסלול"}, {}),
+    // ── 3. כשרות המסלול (מהשאילתה "כשרות מסלולים": קובץ מקומי או revach, לפי הגדרות), לפי מספר מסלול ──
+    KR     = try Table.Buffer(#"כשרות מסלולים") otherwise #table({"מספר מסלול"}, {}),
     KCols0 = List.RemoveItems(Table.ColumnNames(KR), {"מספר מסלול"}),
     KCols  = List.Transform(KCols0, each "מסלול - " & _),
     KT     = Table.RenameColumns(KR, List.Zip({KCols0, KCols})),
@@ -86,9 +86,15 @@ let
                                     ?? Record.FieldOrDefault(IsinMap, k[Raw], null)
                           in
                               hit ?? Empty),
-            Exp     = Table.ExpandRecordColumn(WithRec, "_F", FundCols, List.Transform(FundCols, each "קרן - " & _))
+            Exp     = Table.ExpandRecordColumn(WithRec, "_F", FundCols, List.Transform(FundCols, each "קרן - " & _)),
+            // קרנות בפיקוח הרב דביר (עמודה I בגליון "כשרות"), לפי 7 הספרות של מספר הקרן
+            Dvir    = try List.Buffer(#"קרנות בפיקוח הרב דביר"[#"מספר קרן"]) otherwise {},
+            WithDvir = Table.AddColumn(Exp, "קרן - בפיקוח הרב דביר", each
+                          let k = SecKey(Record.FieldOrDefault(_, "מספר נייר ערך", null)),
+                              num = if k[Num] = null then null else Text.From(Number.Mod(k[Num], 10000000))
+                          in if num <> null and List.Contains(Dvir, num) then "כן" else null, type nullable text)
         in
-            Exp,
+            WithDvir,
 
     // אג"ח: רשימת הרב לוין (מספר ניי"ע / ISIN) + עדה (מהאתר, ואם אין - מ-bonds_heter.json)
     AddBonds = (t as table) as table =>
