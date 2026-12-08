@@ -65,6 +65,19 @@
    "seconds": 183,
    "new": [],
    "log_tail": "[517085874] sitemap policy pages: 0\n[snapshot] bot challenge, skipping: https://www.ayalon-ins.co.il/\n[snapshot] bot challenge, skipping: http://validate.perfdrive.com/9173f36d92939444046c6ccf70c6d670/?ssa=e314074f-7baf-4bd9-a12a-e2e18635e047&ssb=28935287385&ssc=https%3A%2F%2Fwww.ayalon-ins.co.il%2F&ssi=e2ce6a02-bpnz-42e5-ad55-e19f94116632&ssk=support@shieldsquare.com&ssm=71363788145983930108190474882969&ssn=0db0dfacf1890ea6a0acf730e1ee4f2854109fd93db1-db30-4b02-83101b&sso=07ab3fe8-db99482d5c3e9fa296c02e576d6f12bed645279163953275&ssp=52116186271796705418179676356141550&ssq=36002971948534886535519485364643904516002&ssr=MzEuMTU0LjI3LjEzMA==&sst=Mozilla/5.0%20(X11;%20Linux%20x86_64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/124%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwY2U4ZWEwMGItMmRiNi00OGE0LWI2MWMtYmNhYWJlZTBkM2Y0MS0xNzk2NzE5NDg1MjU3MC0wMTE2YWJlNGNmYmIxYzFhNTg2MTAiLCJfX3V6bWYiOiI3ZjkwMDA5ZmQ5M2RiMS1kYjMwLTRiMDItOGZlOC1kYjk5NDgyZDVjM2UxLTE3OTY3MTk0ODUyNTcwLTAwNWY5Y2NiODgzOWZiZDJjZTExMCIsInJkIjoiYXlhbG9uLWlucy5jby5pbCJ9\n[517085874] איילון קופות גמל בע\"מ: pages=2 docs=0 errs=0\n[crawl] new/changed docs this run: 0\n"
+  },
+  {
+   "legal_id": "520022518",
+   "name": "החברה לניהול קופת התגמולים והפנסיה של עובדי הסוכנות היהודית לארץ ישראל בע\"מ",
+   "status": "ok",
+   "blocked": false,
+   "new_docs": 0,
+   "known_docs": 11,
+   "skipped": 4,
+   "meta_updates": 0,
+   "seconds": 94,
+   "new": [],
+   "log_tail": "[520022518] sitemap policy pages: 0\n[520022518] החברה לניהול קופת התגמולים והפנסיה של עובדי הסוכנות היהודית לארץ ישראל בע\"מ: pages=10 docs=4 errs=8\n[crawl] new/changed docs this run: 4\n"
   }
  ]
 }
