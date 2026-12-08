@@ -123,7 +123,9 @@ let
             // כמו במקור: רק 63 העמודות הראשונות (יש קבצים עם אלפי עמודות ריקות; הטבלה הרחבה ביותר מסתיימת בעמודה 54)
             data63 = Table.SelectColumns(data0, List.FirstN(Table.ColumnNames(data0), 63)),
             // תאי שגיאה בקובץ המקור (#N/A, #VALUE! ...) -> ריק, אחרת כל השאילתה נכשלת ב-DataFormat.Error
-            data   = Table.ReplaceErrorValues(data63, List.Transform(Table.ColumnNames(data63), each {_, null})),
+            noErr  = Table.ReplaceErrorValues(data63, List.Transform(Table.ColumnNames(data63), each {_, null})),
+            // שורות/עמודות ריקות אחרי סוף הנתונים
+            data   = fnחיתוך_ריקים(noErr),
             cols0  = Table.ColumnNames(data),
             // תחילת הטבלה לא תמיד ב-A1: מחפשים את שורת הכותרות ב-50 השורות וה-20 העמודות הראשונות.
             scanN  = List.Min({20, List.Count(cols0)}),
@@ -194,7 +196,8 @@ let
             parts = Text.Split(Text.BeforeDelimiter(f[Name], "."), "_"),
             lid   = parts{0},
             rtype = Record.FieldOrDefault([gm = "גמל", pn = "פנסיה", #"in" = "ביטוח", ca = "הבטחת תשואה"], parts{1}, parts{1}),
-            wb    = Excel.Workbook(Binary.Buffer(f[Content]), null, true),
+            // InferSheetDimensions: גודל הגליון לפי התאים בפועל ולא לפי ה-dimension שבקובץ
+            wb    = Excel.Workbook(Binary.Buffer(f[Content]), [DelayTypes = true, InferSheetDimensions = true]),
             sh    = Table.SelectRows(wb, each [Kind] = "Sheet"),
             withC = Table.AddColumn(sh, "Category", each CanonSheet([Name]), type text),
             keep  = Table.SelectRows(withC, each List.Contains(TargetSheets, [Category])),
