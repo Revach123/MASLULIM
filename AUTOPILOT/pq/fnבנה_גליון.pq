@@ -15,7 +15,7 @@ let
     AllDigits = (t as text) as logical => t <> "" and Text.Select(t, Digits) = t,
 
     // ── 1. איחוד הגליונות ──
-    Src    = Table.SelectRows(מקור_גליונות, each List.Contains(cats, [Category])),
+    Src    = fnמקור_גליונות(cats),
     Good   = Table.SelectRows(Src, each [#"מידע"] = "מידע"),
     Tables = List.Transform(Table.ToRecords(Good), (r) =>
                  Table.AddColumn(Table.AddColumn(r[Clean], "גליון מקור", each r[Category], type text),

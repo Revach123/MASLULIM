@@ -27,9 +27,11 @@ PQ = ROOT / "pq"
 # שאילתה -> קובץ pq. הסדר = הסדר בקובץ.
 QUERIES = [
     ("הגדרות", "הגדרות.pq", "sRecord"),
+    ("fnמקור_גליונות", "fnמקור_גליונות.pq", "sFunction"),
     ("מקור_גליונות", "מקור_גליונות.pq", "sTable"),
     ("fnחיתוך_ריקים", "fnחיתוך_ריקים.pq", "sFunction"),
     ("עדה - גיליון", "עדה_גיליון.pq", "sTable"),
+    ("גליון כשרות", "גליון_כשרות.pq", "sTable"),
     ("fnעמודת_כשרות", "fnעמודת_כשרות.pq", "sFunction"),
     ("כשרות מסלולים", "כשרות_מסלולים.pq", "sTable"),
     ("קרנות בפיקוח הרב דביר", "קרנות_בפיקוח_הרב_דביר.pq", "sTable"),
@@ -65,6 +67,15 @@ OUTPUT_SHEETS = [
     ("יתרות התחייבות להשקעה", ["יתרות התחייבות להשקעה"], None),
 ]
 
+
+
+# שאילתות מקוריות שקוראות מ-מקור_גליונות ומסננות קטגוריות: קוראות רק את הקטגוריות שלהן.
+ORIGINAL_SOURCE_PATCH = {
+    "ריבית": ["מזומנים ושווי מזומנים", "פיקדונות מעל 3 חודשים"],
+    "אגח קונצרני": ["איגרות חוב", "לא סחיר איגרות חוב", "לא סחיר ניירות ערך מסחריים", "ניירות ערך מסחריים"],
+    "קרנות": ["קרנות נאמנות", "קרנות סל"],
+    "מספר הלואות לפי סוג": ["הלוואות"],
+}
 
 
 def m_str(s: str) -> str:
@@ -108,6 +119,11 @@ def build_section(old_section: str) -> tuple[str, list[tuple[str, str]]]:
         if hit:
             out_blocks.append(f"shared {m_name(n)} = {hit[1]};\n\n")
             replaced.add(n)
+        elif n in ORIGINAL_SOURCE_PATCH:
+            src = "Source = fnמקור_גליונות({" + ", ".join(m_str(c) for c in ORIGINAL_SOURCE_PATCH[n]) + "}),"
+            if b.count("Source = מקור_גליונות,") != 1:
+                raise SystemExit(f"לא נמצא Source בשאילתה {n}")
+            out_blocks.append(b.replace("Source = מקור_גליונות,", src))
         else:
             out_blocks.append(b)
     added = []
