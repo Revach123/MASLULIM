@@ -12,4 +12,5 @@ let
                  let t = if v = null then "" else Text.Trim(Text.From(v))
                  in if t <> "" and Text.Select(t, {"0".."9"}) = t then Text.From(Number.From(t)) else null
 in
-    List.Buffer(List.Distinct(List.RemoveNulls(List.Transform(Values, AsKey))))
+    // תא שגיאה (#N/A וכו') נחשב ריק
+    List.Buffer(List.Distinct(List.RemoveNulls(List.Transform(Values, each try AsKey(_) otherwise null))))

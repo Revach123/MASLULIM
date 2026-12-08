@@ -24,7 +24,9 @@ let
     NoStatus = Table.RemoveColumns(Combined, {"סטטוס"}, MissingField.Ignore),
 
     // ── 2. פרטי מסלול מ-Masterlist (הטבלה בגליון Masterlist) ──
-    ML     = try Table.Buffer(Excel.CurrentWorkbook(){[Name = "Masterlist"]}[Content])
+    // תאי שגיאה (#N/A וכו') בטבלאות המקור -> ריק. בלי זה Table.Buffer נכשל והטבלה כולה מוחלפת בריקה.
+    NoErr  = (tbl as table) as table => Table.ReplaceErrorValues(tbl, List.Transform(Table.ColumnNames(tbl), each {_, null})),
+    ML     = try Table.Buffer(NoErr(Excel.CurrentWorkbook(){[Name = "Masterlist"]}[Content]))
              otherwise #table({"מפתח", "סוג קרן", "חברה", "סוג מסלול", "שם מסלול"}, {}),
     MLsel  = Table.Distinct(Table.SelectColumns(ML, {"מפתח", "סוג קרן", "חברה", "סוג מסלול", "שם מסלול"}, MissingField.UseNull), {"מפתח"}),
     ByLid  = Table.Distinct(
@@ -42,7 +44,7 @@ let
     J4 = Table.RenameColumns(J3, {{"חברה_", "חברה"}}),
 
     // ── 3. כשרות המסלול (מהשאילתה "כשרות מסלולים": קובץ הכשרות + גיליון העדה), לפי מספר מסלול ──
-    KR     = try Table.Buffer(#"כשרות מסלולים") otherwise #table({"מספר מסלול"}, {}),
+    KR     = try Table.Buffer(NoErr(#"כשרות מסלולים")) otherwise #table({"מספר מסלול"}, {}),
     KCols0 = List.RemoveItems(Table.ColumnNames(KR), {"מספר מסלול"}),
     KCols  = List.Transform(KCols0, each "מסלול - " & _),
     KT     = Table.RenameColumns(KR, List.Zip({KCols0, KCols})),
@@ -66,7 +68,7 @@ let
     FundCols = {"כשר", "גלאט הון", "עדה חרדית", "תשואה כהלכה", "הרב דביר"},
     AddFunds = (t as table) as table =>
         let
-            FR      = try Table.Buffer(#"נתוני קרנות") otherwise #table({"מספר קרן", "ISIN"} & FundCols, {}),
+            FR      = try Table.Buffer(NoErr(#"נתוני קרנות")) otherwise #table({"מספר קרן", "ISIN"} & FundCols, {}),
             FRsel   = Table.SelectColumns(FR, {"מספר קרן", "ISIN"} & FundCols, MissingField.UseNull),
             ByNum   = Table.Distinct(Table.SelectRows(
                           Table.AddColumn(FRsel, "k", each try Text.From(Int64.From([מספר קרן])) otherwise null, type text),
@@ -99,7 +101,7 @@ let
     // אג"ח: רשימת הרב לוין (מספר ניי"ע / ISIN) + עדה (מהאתר, ואם אין - מ-bonds_heter.json)
     AddBonds = (t as table) as table =>
         let
-            LV      = try Table.Buffer(#"רשימת הרב לוין") otherwise
+            LV      = try Table.Buffer(NoErr(#"רשימת הרב לוין")) otherwise
                           #table({"מספר ניי""ע", "isin", "אישור ת""ע", "קיים פתרון", "פירוט פתרון", "עדה (אתר)"}, {}),
             LVCols  = {"אישור ת""ע", "קיים פתרון", "פירוט פתרון", "עדה (אתר)"},
             LVnum   = Table.Distinct(Table.SelectRows(Table.AddColumn(LV, "k", each AsText([#"מספר ניי""ע"]), type text), each [k] <> ""), {"k"}),
@@ -107,7 +109,7 @@ let
             LVNumMap  = Record.FromList(List.Transform(Table.ToRecords(LVnum),  each Record.SelectFields(_, LVCols, MissingField.UseNull)), LVnum[k]),
             LVIsinMap = Record.FromList(List.Transform(Table.ToRecords(LVisin), each Record.SelectFields(_, LVCols, MissingField.UseNull)), LVisin[k]),
 
-            BH      = try Table.Buffer(#"אגח - היתר עסקה") otherwise #table({"isin", "ada_status"}, {}),
+            BH      = try Table.Buffer(NoErr(#"אגח - היתר עסקה")) otherwise #table({"isin", "ada_status"}, {}),
             BHisin  = Table.Distinct(Table.SelectRows(Table.AddColumn(BH, "k", each Text.Upper(AsText(Record.FieldOrDefault(_, "isin", null))), type text), each [k] <> ""), {"k"}),
             AdaMap  = Record.FromList(List.Transform(Table.ToRecords(BHisin), each Record.FieldOrDefault(_, "ada_status", null)), BHisin[k]),
 
