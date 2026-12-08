@@ -318,6 +318,7 @@ async function collectAndCommit(mode) {
 
     let downloaded = 0, failed = 0, skippedExt = 0, emptyStreak = 0, batch = [];
     const newNames = [];
+    const failedNames = []; // דוחות שההורדה שלהם נכשלה - מוצגים בחלונית
     // איסוף רשימת החברות שהגישו בכל רבעון, לחישוב הדשבורד
     const submittedByQ = {}; // "YYYYQn" -> Set(LegalId_System)
     const orderedQ = [];     // סדר הרבעונים שנבדקו (מהחדש לישן)
@@ -412,6 +413,8 @@ async function collectAndCommit(mode) {
         const ext = dl && dl.ext;
         if (!dl || dl.__error || !dl.base64) {
           failed++;
+          const why = dl && dl.__error ? `: ${String(dl.__error).slice(0, 80)}` : "";
+          failedNames.push(`${base} ${qKey} (${item.ParentCorpName || key})${why}`);
         } else if (ext !== "xlsx" && ext !== "xls") {
           skippedExt++; // לא אקסל (גם אחרי פתיחת zip) - מדולג
         } else {
@@ -449,7 +452,7 @@ async function collectAndCommit(mode) {
       // נעצר ידנית ע"י המשתמש = לא "הושלם בהצלחה היום" - לא חוסם ריצה
       // אוטומטית הבאה (ר' dailyPullLastRunOk/ranSuccessfullyToday למטה).
       dailyPullLastRun: Date.now(), dailyPullLastRunOk: !stopRequested,
-      lastNewCount: downloaded, lastFailCount: failed, stopped: stopRequested,
+      lastNewCount: downloaded, lastFailCount: failed, lastFailNames: failedNames, stopped: stopRequested,
       totalDocs: Object.keys(manifest.documents).length, lastError: null,
       progress: stopRequested ? `נעצר - ${downloaded} קבצים נמשכו עד העצירה` : "",
     });
@@ -528,6 +531,7 @@ async function syncLocalFromArchive() {
     const manifest = await readManifest(cfg.token, cfg.owner, cfg.repo, branch);
     const docs = Object.values(manifest.documents || {});
     let saved = 0, failed = 0, i = 0;
+    const failedNames = [];
     for (const d of docs) {
       if (stopRequested) break;
       i++;
@@ -538,11 +542,12 @@ async function syncLocalFromArchive() {
         saved++;
       } catch (e) {
         failed++;
+        failedNames.push(`${d.path.split("/").pop()} (${d.ParentCorpName || d.DocumentId}): ${String(e.message || e).slice(0, 80)}`);
         console.warn("sync-local failed", d.path, e);
       }
       await sleep(120);
     }
-    await setStatus({ running: false, progress: "", lastError: null, lastRun: Date.now(), lastNewCount: saved, lastFailCount: failed, totalDocs: docs.length });
+    await setStatus({ running: false, progress: "", lastError: null, lastRun: Date.now(), lastNewCount: saved, lastFailCount: failed, lastFailNames: failedNames, totalDocs: docs.length });
     notify("סנכרון מקומי הושלם", `${saved} קבצים נשמרו לתיקייה המקומית` + (failed ? ` (${failed} נכשלו)` : ""));
   } catch (e) {
     await setStatus({ running: false, progress: "", lastError: String(e.message || e) });

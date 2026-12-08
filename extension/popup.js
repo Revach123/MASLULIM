@@ -103,6 +103,14 @@ async function render() {
   document.getElementById("last-new").textContent =
     s.lastNewCount === undefined ? "—" : String(s.lastNewCount) + (s.lastFailCount ? ` (${s.lastFailCount} נכשלו)` : "");
   document.getElementById("total").textContent = s.totalDocs ?? "—";
+  const fn = s.running ? [] : (s.lastFailNames || []);
+  const fbox = document.getElementById("fail-names");
+  fbox.replaceChildren(...(fn.length ? ["נכשלו:", ...fn] : []).map((t, i) => {
+    const el = document.createElement("div");
+    el.textContent = t;
+    if (i) el.dir = "ltr"; // שם קובץ + רבעון: משמאל לימין, כדי שלא יתהפך
+    return el;
+  }));
   document.getElementById("err").textContent = s.lastError && !s.blocked && !s.needsSetup && !s.tokenInvalid ? "שגיאה: " + s.lastError : "";
   // חיווי התקדמות חי + נעילת כפתורים בזמן ריצה; כפתור עצור מוצג רק בזמן ריצה
   document.getElementById("run").disabled = !!s.running;
