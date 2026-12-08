@@ -118,8 +118,10 @@ let
         #table(type table [מפתח = text, #"סטטוס" = text, #"סיבה" = text], {{legalId & "_שגיאה", "שגיאה", reason}}),
 
     // ── נרמול גליון: Data גולמי -> טבלה נקייה עם מפתח ──
-    Norm = (data as table, legalId as text, reportType as text) as table =>
+    Norm = (data0 as table, legalId as text, reportType as text) as table =>
         let
+            // כמו במקור: רק 63 העמודות הראשונות (יש קבצים עם אלפי עמודות ריקות; הטבלה הרחבה ביותר מסתיימת בעמודה 54)
+            data   = Table.SelectColumns(data0, List.FirstN(Table.ColumnNames(data0), 63)),
             cols0  = Table.ColumnNames(data),
             // תחילת הטבלה לא תמיד ב-A1: מחפשים את שורת הכותרות ב-50 השורות וה-20 העמודות הראשונות.
             scanN  = List.Min({20, List.Count(cols0)}),
@@ -187,8 +189,9 @@ let
     Files = Table.SelectRows(FileList, each [Attributes]?[Hidden]? <> true),
     Open  = Table.AddColumn(Files, "Sheets", (f) =>
         let
-            lid   = f[LegalId],
-            rtype = f[#"סוג דוח"],
+            parts = Text.Split(Text.BeforeDelimiter(f[Name], "."), "_"),
+            lid   = parts{0},
+            rtype = Record.FieldOrDefault([gm = "גמל", pn = "פנסיה", #"in" = "ביטוח", ca = "הבטחת תשואה"], parts{1}, parts{1}),
             wb    = Excel.Workbook(Binary.Buffer(f[Content]), null, true),
             sh    = Table.SelectRows(wb, each [Kind] = "Sheet"),
             withC = Table.AddColumn(sh, "Category", each CanonSheet([Name]), type text),
