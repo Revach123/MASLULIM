@@ -1,7 +1,8 @@
 """בונה את Autopilot_v3.xlsx מתוך קובץ העבודה הקיים + שאילתות ה-Power Query שב-AUTOPILOT/pq.
 
 מה הסקריפט עושה (הקובץ המקורי לא משתנה):
-  1. מחליף בקובץ את מקור_גליונות בגרסה החדשה (FileList המקורית נשארת כמו שהיא).
+  1. משאיר מהקובץ המקורי רק את מה שגליונות הפלט צריכים: FileList, Masterlist ושאילתות המקור שלו, נתוני קרנות,
+     אגח - היתר עסקה, וגליון Masterlist. כל שאר השאילתות, הגליונות והחיבורים נמחקים.
   2. מוסיף את השאילתות החדשות (הגדרות, עדה - גיליון, כשרות מסלולים, קרנות בפיקוח הרב דביר, רשימת הרב לוין, fnבנה_גליון) ושאילתה לכל גליון פלט, טעונה לטבלה בגליון משלה.
 
 שימוש:
@@ -28,7 +29,6 @@ PQ = ROOT / "pq"
 QUERIES = [
     ("הגדרות", "הגדרות.pq", "sRecord"),
     ("fnמקור_גליונות", "fnמקור_גליונות.pq", "sFunction"),
-    ("מקור_גליונות", "מקור_גליונות.pq", "sTable"),
     ("fnחיתוך_ריקים", "fnחיתוך_ריקים.pq", "sFunction"),
     ("עדה - גיליון", "עדה_גיליון.pq", "sTable"),
     ("גליון כשרות", "גליון_כשרות.pq", "sTable"),
@@ -69,15 +69,6 @@ OUTPUT_SHEETS = [
 
 
 
-# שאילתות מקוריות שקוראות מ-מקור_גליונות ומסננות קטגוריות: קוראות רק את הקטגוריות שלהן.
-ORIGINAL_SOURCE_PATCH = {
-    "ריבית": ["מזומנים ושווי מזומנים", "פיקדונות מעל 3 חודשים"],
-    "אגח קונצרני": ["איגרות חוב", "לא סחיר איגרות חוב", "לא סחיר ניירות ערך מסחריים", "ניירות ערך מסחריים"],
-    "קרנות": ["קרנות נאמנות", "קרנות סל"],
-    "מספר הלואות לפי סוג": ["הלוואות"],
-}
-
-
 def m_str(s: str) -> str:
     return '"' + s.replace('"', '""') + '"'
 
@@ -90,17 +81,43 @@ def strip_comments_header(text: str) -> str:
     return text.strip().lstrip("﻿")
 
 
+# שאילתות מקוריות שנשארות טעונות לגליון שלהן (הגליונות החדשים קוראים את הטבלה מהגליון)
+KEEP_LOADED = ["Masterlist"]
+
+
+def block_name(b: str) -> str:
+    m = re.match(r'shared (#"(?:[^"]|"")*"|[^\s=]+)\s*=', b)
+    n = m.group(1)
+    return n[2:-1].replace('""', '"') if n.startswith('#"') else n
+KEPT_QUERIES: set = set()
+
+
+def block_refs(block: str, names) -> set:
+    """שמות שאילתות שהבלוק מפנה אליהן (בלי הערות ומחרוזות)."""
+    body = re.sub(r"//[^\n]*", "", block.split("=", 1)[1])
+    quoted = {x.replace('""', '"') for x in re.findall(r'#"((?:[^"]|"")*)"', body)}
+    bare = re.sub(r'"(?:[^"]|"")*"', "", re.sub(r'#"(?:[^"]|"")*"', "", body))
+    ids = set(re.findall(r"[\w.]+", bare))
+    return {n for n in names if n in quoted or n in ids}
+
+
+def closure(blocks: dict, roots) -> set:
+    need, stack = set(), list(roots)
+    while stack:
+        n = stack.pop()
+        if n in need or n not in blocks:
+            continue
+        need.add(n)
+        stack += list(block_refs(blocks[n], blocks) - need)
+    return need
+
+
 def build_section(old_section: str) -> tuple[str, list[tuple[str, str]]]:
     """מחזיר (Section1.m חדש, רשימת (שם, ResultType) של שאילתות חדשות)."""
     # פירוק ל-shared blocks
     starts = [m.start() for m in re.finditer(r"^shared ", old_section, re.M)]
     head = old_section[: starts[0]]
     blocks = [old_section[a:b] for a, b in zip(starts, starts[1:] + [len(old_section)])]
-
-    def block_name(b: str) -> str:
-        m = re.match(r'shared (#"(?:[^"]|"")*"|[^\s=]+)\s*=', b)
-        n = m.group(1)
-        return n[2:-1].replace('""', '"') if n.startswith('#"') else n
 
     existing = {block_name(b): b for b in blocks}
     new_defs = []
@@ -119,11 +136,6 @@ def build_section(old_section: str) -> tuple[str, list[tuple[str, str]]]:
         if hit:
             out_blocks.append(f"shared {m_name(n)} = {hit[1]};\n\n")
             replaced.add(n)
-        elif n in ORIGINAL_SOURCE_PATCH:
-            src = "Source = fnמקור_גליונות({" + ", ".join(m_str(c) for c in ORIGINAL_SOURCE_PATCH[n]) + "}),"
-            if b.count("Source = מקור_גליונות,") != 1:
-                raise SystemExit(f"לא נמצא Source בשאילתה {n}")
-            out_blocks.append(b.replace("Source = מקור_גליונות,", src))
         else:
             out_blocks.append(b)
     added = []
@@ -134,7 +146,11 @@ def build_section(old_section: str) -> tuple[str, list[tuple[str, str]]]:
             raise SystemExit(f"שם כפול: {name}")
         out_blocks.append(f"shared {m_name(name)} = {body};\n\n")
         added.append((name, rtype))
-    return head + "".join(out_blocks), added
+    # רק מה שגליונות הפלט צריכים (+ Masterlist, שהטבלה שלו נקראת מהגליון) - כל השאר נמחק
+    named = {block_name(b): b for b in out_blocks}
+    keep = closure(named, [n for n, _, _ in OUTPUT_SHEETS] + KEEP_LOADED)
+    KEPT_QUERIES.clear(); KEPT_QUERIES.update(keep)
+    return head + "".join(b for b in out_blocks if block_name(b) in keep), added
 
 
 OUTPUT_NAMES = {n for n, _, _ in OUTPUT_SHEETS}
@@ -195,6 +211,15 @@ def patch_mashup(item_xml: bytes) -> tuple[bytes, str]:
     mrest = meta[8 + mlen:]
     items = "".join(meta_item(nm, rt) for nm, rt in added)
     mxml = mxml.replace("</Items>", items + "</Items>", 1)
+    # פריטי metadata של שאילתות שנמחקו
+    def keep_item(m):
+        path = urllib.parse.unquote(m.group(1))
+        if not path.startswith("Section1/"):
+            return m.group(0)
+        q = path[len("Section1/"):]
+        return m.group(0) if any(q == k or q.startswith(k + "/") for k in KEPT_QUERIES) else ""
+    mxml = re.sub(r"<Item><ItemLocation><ItemType>Formula</ItemType><ItemPath>([^<]*)</ItemPath></ItemLocation>.*?</Item>",
+                  keep_item, mxml, flags=re.S)
     mxml_b = b"\xef\xbb\xbf" + mxml.encode("utf-8")
     new_meta = struct.pack("<II", mver, len(mxml_b)) + mxml_b + mrest
 
@@ -209,6 +234,93 @@ def patch_mashup(item_xml: bytes) -> tuple[bytes, str]:
 XQ = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
 REL = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
 PLACEHOLDER = "מפתח"  # עמודה שקיימת בכל גליונות הפלט; ברענון הראשון אקסל מעדכן את הטבלה לכל העמודות
+
+
+KEEP_SHEETS = ["Masterlist"]
+
+
+def prune_workbook(parts: dict) -> None:
+    """משאיר בקובץ רק את הגליונות שב-KEEP_SHEETS (וטבלאותיהם), ואת החיבורים של השאילתות שנשארו."""
+    wb = parts["xl/workbook.xml"].decode("utf-8")
+    rels = parts["xl/_rels/workbook.xml.rels"].decode("utf-8")
+    ct = parts["[Content_Types].xml"].decode("utf-8")
+    rel_target = {}
+    for m in re.finditer(r"<Relationship [^>]*/>", rels):
+        a = dict(re.findall(r'(\w+)="([^"]*)"', m.group(0)))
+        rel_target[a["Id"]] = a
+    sheets = re.findall(r'<sheet [^>]*/>', wb)
+    removed_parts, kept_index, removed_rids, new_index = [], {}, [], 0
+    for i, s in enumerate(sheets):
+        name = re.search(r'name="([^"]+)"', s).group(1)
+        rid = re.search(r'r:id="([^"]+)"', s).group(1)
+        if name in KEEP_SHEETS:
+            kept_index[i] = new_index; new_index += 1
+            continue
+        wb = wb.replace(s, "")
+        removed_rids.append(rid)
+        sheet_part = "xl/" + rel_target[rid]["Target"].lstrip("/").replace("xl/", "", 1)
+        removed_parts.append(sheet_part)
+        srels = sheet_part.replace("worksheets/", "worksheets/_rels/") + ".rels"
+        if srels in parts:
+            removed_parts.append(srels)
+            # queryTable שמקושר לגליון ישירות (בלי טבלה)
+            for q in re.findall(r'Target="\.\./queryTables/([^"]+)"', parts[srels].decode("utf-8")):
+                removed_parts.append("xl/queryTables/" + q)
+            for tgt in re.findall(r'Target="\.\./tables/([^"]+)"', parts[srels].decode("utf-8")):
+                tp = "xl/tables/" + tgt
+                removed_parts.append(tp)
+                trels = "xl/tables/_rels/" + tgt + ".rels"
+                if trels in parts:
+                    removed_parts.append(trels)
+                    for q in re.findall(r'Target="\.\./queryTables/([^"]+)"', parts[trels].decode("utf-8")):
+                        removed_parts.append("xl/queryTables/" + q)
+    # calcChain מתייחס לתאים בגליונות שנמחקו - אקסל בונה אותו מחדש
+    for rid, a in rel_target.items():
+        if a["Target"].endswith("calcChain.xml"):
+            removed_rids.append(rid); removed_parts.append("xl/calcChain.xml")
+
+    def fix_defined(m):
+        d = m.group(0)
+        ls = re.search(r'localSheetId="(\d+)"', d)
+        if ls:
+            i = int(ls.group(1))
+            return "" if i not in kept_index else d.replace(ls.group(0), f'localSheetId="{kept_index[i]}"')
+        return d if any(k in d for k in KEEP_SHEETS) or "!" not in d else ""
+    wb = re.sub(r"<definedName [^>]*>.*?</definedName>", fix_defined, wb)
+    wb = re.sub(r"<definedNames></definedNames>", "", wb)
+    wb = re.sub(r'(firstSheet|activeTab)="\d+"', r'\1="0"', wb)
+    parts["xl/workbook.xml"] = wb.encode("utf-8")
+    for rid in removed_rids:
+        rels = re.sub(rf'<Relationship [^>]*Id="{rid}"[^>]*/>', "", rels)
+    parts["xl/_rels/workbook.xml.rels"] = rels.encode("utf-8")
+    for pp in removed_parts:
+        parts.pop(pp, None)
+        ct = re.sub(rf'<Override PartName="/{re.escape(pp)}"[^>]*/>', "", ct)
+    parts["[Content_Types].xml"] = ct.encode("utf-8")
+
+    # חיבורים: רק של שאילתות שנשארו
+    conns = parts["xl/connections.xml"].decode("utf-8")
+    def keep_conn(m):
+        loc = re.search(r"Location=(?:&quot;(.*?)&quot;|([^;]*));", m.group(0))
+        q = (loc.group(1) or loc.group(2)) if loc else None
+        q = q.replace("&quot;&quot;", '"') if q else q
+        return m.group(0) if q in KEPT_QUERIES else ""
+    parts["xl/connections.xml"] = re.sub(r"<connection [^>]*>.*?</connection>", keep_conn, conns, flags=re.S).encode("utf-8")
+
+
+def write_app_xml(parts: dict) -> None:
+    names = re.findall(r'<sheet name="([^"]+)"', parts["xl/workbook.xml"].decode("utf-8"))
+    lst = "".join(f"<vt:lpstr>{n}</vt:lpstr>" for n in names)
+    parts["docProps/app.xml"] = (
+        '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'
+        '<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties" '
+        'xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes">'
+        '<Application>Microsoft Excel</Application><DocSecurity>0</DocSecurity><ScaleCrop>false</ScaleCrop>'
+        f'<HeadingPairs><vt:vector size="2" baseType="variant"><vt:variant><vt:lpstr>Worksheets</vt:lpstr></vt:variant>'
+        f'<vt:variant><vt:i4>{len(names)}</vt:i4></vt:variant></vt:vector></HeadingPairs>'
+        f'<TitlesOfParts><vt:vector size="{len(names)}" baseType="lpstr">{lst}</vt:vector></TitlesOfParts>'
+        '<LinksUpToDate>false</LinksUpToDate><SharedDoc>false</SharedDoc><HyperlinksChanged>false</HyperlinksChanged>'
+        '<AppVersion>16.0300</AppVersion></Properties>').encode("utf-8")
 
 
 def add_loaded_tables(parts: dict) -> None:
@@ -305,7 +417,9 @@ def main():
         return
 
     parts = {n: (new_item if n == "customXml/item1.xml" else zin.read(n)) for n in zin.namelist()}
+    prune_workbook(parts)
     add_loaded_tables(parts)
+    write_app_xml(parts)
     with zipfile.ZipFile(OUT, "w", zipfile.ZIP_DEFLATED) as zout:
         for n, data in parts.items():
             zout.writestr(n, data)

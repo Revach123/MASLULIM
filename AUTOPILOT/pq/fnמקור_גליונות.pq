@@ -128,12 +128,14 @@ let
             data63 = Table.SelectColumns(data0, List.FirstN(Table.ColumnNames(data0), 63)),
             // תאי שגיאה בקובץ המקור (#N/A, #VALUE! ...) -> ריק, אחרת כל השאילתה נכשלת ב-DataFormat.Error
             noErr  = Table.ReplaceErrorValues(data63, List.Transform(Table.ColumnNames(data63), each {_, null})),
-            // שורות/עמודות ריקות אחרי סוף הנתונים
-            data   = fnחיתוך_ריקים(noErr),
+            // שורות ריקות אחרי סוף הנתונים לא נכנסות (סינון מספר מסלול למטה), עמודות - תקרת 63 וחיתוך
+            // בעמודת האחוז. הגודל המוצהר בקובץ לא נקרא (InferSheetDimensions). אין צורך לחצוץ את כל הגליון לזיכרון.
+            data   = noErr,
             cols0  = Table.ColumnNames(data),
-            // תחילת הטבלה לא תמיד ב-A1: מחפשים את שורת הכותרות ב-50 השורות וה-20 העמודות הראשונות.
-            scanN  = List.Min({20, List.Count(cols0)}),
-            top    = Table.FirstN(data, 50),
+            // תחילת הטבלה לא תמיד ב-A1. כמו במקור: חיפוש רק ב-15 השורות וב-6 העמודות הראשונות
+            // (בכל הדוחות הכותרת מגיעה לכל היותר לשורה 10, עמודה C).
+            scanN  = List.Min({6, List.Count(cols0)}),
+            top    = Table.FirstN(data, 15),
             scan   = Table.ToRows(Table.SelectColumns(top, List.FirstN(cols0, scanN))),
             byTrack = List.PositionOf(
                          List.Transform(scan, (r) => List.AnyTrue(List.Transform(r, each Text.Contains(AsText(_), "מספר מסלול")))),
@@ -202,8 +204,8 @@ let
             lid   = parts{0},
             rtype = Record.FieldOrDefault([gm = "גמל", pn = "פנסיה", #"in" = "ביטוח", ca = "הבטחת תשואה"], parts{1}, parts{1}),
             // InferSheetDimensions: גודל הגליון לפי התאים בפועל ולא לפי ה-dimension שבקובץ
-            // בלי Binary.Buffer: הקובץ לא נטען כולו לזיכרון; נקראים רק חלקי הגליונות המבוקשים
-            wb    = Excel.Workbook(f[Content], [DelayTypes = true, InferSheetDimensions = true]),
+            // כמו במקור: הקובץ נקרא פעם אחת (Binary.Buffer) ולא מחדש לכל גליון
+            wb    = Excel.Workbook(Binary.Buffer(f[Content]), [DelayTypes = true, InferSheetDimensions = true]),
             sh    = Table.SelectRows(wb, each [Kind] = "Sheet"),
             withC = Table.AddColumn(sh, "Category", each CanonSheet([Name]), type text),
             keep  = Table.SelectRows(withC, each List.Contains(Wanted, [Category])),
