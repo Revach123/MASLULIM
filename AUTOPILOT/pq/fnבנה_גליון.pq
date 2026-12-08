@@ -1,6 +1,6 @@
 // fnבנה_גליון - בונה גליון פלט אחד מכל הדוחות: כל העמודות מהקבצים, ובנוסף:
 //   חברה, סוג דוח, סוג קרן, שם מסלול, סוג מסלול (מנורמל, מ-Masterlist), גליון מקור,
-//   כשרות המסלול (עמודה לכל כשרות, מטבלת כשרות_מסלולים).
+//   כשרות המסלול (עמודה לכל כשרות, מהשאילתה "כשרות מסלולים - revach").
 // kind:
 //   "רגיל"         - בלי תוספות.
 //   "קרנות"        - כשרות הקרן לכל שורה (מנתוני קרנות): עמודה לכל כשרות.
@@ -41,10 +41,15 @@ let
              {"חברה", "חברה (לפי ח.פ.)"}),
     J4 = Table.RenameColumns(J3, {{"חברה_", "חברה"}}),
 
-    // ── 3. כשרות המסלול ──
-    KT     = כשרות_מסלולים,
-    KCols  = List.RemoveItems(Table.ColumnNames(KT), {"מפתח"}),
-    J5     = Table.ExpandTableColumn(Table.NestedJoin(J4, {"מפתח"}, KT, {"מפתח"}, "K", JoinKind.LeftOuter), "K", KCols),
+    // ── 3. כשרות המסלול (מהריפו revach, לפי מספר מסלול) ──
+    KR     = try Table.Buffer(#"כשרות מסלולים - revach") otherwise #table({"מספר מסלול"}, {}),
+    KCols0 = List.RemoveItems(Table.ColumnNames(KR), {"מספר מסלול"}),
+    KCols  = List.Transform(KCols0, each "מסלול - " & _),
+    KT     = Table.RenameColumns(KR, List.Zip({KCols0, KCols})),
+    J4b    = Table.AddColumn(J4, "_trk", each AsText([מספר מסלול]), type text),
+    J5     = Table.RemoveColumns(
+                 Table.ExpandTableColumn(Table.NestedJoin(J4b, {"_trk"}, KT, {"מספר מסלול"}, "K", JoinKind.LeftOuter), "K", KCols),
+                 {"_trk"}),
 
     // ── 4. תוספות לפי סוג הגליון ──
     SecKey = (v as any) as record =>

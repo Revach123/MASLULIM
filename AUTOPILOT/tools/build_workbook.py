@@ -3,9 +3,7 @@
 מה הסקריפט עושה (הקובץ המקורי לא משתנה):
   1. מחליף בקובץ את FileList ואת מקור_גליונות בגרסאות החדשות.
   2. מוסיף את השאילתות החדשות (הגדרות, מניפסט, FileList_GitHub, FileList_מקומי, fnבחירת_דוחות,
-     כשרות_מסלולים, רשימת הרב לוין, fnבנה_גליון) ושאילתה לכל גליון פלט (Connection only).
-  3. מוסיף גליון "כשרות מסלולים" עם הטבלה טבלת_כשרות_מסלולים (מסלולים ששמם כולל הלכה/כשר,
-     מתוך גליון Masterlist), למילוי ידני.
+     כשרות מסלולים - revach, רשימת הרב לוין, fnבנה_גליון) ושאילתה לכל גליון פלט (Connection only).
 
 שימוש:
     python AUTOPILOT/tools/build_workbook.py [--check-only]
@@ -36,7 +34,7 @@ QUERIES = [
     ("FileList_מקומי", "FileList_מקומי.pq", "sTable"),
     ("FileList", "FileList.pq", "sTable"),
     ("מקור_גליונות", "מקור_גליונות.pq", "sTable"),
-    ("כשרות_מסלולים", "כשרות_מסלולים.pq", "sTable"),
+    ("כשרות מסלולים - revach", "כשרות_מסלולים_revach.pq", "sTable"),
     ("רשימת הרב לוין", "רשימת_הרב_לוין.pq", "sTable"),
     ("fnבנה_גליון", "fnבנה_גליון.pq", "sFunction"),
 ]
@@ -69,9 +67,6 @@ OUTPUT_SHEETS = [
     ("יתרות התחייבות להשקעה", ["יתרות התחייבות להשקעה"], None),
 ]
 
-KASHRUT_SHEET = "כשרות מסלולים"
-KASHRUT_TABLE = "טבלת_כשרות_מסלולים"
-KASHRUT_COLS = ["גלאט הון", "עדה חרדית", "תשואה כהלכה", "הרב דביר"]
 
 
 def m_str(s: str) -> str:
@@ -186,62 +181,6 @@ def patch_mashup(item_xml: bytes) -> tuple[bytes, str]:
     return b"\xff\xfe" + new_text.encode("utf-16-le"), section
 
 
-def col_letter(i: int) -> str:
-    s = ""
-    i += 1
-    while i:
-        i, r = divmod(i - 1, 26)
-        s = chr(65 + r) + s
-    return s
-
-
-def kashrut_rows(src_zip: zipfile.ZipFile) -> list[list[str]]:
-    from python_calamine import CalamineWorkbook
-    wb = CalamineWorkbook.from_filelike(io.BytesIO(SRC.read_bytes()))
-    d = wb.get_sheet_by_name("Masterlist").to_python()
-    h = d[0]
-    ix = {c: h.index(c) for c in ("מפתח", "חברה", "שם מסלול", "סוג מסלול")}
-    rows = []
-    for r in d[1:]:
-        name = str(r[ix["שם מסלול"]] or "")
-        if "הלכה" in name or "כשר" in name:
-            rows.append([str(r[ix[c]] or "") for c in ("מפתח", "חברה", "שם מסלול", "סוג מסלול")] + [""] * len(KASHRUT_COLS))
-    rows.sort(key=lambda r: (r[1], r[2]))
-    return rows
-
-
-def sheet_xml(header: list[str], rows: list[list[str]]) -> str:
-    def cell(ref, v):
-        if v == "":
-            return ""
-        return f'<c r="{ref}" t="inlineStr"><is><t>{escape(v)}</t></is></c>'
-    out = []
-    for ri, r in enumerate([header] + rows, start=1):
-        cells = "".join(cell(f"{col_letter(ci)}{ri}", v) for ci, v in enumerate(r))
-        out.append(f'<row r="{ri}">{cells}</row>')
-    last = f"{col_letter(len(header) - 1)}{len(rows) + 1}"
-    return ('<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'
-            '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" '
-            'xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">'
-            f'<dimension ref="A1:{last}"/><sheetViews><sheetView rightToLeft="1" workbookViewId="0"/></sheetViews>'
-            '<sheetFormatPr defaultRowHeight="15"/>'
-            '<cols><col min="1" max="1" width="18" customWidth="1"/><col min="2" max="2" width="14" customWidth="1"/>'
-            '<col min="3" max="3" width="40" customWidth="1"/><col min="4" max="8" width="14" customWidth="1"/></cols>'
-            f'<sheetData>{"".join(out)}</sheetData>'
-            '<pageMargins left="0.7" right="0.7" top="0.75" bottom="0.75" header="0.3" footer="0.3"/>'
-            '<tableParts count="1"><tablePart r:id="rId1"/></tableParts></worksheet>'), last
-
-
-def table_xml(tid: int, header: list[str], ref: str) -> str:
-    cols = "".join(f'<tableColumn id="{i + 1}" name="{escape(h)}"/>' for i, h in enumerate(header))
-    return ('<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'
-            f'<table xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" id="{tid}" '
-            f'name="{KASHRUT_TABLE}" displayName="{KASHRUT_TABLE}" ref="{ref}" totalsRowShown="0">'
-            f'<autoFilter ref="{ref}"/><tableColumns count="{len(header)}">{cols}</tableColumns>'
-            '<tableStyleInfo name="TableStyleMedium2" showFirstColumn="0" showLastColumn="0" '
-            'showRowStripes="1" showColumnStripes="0"/></table>')
-
-
 def main():
     check_only = "--check-only" in sys.argv
     zin = zipfile.ZipFile(SRC)
@@ -251,56 +190,15 @@ def main():
         print("נכתב", PQ / "_Section1.m")
         return
 
-    names = zin.namelist()
-    sheet_nums = [int(m.group(1)) for n in names if (m := re.match(r"xl/worksheets/sheet(\d+)\.xml$", n))]
-    table_nums = [int(m.group(1)) for n in names if (m := re.match(r"xl/tables/table(\d+)\.xml$", n))]
-    sn, tn = max(sheet_nums) + 1, max(table_nums) + 1
-    table_ids = [int(re.search(rb'<table [^>]*\bid="(\d+)"', zin.read(f"xl/tables/table{i}.xml")).group(1)) for i in table_nums]
-    tid = max(table_ids) + 1
-
-    header = ["מפתח", "חברה", "שם מסלול", "סוג מסלול"] + KASHRUT_COLS
-    rows = kashrut_rows(zin)
-    sxml, last = sheet_xml(header, rows)
-    txml = table_xml(tid, header, f"A1:{last}")
-
-    wb = zin.read("xl/workbook.xml").decode("utf-8")
-    if f'name="{KASHRUT_SHEET}"' in wb:
-        raise SystemExit("הגליון כבר קיים")
-    rels = zin.read("xl/_rels/workbook.xml.rels").decode("utf-8")
-    rid_nums = [int(x) for x in re.findall(r'Id="rId(\d+)"', rels)]
-    rid = f"rId{max(rid_nums) + 1}"
-    sheet_id = max(int(x) for x in re.findall(r'<sheet [^>]*sheetId="(\d+)"', wb)) + 1
-    wb = wb.replace("</sheets>", f'<sheet name="{KASHRUT_SHEET}" sheetId="{sheet_id}" r:id="{rid}"/></sheets>', 1)
-    rels = rels.replace("</Relationships>",
-                        f'<Relationship Id="{rid}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" '
-                        f'Target="worksheets/sheet{sn}.xml"/></Relationships>', 1)
-    ct = zin.read("[Content_Types].xml").decode("utf-8")
-    ct = ct.replace("</Types>",
-                    f'<Override PartName="/xl/worksheets/sheet{sn}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>'
-                    f'<Override PartName="/xl/tables/table{tn}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.table+xml"/></Types>', 1)
-    srels = ('<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'
-             '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
-             f'<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/table" Target="../tables/table{tn}.xml"/>'
-             '</Relationships>')
-
     with zipfile.ZipFile(OUT, "w", zipfile.ZIP_DEFLATED) as zout:
         for info in zin.infolist():
             n = info.filename
             if n == "customXml/item1.xml":
                 data = new_item
-            elif n == "xl/workbook.xml":
-                data = wb.encode("utf-8")
-            elif n == "xl/_rels/workbook.xml.rels":
-                data = rels.encode("utf-8")
-            elif n == "[Content_Types].xml":
-                data = ct.encode("utf-8")
             else:
                 data = zin.read(n)
             zout.writestr(info, data)
-        zout.writestr(f"xl/worksheets/sheet{sn}.xml", sxml.encode("utf-8"))
-        zout.writestr(f"xl/worksheets/_rels/sheet{sn}.xml.rels", srels.encode("utf-8"))
-        zout.writestr(f"xl/tables/table{tn}.xml", txml.encode("utf-8"))
-    print("נכתב", OUT, f"({len(rows)} מסלולים בטבלת הכשרות)")
+    print("נכתב", OUT)
 
 
 if __name__ == "__main__":
