@@ -6,3 +6,6 @@ out/
 .cache/
 policy/_home/
 returns/_home/
+
+# Excel lock files (created while a workbook is open)
+~$*
