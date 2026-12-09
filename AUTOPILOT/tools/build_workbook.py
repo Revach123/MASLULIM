@@ -112,6 +112,25 @@ def closure(blocks: dict, roots) -> set:
     return need
 
 
+# תיקונים בשאילתות המקור (שאר הקוד שלהן נשמר כמו שהוא).
+# חיפוש שם חברה ב-שמות_חברה: "{0}?[Column2]" נכשל ב-"cannot apply field access to the type Null"
+# כשאין התאמה (שם חברה חדש במאגר) או כשהשם ריק - והשגיאה מפילה את Masterlist כולה.
+# הגרסה הבטוחה מחזירה את השם המקורי בכל מקרה כזה.
+UNSAFE_NAME_LOOKUP = "Table.SelectRows(שמות_חברה, each Text.Contains(currentValue, [Column1])){0}?[Column2] ?? currentValue"
+SAFE_NAME_LOOKUP = ("List.First(Table.SelectRows(שמות_חברה, each currentValue <> null and [Column1] <> null and [Column1] <> \"\" "
+                    "and Text.Contains(Text.From(currentValue), Text.From([Column1])))[Column2], null) ?? currentValue")
+ORIGINAL_PATCHES = [(UNSAFE_NAME_LOOKUP, SAFE_NAME_LOOKUP)]
+
+
+def patch_original(block: str) -> str:
+    for old, new in ORIGINAL_PATCHES:
+        block = block.replace(old, new)
+    # הגנה מלאה: אף צורה של גישה לשדה על תוצאה אופציונלית ("}?[" ) לא נשארת בלי טיפול
+    if re.search(r"\}\?\[", block):
+        raise SystemExit(f"גישה לא בטוחה לשדה ב-{block_name(block)}")
+    return block
+
+
 def build_section(old_section: str) -> tuple[str, list[tuple[str, str]]]:
     """מחזיר (Section1.m חדש, רשימת (שם, ResultType) של שאילתות חדשות)."""
     # פירוק ל-shared blocks
@@ -128,6 +147,7 @@ def build_section(old_section: str) -> tuple[str, list[tuple[str, str]]]:
         body = "fnבנה_גליון({" + ", ".join(m_str(c) for c in cats) + "}, " + (m_str(kind) if kind else "null") + ")"
         new_defs.append((name, body, "sTable"))
 
+    blocks = [patch_original(b) for b in blocks]
     replaced = set()
     out_blocks = []
     for b in blocks:

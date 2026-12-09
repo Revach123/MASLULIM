@@ -183,7 +183,8 @@ let
                             cleaned  = Table.TransformColumns(renamed, List.Transform(final, each {_, CleanCell})),
                             descCols = List.RemoveItems(final, {"מספר קופה/קרן/ח.פ. עבור חברת ביטוח", "מספר מסלול", PctCol}),
                             f1 = Table.SelectRows(cleaned, each not IsEmpty([מספר מסלול])),
-                            f2 = if List.Contains(final, PctCol) then Table.SelectRows(f1, each not IsEmpty(Record.Field(_, PctCol))) else f1,
+                            // כל שורה עם מספר מסלול ופרט כלשהו נכללת - גם בלי שיעור מנכסי ההשקעה (כל פיסת מידע נכנסת)
+                            f2 = f1,
                             // שורה בלי שום פרט מלבד מספר מסלול/אחוז (למשל "ריק במקור" בכל התאים) - לא נכללת
                             f3 = if List.IsEmpty(descCols) then f2 else Table.SelectRows(f2, (r) => List.AnyTrue(List.Transform(descCols, (c) => not IsEmpty(Record.Field(r, c))))),
                             keyed  = Table.AddColumn(f3, "מפתח", each legalId & "_" & AsText([מספר מסלול]), type text),
