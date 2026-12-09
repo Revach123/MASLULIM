@@ -118,6 +118,18 @@ let
     CleanCell = (v as any) as any => if v is text and IsPlaceholderText(v) then null else v,
     IsEmpty = (v as any) as logical => v = null or (v is text and Text.Trim(v) = ""),
 
+    // שם הגוף המוסדי מגליון "עמוד פתיחה" של הדוח (שורת "יש לבחור את הגוף המוסדי:").
+    // משמש לדוחות הבטחת תשואה, שאין להם פרטי מסלול ב-Masterlist.
+    ReportCompany = (wb as table) as nullable text =>
+        let
+            s    = Table.SelectRows(wb, each [Kind] = "Sheet" and Text.Trim([Name]) = "עמוד פתיחה"),
+            rows = if Table.IsEmpty(s) then {} else List.FirstN(Table.ToRows(s{0}[Data]), 30),
+            hit  = List.First(List.Select(rows, (r) => List.AnyTrue(List.Transform(r, each _ is text and Text.Contains(_, "הגוף המוסדי")))), null),
+            vals = if hit = null then {} else
+                       List.Select(hit, each not IsEmpty(_) and not (_ is text and (IsPlaceholderText(_) or Text.Contains(_, "הגוף המוסדי"))))
+        in
+            if List.IsEmpty(vals) then null else Text.Trim(Text.From(List.Last(vals))),
+
     ErrRow = (legalId as text, reason as text) as table =>
         #table(type table [מפתח = text, #"סטטוס" = text, #"סיבה" = text], {{legalId & "_שגיאה", "שגיאה", reason}}),
 
@@ -210,10 +222,14 @@ let
             sh    = Table.SelectRows(wb, each [Kind] = "Sheet"),
             withC = Table.AddColumn(sh, "Category", each CanonSheet([Name]), type text),
             keep  = Table.SelectRows(withC, each List.Contains(Wanted, [Category])),
+            // הבטחת תשואה: שם החברה מהדוח עצמו (לא מ-Masterlist)
+            corp  = if rtype = "הבטחת תשואה" and not Table.IsEmpty(keep) then (try ReportCompany(wb) otherwise null) else null,
             recs  = List.Transform(Table.ToRecords(keep), (s) =>
                 let
                     a      = try Norm(s[Data], lid, rtype),
-                    tbl    = if a[HasError] then ErrRow(lid, "שגיאה: " & a[Error][Message]) else a[Value],
+                    tbl0   = if a[HasError] then ErrRow(lid, "שגיאה: " & a[Error][Message]) else a[Value],
+                    tbl    = if rtype = "הבטחת תשואה" and not a[HasError]
+                             then Table.AddColumn(tbl0, "גוף מוסדי (דוח)", each corp, type nullable text) else tbl0,
                     status = if List.Contains(Table.ColumnNames(tbl), "סיבה") then "שגיאה" else "מידע"
                 in
                     [Category = s[Category], LegalId = lid, #"מידע" = status, Clean = tbl])

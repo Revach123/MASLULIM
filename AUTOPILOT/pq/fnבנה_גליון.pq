@@ -41,17 +41,35 @@ let
     J3 = Table.RemoveColumns(
              Table.AddColumn(J2, "חברה_", each [חברה] ?? [#"חברה (לפי ח.פ.)"], type text),
              {"חברה", "חברה (לפי ח.פ.)"}),
-    J4 = Table.RenameColumns(J3, {{"חברה_", "חברה"}}),
+    J4a = Table.RenameColumns(J3, {{"חברה_", "חברה"}}),
+
+    // ── 2א. הבטחת תשואה: בלי שום פרט מ-Masterlist (מספרי המסלול שלהם אינם מסלולי גמל/פנסיה/ביטוח) ──
+    //   סוג קרן = "הבטחת תשואה", שם מסלול / סוג מסלול ריקים, חברה = הגוף המוסדי מהדוח (בשם המקוצר מ-שמות_חברה).
+    Names     = try List.Buffer(Table.ToRows(NoErr(שמות_חברה))) otherwise {},
+    ShortName = (v as any) as nullable text =>
+        if v = null then null else
+        let t   = Text.From(v),
+            hit = List.First(List.Select(Names, each _{0} <> null and _{0} <> "" and Text.Contains(t, Text.From(_{0}))), null)
+        in  Text.Trim(if hit = null then t else Text.From(hit{1})),
+    IsCA   = (r as record) as logical => Record.FieldOrDefault(r, "סוג דוח", null) = "הבטחת תשואה",
+    CA1    = Table.AddColumn(J4a, "_ca", each IsCA(_), type logical),
+    CA2    = Table.AddColumn(CA1, "חברה_", each if [_ca] then ShortName(Record.FieldOrDefault(_, "גוף מוסדי (דוח)", null)) else [חברה], type nullable text),
+    CA3    = Table.AddColumn(CA2, "סוג קרן_", each if [_ca] then "הבטחת תשואה" else [סוג קרן], type nullable text),
+    CA4    = Table.AddColumn(CA3, "שם מסלול_", each if [_ca] then null else [שם מסלול]),
+    CA5    = Table.AddColumn(CA4, "סוג מסלול_", each if [_ca] then null else [סוג מסלול]),
+    CA6    = Table.RemoveColumns(CA5, {"חברה", "סוג קרן", "שם מסלול", "סוג מסלול", "גוף מוסדי (דוח)"}, MissingField.Ignore),
+    J4     = Table.RenameColumns(CA6, {{"חברה_", "חברה"}, {"סוג קרן_", "סוג קרן"}, {"שם מסלול_", "שם מסלול"}, {"סוג מסלול_", "סוג מסלול"}}),
 
     // ── 3. כשרות המסלול (מהשאילתה "כשרות מסלולים": קובץ הכשרות + גיליון העדה), לפי מספר מסלול ──
     KR     = try Table.Buffer(NoErr(#"כשרות מסלולים")) otherwise #table({"מספר מסלול"}, {}),
     KCols0 = List.RemoveItems(Table.ColumnNames(KR), {"מספר מסלול"}),
     KCols  = List.Transform(KCols0, each "מסלול - " & _),
     KT     = Table.RenameColumns(KR, List.Zip({KCols0, KCols})),
-    J4b    = Table.AddColumn(J4, "_trk", each AsText([מספר מסלול]), type text),
+    // הבטחת תשואה: לא מצטרפת לכשרות מסלולים (מספר המסלול שלהם אינו מסלול ברשימות הכשרות)
+    J4b    = Table.AddColumn(J4, "_trk", each if [_ca] then "#הבטחת תשואה" else AsText([מספר מסלול]), type text),
     J5     = Table.RemoveColumns(
                  Table.ExpandTableColumn(Table.NestedJoin(J4b, {"_trk"}, KT, {"מספר מסלול"}, "K", JoinKind.LeftOuter), "K", KCols),
-                 {"_trk"}),
+                 {"_trk", "_ca"}),
 
     // ── 4. תוספות לפי סוג הגליון ──
     SecKey = (v as any) as record =>
