@@ -1,7 +1,7 @@
 {
  "legal_id": "520024647",
  "company": "כלל חברה לביטוח בע\"מ",
- "taken": "2026-12-08T16:35:18+00:00",
+ "taken": "2026-12-09T18:52:17+00:00",
  "pages": {
   "https://www.clalbit.co.il/aboutclalinsurance/generalreports/?txtTabId=1&txtReportsYearId=2026&txtCompanyId=2&txtReportTypeId=20": {
    "product": "ביטוח",
@@ -2871,7 +2871,7 @@
    "product": "ביטוח",
    "status": 200,
    "method": "browser",
-   "text_hash": "61ab36bcd2e64b0b5019af9938ce3dcd6f03386a",
+   "text_hash": "db348c7cb86eba2c7d84151e46c0561fda8439f5",
    "text_head": "דלג לתוכן צור קשר מפת אתר ביטוח חיסכון ופיננסים הלוואות ומשכנתאות ביטוח אשראי תביעות קריירה פורטלים לחשבון שלך דף הבית > State Street Investment כלל & State Street Investment Management כלל ו- State Street Investment Management משתפות פעולה במטרה להנגיש לציבור בישראל הזדמנויות השקעה יוצאות דופן בחו\"ל, עם אחד ממנהלי ההשקעות הגדולים בעולם. שותפות זו מנגישה לכל לקוח את האפשרות ליהנות משירותי ניהול ההשקעות של State Street שבעבר היו זמינים רק למשקיעים גדולים. הכירו את State Street Investment Management סטנדרט חדש בניהול השקעות State Street Investment Management הינה זרוע ההשקעות של בנק State Street",
    "items": [
     {
@@ -3077,6 +3077,22 @@
     {
      "text": "הפרשות לפנסיה",
      "href": "https://www.clalbit.co.il/pension/faq/pensiontips/",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "הלוואה מקרן הפנסיה",
+     "href": "https://www.clalbit.co.il/loansandmortgage/pensionloans/",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "הלוואה מקופת גמל והשתלמות",
+     "href": "https://www.clalbit.co.il/loansandmortgage/gemelloans/",
      "year": null,
      "iframe": false,
      "doc": false,
