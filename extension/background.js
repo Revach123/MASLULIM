@@ -669,6 +669,22 @@ async function checkSelfUpdate() {
     }
   } catch (e) {}
 }
+// כפתור "טען גרסה" בחלונית: טוען מחדש את התוסף מהתיקייה בדיסק (לא באמצע ריצה).
+// אם בדיסק אותה גרסה כמו הטעונה ו-GitHub חדש יותר - התיקייה עוד לא עודכנה; מחזירים הודעה בלי לטעון.
+async function reloadFromDisk() {
+  const loaded = chrome.runtime.getManifest().version;
+  const { status } = await chrome.storage.local.get("status");
+  if (policyRunning || status?.running) return { ok: false, text: "יש ריצה פעילה - אפשר לטעון גרסה אחרי שתסתיים" };
+  let disk = loaded;
+  try { disk = (await (await fetch(chrome.runtime.getURL("manifest.json"), { cache: "no-store" })).json()).version || loaded; } catch (e) {}
+  const remote = status?.extRemoteVersion;
+  if (disk === loaded && remote && remote !== loaded) {
+    return { ok: false, text: `בתיקיית התוסף עדיין גרסה ${disk} (ב-GitHub ${remote}). המשימה המתוזמנת מעדכנת אותה עד שעה, או הרץ: Start-ScheduledTask -TaskName "MASLULIM extension update"` };
+  }
+  await setStatus({ extReloaded: { from: loaded, to: disk, at: Date.now() } });
+  setTimeout(() => chrome.runtime.reload(), 300);
+  return { ok: true, text: `טוען גרסה ${disk}...` };
+}
 chrome.alarms.get(SELF_UPDATE_ALARM).then((a) => { if (!a) chrome.alarms.create(SELF_UPDATE_ALARM, { periodInMinutes: 5, delayInMinutes: 1 }); });
 
 // ----- מדיניות השקעה: אתרים שחוסמים שרתי ענן (ר' policy.js) -----
@@ -748,6 +764,7 @@ chrome.notifications.onClicked.addListener(() => chrome.action.setBadgeText({ te
 chrome.runtime.onMessage.addListener((msg, _sender, sendResponse) => {
   if (msg?.type === "run-incremental") { runSafe("incremental").then(() => sendResponse({ ok: true })); return true; }
   if (msg?.type === "run-backfill") { runSafe("backfill").then(() => sendResponse({ ok: true })); return true; }
+  if (msg?.type === "reload-ext") { reloadFromDisk().then(sendResponse); return true; }
   if (msg?.type === "sync-local") { syncLocalFromArchive().then(() => sendResponse({ ok: true })); return true; }
   if (msg?.type === "check-update") { checkSelfUpdate().then(() => sendResponse({ ok: true })); return true; }
   if (msg?.type === "stop-policy") { requestPolicyStop(); sendResponse({ ok: true }); return false; }

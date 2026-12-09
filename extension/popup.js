@@ -184,6 +184,12 @@ document.getElementById("backfill").addEventListener("click", () => {
   });
 });
 
+document.getElementById("reload-ext").addEventListener("click", () => {
+  const m = document.getElementById("reload-msg");
+  m.textContent = "בודק...";
+  chrome.runtime.sendMessage({ type: "reload-ext" }, (r) => { m.textContent = (r && r.text) || ""; });
+});
+
 document.getElementById("sync-local").addEventListener("click", () => {
   busy(true, "שומר עותק מקומי מ-git...");
   chrome.runtime.sendMessage({ type: "sync-local" }, async () => {
