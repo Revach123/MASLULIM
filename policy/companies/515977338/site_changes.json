@@ -3,27 +3,36 @@
   "kind": "new_item",
   "page": "https://www.actaeon.co.il",
   "text": "(iframe)",
-  "href": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LfVWmUsAAAAAKV0y-CTPsC9inWdIAE4sAUM2xJq&co=aHR0cHM6Ly93d3cuYWN0YWVvbi5jby5pbDo0NDM.&hl=iw&type=v3&v=iIMlVqyIGPIhVKfa-y7tyNNN&size=invisible&badge=bottomleft&sa=Form&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=qhhkj3icb9o",
+  "href": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LfVWmUsAAAAAKV0y-CTPsC9inWdIAE4sAUM2xJq&co=aHR0cHM6Ly93d3cuYWN0YWVvbi5jby5pbDo0NDM.&hl=iw&type=v3&v=iIMlVqyIGPIhVKfa-y7tyNNN&size=invisible&badge=bottomleft&sa=Form&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=rvotf3ngrk2q",
   "legal_id": "515977338",
   "company": "אקטיון בע\"מ",
-  "detected": "2026-12-09T18:25:25+00:00"
+  "detected": "2026-12-10T20:12:29+00:00"
  },
  {
   "kind": "removed_item",
   "page": "https://www.actaeon.co.il",
   "text": "(iframe)",
-  "href": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LfVWmUsAAAAAKV0y-CTPsC9inWdIAE4sAUM2xJq&co=aHR0cHM6Ly93d3cuYWN0YWVvbi5jby5pbDo0NDM.&hl=iw&type=v3&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&badge=bottomleft&sa=Form&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=1okutau75cki",
-  "legal_id": "515977338",
-  "company": "אקטיון בע\"מ",
-  "detected": "2026-12-09T18:25:25+00:00"
- },
- {
-  "kind": "new_page",
-  "page": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LfVWmUsAAAAAKV0y-CTPsC9inWdIAE4sAUM2xJq&co=aHR0cHM6Ly93d3cuYWN0YWVvbi5jby5pbDo0NDM.&hl=iw&type=v3&v=iIMlVqyIGPIhVKfa-y7tyNNN&size=invisible&badge=bottomleft&sa=Form&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=qhhkj3icb9o",
-  "text": "0 items",
   "href": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LfVWmUsAAAAAKV0y-CTPsC9inWdIAE4sAUM2xJq&co=aHR0cHM6Ly93d3cuYWN0YWVvbi5jby5pbDo0NDM.&hl=iw&type=v3&v=iIMlVqyIGPIhVKfa-y7tyNNN&size=invisible&badge=bottomleft&sa=Form&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=qhhkj3icb9o",
   "legal_id": "515977338",
   "company": "אקטיון בע\"מ",
-  "detected": "2026-12-09T18:25:25+00:00"
+  "detected": "2026-12-10T20:12:29+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LfVWmUsAAAAAKV0y-CTPsC9inWdIAE4sAUM2xJq&co=aHR0cHM6Ly93d3cuYWN0YWVvbi5jby5pbDo0NDM.&hl=iw&type=v3&v=iIMlVqyIGPIhVKfa-y7tyNNN&size=invisible&badge=bottomleft&sa=Form&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=rvotf3ngrk2q",
+  "text": "0 items",
+  "href": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LfVWmUsAAAAAKV0y-CTPsC9inWdIAE4sAUM2xJq&co=aHR0cHM6Ly93d3cuYWN0YWVvbi5jby5pbDo0NDM.&hl=iw&type=v3&v=iIMlVqyIGPIhVKfa-y7tyNNN&size=invisible&badge=bottomleft&sa=Form&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=rvotf3ngrk2q",
+  "legal_id": "515977338",
+  "company": "אקטיון בע\"מ",
+  "detected": "2026-12-10T20:12:29+00:00"
+ },
+ {
+  "kind": "page_changed",
+  "page": "https://www.actaeon.co.il/",
+  "text": "טקסט העמוד השתנה (אותם קישורים)",
+  "href": "https://www.actaeon.co.il/",
+  "legal_id": "515977338",
+  "company": "אקטיון בע\"מ",
+  "detected": "2026-12-10T20:12:29+00:00"
  }
 ]
