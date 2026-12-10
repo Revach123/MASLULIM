@@ -1,7 +1,7 @@
 {
  "legal_id": "515447035",
  "company": "הפניקס חח\"י קופה מרכזית לקצבה בע\"מ",
- "taken": "2026-12-09T18:26:14+00:00",
+ "taken": "2026-12-10T20:07:35+00:00",
  "pages": {
   "https://www.fnx.co.il/pension-savings/iec-pension/": {
    "product": "פנסיה",
@@ -624,13 +624,21 @@
   "https://www.fnx.co.il/SPF/iframe-the-expected-investment-policy-2025.aspx": {
    "product": "פנסיה",
    "status": 200,
-   "method": "requests",
-   "text_hash": "1a254ffa0526ac440a53ed03abe137df138c0511",
-   "text_head": "מדיניות השקעה צפויה 2025 - הפניקס מדיניות השקעה צפויה 2025 מדיניות השקעה צפויה 2025 ייתכן שאתה מנסה לגשת לאתר זה מדפדפן מאובטח בשרת. הפוך קבצי Script לזמינים וטען מחדש דף זה. ביטוח מדיניות השקעה צפויה לשנת 2025 - עדכון יולי 2025 מדיניות השקעה צפויה לשנת 2025 - עדכון פברואר 2025 מדיניות השקעה צפויה לשנת 2025 << | < הבא | 1 | הקודם > | >> הורדת טפסים למחשב הורדה הטפסים שנבחרו יורדו למחשב שלך כקובץ Zip פנסיה מדיניות השקעה צפויה לשנת 2025 << | < הבא | 1 | הקודם > | >> הורדת טפסים למחשב הורדה הטפסים שנבחרו יורדו למחשב שלך כקובץ Zip גמל ‏‏מדיניות השקעה צפויה לשנת 2025 << | < הבא | 1 | הקודם > | >> ה",
+   "method": "browser",
+   "text_hash": "195d83c1b11164a04ebecf99a33637ee4ad4f336",
+   "text_head": " ביטוח מדיניות השקעה צפויה לשנת 2025 - עדכון יולי 2025 מדיניות השקעה צפויה לשנת 2025 - עדכון פברואר 2025 מדיניות השקעה צפויה לשנת 2025 << | < הבא | 1 | הקודם > | >> פנסיה מדיניות השקעה צפויה לשנת 2025 << | < הבא | 1 | הקודם > | >> גמל ‏‏מדיניות השקעה צפויה לשנת 2025 << | < הבא | 1 | הקודם > | >> השקעות אחראיות השקעות אחראיות 2025 << | < הבא | 1 | הקודם > | >> נגישות ",
    "items": [
     {
      "text": "‏‏מדיניות השקעה צפויה לשנת 2025",
      "href": "http://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/gemel2025.xls",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "‏‏מדיניות השקעה צפויה לשנת 2025",
+     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/gemel2025.xls",
      "year": "2025",
      "iframe": false,
      "doc": true,
@@ -645,6 +653,14 @@
      "internal": true
     },
     {
+     "text": "פנסיה מדיניות השקעה צפויה לשנת 2025 << | < הבא | 1 | הקודם > | >> הורדה",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-the-expected-investment-policy-2025.aspx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
      "text": "מדיניות השקעה צפויה לשנת 2025 - עדכון פברואר 2025",
      "href": "http://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/bituach2025-update0225.xlsx",
      "year": "2025",
@@ -653,8 +669,24 @@
      "internal": true
     },
     {
+     "text": "מדיניות השקעה צפויה לשנת 2025 - עדכון פברואר 2025",
+     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/bituach2025-update0225.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
      "text": "מדיניות השקעה צפויה לשנת 2025 - עדכון יולי 2025",
      "href": "http://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/bituach2025-update0725.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מדיניות השקעה צפויה לשנת 2025 - עדכון יולי 2025",
+     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/bituach2025-update0725.xlsx",
      "year": "2025",
      "iframe": false,
      "doc": true,
@@ -677,12 +709,44 @@
      "internal": true
     },
     {
+     "text": "מדיניות השקעה צפויה לשנת 2025",
+     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/bituach2025.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מדיניות השקעה צפויה לשנת 2025",
+     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/pension2025.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
      "text": "השקעות אחראיות 2025",
      "href": "http://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/responsible-investments-2025-he.pdf",
      "year": "2025",
      "iframe": false,
      "doc": true,
      "internal": true
+    },
+    {
+     "text": "השקעות אחראיות 2025",
+     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/responsible-investments-2025-he.pdf",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "להורדת מודול נגישות חינם",
+     "href": "http://www.negishim.org/",
+     "year": null,
+     "iframe": false,
+     "doc": true,
+     "internal": false
     }
    ]
   },
@@ -939,29 +1003,13 @@
   "https://www.fnx.co.il/SPF/iframe-the-expected-investment-policy-2022.aspx": {
    "product": "פנסיה",
    "status": 200,
-   "method": "browser",
-   "text_hash": "1efd75f5b4a05a18ccabc18342c3bfd1728dd2cf",
-   "text_head": " ביטוח מדיניות השקעה צפויה לשנת 2022 - עדכון יולי 2022 מדיניות השקעה צפויה לשנת 2022 - עדכון פברואר 2022 מדיניות השקעה צפויה לשנת 2022 מדיניות השקעה צפויה לשנת 2022 - אקסלנס אינווסט << | < הבא | 1 | הקודם > | >> גמל מדיניות השקעה צפויה לשנת 2022 מדיניות השקעה צפויה לשנת 2022 - גמל חיסכון לילד מדיניות השקעה צפויה לשנת 2022 - גמל להשקעה << | < הבא | 1 | הקודם > | >> פנסיה מדיניות השקעה צפויה לשנת 2022 - עדכון נובמבר 2022 מדיניות השקעה צפויה לשנת 2022 << | < הבא | 1 | הקודם > | >> השקעות אחראיות השקעות אחראיות << | < הבא | 1 | הקודם > | >> נגישות ",
+   "method": "requests",
+   "text_hash": "1efb7949ace2ad21efa3936965b8089f7381976b",
+   "text_head": "מדיניות השקעה צפויה 2022 - הפניקס מדיניות השקעה צפויה 2022 מדיניות השקעה צפויה 2022 ייתכן שאתה מנסה לגשת לאתר זה מדפדפן מאובטח בשרת. הפוך קבצי Script לזמינים וטען מחדש דף זה. ביטוח מדיניות השקעה צפויה לשנת 2022 - עדכון יולי 2022 מדיניות השקעה צפויה לשנת 2022 - עדכון פברואר 2022 מדיניות השקעה צפויה לשנת 2022 מדיניות השקעה צפויה לשנת 2022 - אקסלנס אינווסט << | < הבא | 1 | הקודם > | >> הורדת טפסים למחשב הורדה הטפסים שנבחרו יורדו למחשב שלך כקובץ Zip גמל מדיניות השקעה צפויה לשנת 2022 מדיניות השקעה צפויה לשנת 2022 - גמל חיסכון לילד מדיניות השקעה צפויה לשנת 2022 - גמל להשקעה << | < הבא | 1 | הקודם > ",
    "items": [
-    {
-     "text": "פנסיה מדיניות השקעה צפויה לשנת 2022 - עדכון נובמבר 2022 מדיניות השקעה צפויה לשנת 2022 << | < הבא | 1 | הקודם > | >> הורדה",
-     "href": "https://digital-content.fnx.co.il/SPF/iframe-the-expected-investment-policy-2022.aspx",
-     "year": "2022",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
     {
      "text": "מדיניות השקעה צפויה לשנת 2022 - עדכון פברואר 2022",
      "href": "http://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/bituach2022-update02-22.xls",
-     "year": "2022",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "מדיניות השקעה צפויה לשנת 2022 - עדכון פברואר 2022",
-     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/bituach2022-update02-22.xls",
      "year": "2022",
      "iframe": false,
      "doc": true,
@@ -976,24 +1024,8 @@
      "internal": true
     },
     {
-     "text": "מדיניות השקעה צפויה לשנת 2022 - עדכון נובמבר 2022",
-     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/pension2022-update11-22.xls",
-     "year": "2022",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
      "text": "מדיניות השקעה צפויה לשנת 2022 - עדכון יולי 2022",
      "href": "http://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/bituach2022-update07-22.xls",
-     "year": "2022",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "מדיניות השקעה צפויה לשנת 2022 - עדכון יולי 2022",
-     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/bituach2022-update07-22.xls",
      "year": "2022",
      "iframe": false,
      "doc": true,
@@ -1008,14 +1040,6 @@
      "internal": true
     },
     {
-     "text": "מדיניות השקעה צפויה לשנת 2022 - גמל להשקעה",
-     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/gemelashkaa2022.xls",
-     "year": "2022",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
      "text": "מדיניות השקעה צפויה לשנת 2022 - גמל חיסכון לילד",
      "href": "http://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/gemelpolicychild_2022.xls",
      "year": "2022",
@@ -1024,24 +1048,8 @@
      "internal": true
     },
     {
-     "text": "מדיניות השקעה צפויה לשנת 2022 - גמל חיסכון לילד",
-     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/gemelpolicychild_2022.xls",
-     "year": "2022",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
      "text": "מדיניות השקעה צפויה לשנת 2022 - אקסלנס אינווסט",
      "href": "http://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/xnesinvest2022.xls",
-     "year": "2022",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "מדיניות השקעה צפויה לשנת 2022 - אקסלנס אינווסט",
-     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/xnesinvest2022.xls",
      "year": "2022",
      "iframe": false,
      "doc": true,
@@ -1072,30 +1080,6 @@
      "internal": true
     },
     {
-     "text": "מדיניות השקעה צפויה לשנת 2022",
-     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/bituach2022.xls",
-     "year": "2022",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "מדיניות השקעה צפויה לשנת 2022",
-     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/gemel2022.xls",
-     "year": "2022",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "מדיניות השקעה צפויה לשנת 2022",
-     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/pension2022.xls",
-     "year": "2022",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
      "text": "השקעות אחראיות השקעות אחראיות << | < הבא | 1 | הקודם > | >> הורדת טפסים למחשב הורדה הטפסים שנבחרו יורדו למחשב שלך כקובץ Zip הורדה",
      "href": "https://www.fnx.co.il/SPF/iframe-the-expected-investment-policy-2022.aspx",
      "year": "2022",
@@ -1110,22 +1094,6 @@
      "iframe": false,
      "doc": true,
      "internal": true
-    },
-    {
-     "text": "השקעות אחראיות",
-     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/hashkaotachraiot2022.pdf",
-     "year": "2022",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "להורדת מודול נגישות חינם",
-     "href": "http://www.negishim.org/",
-     "year": null,
-     "iframe": false,
-     "doc": true,
-     "internal": false
     }
    ]
   },
