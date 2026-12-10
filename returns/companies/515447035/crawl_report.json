@@ -1,10 +1,12 @@
 {
  "legal_id": "515447035",
  "company": "הפניקס חח\"י קופה מרכזית לקצבה בע\"מ",
- "run": "2026-11-14T12:42:06+00:00",
+ "run": "2026-12-10T21:59:38+00:00",
  "errors": [
   "https://www.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx -> not_a_document",
-  "https://www.fnx.co.il/SPF/iframe-phoenix-general-pension-yield-components.aspx -> not_a_document"
+  "https://digital-content.fnx.co.il/SPF/iframe-phoenix-general-pension-yield-components.aspx -> not_a_document",
+  "https://www.fnx.co.il/SPF/iframe-phoenix-general-pension-yield-components.aspx -> not_a_document",
+  "https://www.fnx.co.il/SPF/iframe-basic-member-pension-fund-yield-components.aspx -> not_a_document"
  ],
  "seeds": {
   "config": 0,
@@ -20,13 +22,11 @@
   "queries": [],
   "urls": []
  },
- "pages": 9,
- "pages_failed": [
-  "https://www.fnx.co.il/SPF/: 404"
- ],
- "candidates": 23,
- "docs": 21,
- "new_docs": 0,
- "index_size": 69,
- "seconds": 1116
+ "pages": 10,
+ "pages_failed": [],
+ "candidates": 37,
+ "docs": 33,
+ "new_docs": 1,
+ "index_size": 70,
+ "seconds": 1153
 }
