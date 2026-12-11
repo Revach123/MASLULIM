@@ -1,7 +1,7 @@
 {
  "legal_id": "513026484",
  "company": "הפניקס פנסיה וגמל בע\"מ",
- "taken": "2026-12-10T19:58:20+00:00",
+ "taken": "2026-12-11T21:04:03+00:00",
  "pages": {
   "https://www.fnx.co.il/SPF/iframe-the-expected-investment-policy-2026.aspx": {
    "product": "ביטוח",
@@ -167,7 +167,7 @@
   },
   "https://www.fnx.co.il/SPF/iframe-the-expected-investment-policy-2024.aspx": {
    "product": "ביטוח",
-   "status": 200,
+   "status": 502,
    "method": "requests",
    "text_hash": "b8f4f32d22e5c924486b212c596dbb6db2953416",
    "text_head": "מדיניות השקעה צפויה 2024 - הפניקס מדיניות השקעה צפויה 2024 מדיניות השקעה צפויה 2024 ייתכן שאתה מנסה לגשת לאתר זה מדפדפן מאובטח בשרת. הפוך קבצי Script לזמינים וטען מחדש דף זה. ביטוח מדיניות השקעה צפויה לשנת 2024 - עדכון נובמבר 2024 מדיניות השקעה צפויה לשנת 2024 - עדכון יולי 2024 מדיניות השקעה צפויה לשנת 2024 - עדכון פברואר 2024 מדיניות השקעה צפויה לשנת 2024 << | < הבא | 1 | הקודם > | >> הורדת טפסים למחשב הורדה הטפסים שנבחרו יורדו למחשב שלך כקובץ Zip פנסיה מדיניות השקעה צפויה לשנת 2024 - עדכון יולי 2024 מדיניות השקעה צפויה לשנת 2024 - עדכון פברואר 2024 מדיניות השקעה צפויה לשנת 2024 << | < הבא | ",
@@ -513,15 +513,23 @@
    ]
   },
   "https://www.fnx.co.il/SPF/iframe-the-expected-investment-policy-2021.aspx": {
-   "product": "ביטוח",
+   "product": "פנסיה+גמל+ביטוח",
    "status": 200,
-   "method": "requests",
-   "text_hash": "bc6b4c5ee06fd291864d16c201d97cded6b24a02",
-   "text_head": "תחזית השקעה צפויה 2021 - הפניקס תחזית השקעה צפויה 2021 תחזית השקעה צפויה 2021 ייתכן שאתה מנסה לגשת לאתר זה מדפדפן מאובטח בשרת. הפוך קבצי Script לזמינים וטען מחדש דף זה. ביטוח מדיניות השקעה צפויה לשנת 2021 - עדכון מאי 2021 מדיניות השקעה צפויה לשנת 2021 - אקסלנס אינווסט - עדכון מאי 2021 מדיניות השקעה צפויה לשנת 2021 מדיניות השקעה צפויה לשנת 2021 - אקסלנס אינווסט פנסיה מדיניות השקעה צפויה לשנת 2021 - פנסיה - עדכון אפריל 2021 מדיניות השקעה צפויה לשנת 2021 גמל מדיניות השקעה צפויה לשנת 2021 - גמל חיסכון לילד עדכון אפריל 2021 מדיניות השקעה צפויה לשנת 2021 - גמל להשקעה - עדכון אפריל 2021 מדיניות השקעה",
+   "method": "browser",
+   "text_hash": "64ef156e44d73ecc17e4529a5d4415ff6d9e377b",
+   "text_head": " ביטוח מדיניות השקעה צפויה לשנת 2021 - עדכון מאי 2021 מדיניות השקעה צפויה לשנת 2021 - אקסלנס אינווסט - עדכון מאי 2021 מדיניות השקעה צפויה לשנת 2021 מדיניות השקעה צפויה לשנת 2021 - אקסלנס אינווסט פנסיה מדיניות השקעה צפויה לשנת 2021 - פנסיה - עדכון אפריל 2021 מדיניות השקעה צפויה לשנת 2021 גמל מדיניות השקעה צפויה לשנת 2021 - גמל חיסכון לילד עדכון אפריל 2021 מדיניות השקעה צפויה לשנת 2021 - גמל להשקעה - עדכון אפריל 2021 מדיניות השקעה צפויה לשנת 2021 - גמל - עדכון אפריל 2021 מדיניות השקעה צפויה לשנת 2021 - גמל - עדכון פברואר 2021 מדיניות השקעה צפויה לשנת 2021 מדיניות השקעה צפויה לשנת 2021 - גמל חיסכ",
    "items": [
     {
      "text": "מדיניות השקעה צפויה לשנת 2021 - פנסיה - עדכון אפריל 2021",
      "href": "http://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/pension2021_update0421.xls",
+     "year": "2021",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מדיניות השקעה צפויה לשנת 2021 - פנסיה - עדכון אפריל 2021",
+     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/pension2021_update0421.xls",
      "year": "2021",
      "iframe": false,
      "doc": true,
@@ -536,8 +544,24 @@
      "internal": true
     },
     {
+     "text": "מדיניות השקעה צפויה לשנת 2021 - עדכון מאי 2021",
+     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/bituach2021-update052021.xls",
+     "year": "2021",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
      "text": "מדיניות השקעה צפויה לשנת 2021 - גמל להשקעה - עדכון אפריל 2021",
      "href": "http://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/gemelashkaa2021_update0421.xls",
+     "year": "2021",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מדיניות השקעה צפויה לשנת 2021 - גמל להשקעה - עדכון אפריל 2021",
+     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/gemelashkaa2021_update0421.xls",
      "year": "2021",
      "iframe": false,
      "doc": true,
@@ -552,8 +576,24 @@
      "internal": true
     },
     {
+     "text": "מדיניות השקעה צפויה לשנת 2021 - גמל להשקעה",
+     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/gemelashkaa2021.xls",
+     "year": "2021",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
      "text": "מדיניות השקעה צפויה לשנת 2021 - גמל חיסכון לילד עדכון אפריל 2021",
      "href": "http://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/gemelpolicychild_2021_update0421.xls",
+     "year": "2021",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מדיניות השקעה צפויה לשנת 2021 - גמל חיסכון לילד עדכון אפריל 2021",
+     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/gemelpolicychild_2021_update0421.xls",
      "year": "2021",
      "iframe": false,
      "doc": true,
@@ -568,8 +608,24 @@
      "internal": true
     },
     {
+     "text": "מדיניות השקעה צפויה לשנת 2021 - גמל חיסכון לילד",
+     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/gemelpolicychild_2021.xls",
+     "year": "2021",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
      "text": "מדיניות השקעה צפויה לשנת 2021 - גמל - עדכון פברואר 2021",
      "href": "http://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/gemel-update022021.xls",
+     "year": "2021",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מדיניות השקעה צפויה לשנת 2021 - גמל - עדכון פברואר 2021",
+     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/gemel-update022021.xls",
      "year": "2021",
      "iframe": false,
      "doc": true,
@@ -584,6 +640,14 @@
      "internal": true
     },
     {
+     "text": "מדיניות השקעה צפויה לשנת 2021 - גמל - עדכון אפריל 2021",
+     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/gemel-update042021.xls",
+     "year": "2021",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
      "text": "מדיניות השקעה צפויה לשנת 2021 - אקסלנס אינווסט - עדכון מאי 2021",
      "href": "http://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/xnesinvest2021_update052021.xls",
      "year": "2021",
@@ -592,8 +656,24 @@
      "internal": true
     },
     {
+     "text": "מדיניות השקעה צפויה לשנת 2021 - אקסלנס אינווסט - עדכון מאי 2021",
+     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/xnesinvest2021_update052021.xls",
+     "year": "2021",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
      "text": "מדיניות השקעה צפויה לשנת 2021 - אקסלנס אינווסט",
      "href": "http://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/xnesinvest2021.xls",
+     "year": "2021",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מדיניות השקעה צפויה לשנת 2021 - אקסלנס אינווסט",
+     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/xnesinvest2021.xls",
      "year": "2021",
      "iframe": false,
      "doc": true,
@@ -624,12 +704,52 @@
      "internal": true
     },
     {
+     "text": "מדיניות השקעה צפויה לשנת 2021",
+     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/bituach2021.xls",
+     "year": "2021",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מדיניות השקעה צפויה לשנת 2021",
+     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/pension2021.xls",
+     "year": "2021",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מדיניות השקעה צפויה לשנת 2021",
+     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/gemel2021.xls",
+     "year": "2021",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
      "text": "השקעות אחראיות",
      "href": "http://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/hashkaotachraiot2021.pdf",
      "year": "2021",
      "iframe": false,
      "doc": true,
      "internal": true
+    },
+    {
+     "text": "השקעות אחראיות",
+     "href": "https://www.fnx.co.il/sites/docs/genery/mediniut_ashkaa_tzfuia/hashkaotachraiot2021.pdf",
+     "year": "2021",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "להורדת מודול נגישות חינם",
+     "href": "http://www.negishim.org/",
+     "year": null,
+     "iframe": false,
+     "doc": true,
+     "internal": false
     }
    ]
   },
