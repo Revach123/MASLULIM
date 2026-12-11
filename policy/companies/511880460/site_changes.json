@@ -1,11 +1,353 @@
 [
  {
-  "kind": "fetch_failed",
-  "page": "https://www.analyst.co.il",
-  "text": "browser:TimeoutError:Page.goto: Timeout 60000ms exceeded.",
-  "href": "https://www.analyst.co.il",
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/investment-policy/",
+  "text": "233 items",
+  "href": "https://www.analyst.co.il/investment-policy/",
   "legal_id": "511880460",
   "company": "אנליסט קופות גמל בע\"מ",
-  "detected": "2026-12-10T19:45:53+00:00"
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LeXx8spAAAAAOhAgvJ7_YyVQbF6U2MN4n-qr8jV&co=aHR0cHM6Ly93d3cuYW5hbHlzdC5jby5pbDo0NDM.&hl=iw&v=iIMlVqyIGPIhVKfa-y7tyNNN&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=fqiu3pus7wls",
+  "text": "0 items",
+  "href": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LeXx8spAAAAAOhAgvJ7_YyVQbF6U2MN4n-qr8jV&co=aHR0cHM6Ly93d3cuYW5hbHlzdC5jby5pbDo0NDM.&hl=iw&v=iIMlVqyIGPIhVKfa-y7tyNNN&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=fqiu3pus7wls",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/about-us/provident/",
+  "text": "26 items",
+  "href": "https://www.analyst.co.il/about-us/provident/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/about-us/portfolio-management/",
+  "text": "26 items",
+  "href": "https://www.analyst.co.il/about-us/portfolio-management/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/about-us/about-netz-pensionary-insurance/",
+  "text": "28 items",
+  "href": "https://www.analyst.co.il/about-us/about-netz-pensionary-insurance/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/funds-lobby/",
+  "text": "27 items",
+  "href": "https://www.analyst.co.il/funds-lobby/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/funds-lobby/training-funds/",
+  "text": "49 items",
+  "href": "https://www.analyst.co.il/funds-lobby/training-funds/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/funds-lobby/provident-funds/",
+  "text": "60 items",
+  "href": "https://www.analyst.co.il/funds-lobby/provident-funds/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/funds-lobby/gemel-invest/",
+  "text": "69 items",
+  "href": "https://www.analyst.co.il/funds-lobby/gemel-invest/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/portfolio-management/",
+  "text": "33 items",
+  "href": "https://www.analyst.co.il/portfolio-management/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/gemel-invest-join/",
+  "text": "28 items",
+  "href": "https://www.analyst.co.il/gemel-invest-join/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/openning-training-funds/",
+  "text": "29 items",
+  "href": "https://www.analyst.co.il/openning-training-funds/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/transfer-training-funds/",
+  "text": "30 items",
+  "href": "https://www.analyst.co.il/transfer-training-funds/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/join-provident-funds/",
+  "text": "29 items",
+  "href": "https://www.analyst.co.il/join-provident-funds/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/account-transfer-provident-funds/",
+  "text": "30 items",
+  "href": "https://www.analyst.co.il/account-transfer-provident-funds/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/yield-comparison-calculator/",
+  "text": "48 items",
+  "href": "https://www.analyst.co.il/yield-comparison-calculator/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/head-of-public-application/",
+  "text": "26 items",
+  "href": "https://www.analyst.co.il/head-of-public-application/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/",
+  "text": "39 items",
+  "href": "https://www.analyst.co.il/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/hishtalmut-calculator/",
+  "text": "27 items",
+  "href": "https://www.analyst.co.il/hishtalmut-calculator/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/gemel-lehashkaa-calculator/",
+  "text": "27 items",
+  "href": "https://www.analyst.co.il/gemel-lehashkaa-calculator/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/funds-lobby/provident-funds/fund-9730/",
+  "text": "31 items",
+  "href": "https://www.analyst.co.il/funds-lobby/provident-funds/fund-9730/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/funds-lobby/training-funds/fund-962/",
+  "text": "29 items",
+  "href": "https://www.analyst.co.il/funds-lobby/training-funds/fund-962/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/funds-lobby/training-funds/fund-963/",
+  "text": "29 items",
+  "href": "https://www.analyst.co.il/funds-lobby/training-funds/fund-963/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/funds-lobby/training-funds/fund-972/",
+  "text": "29 items",
+  "href": "https://www.analyst.co.il/funds-lobby/training-funds/fund-972/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/funds-lobby/training-funds/fund-973/",
+  "text": "29 items",
+  "href": "https://www.analyst.co.il/funds-lobby/training-funds/fund-973/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/funds-lobby/training-funds/fund-1535/",
+  "text": "29 items",
+  "href": "https://www.analyst.co.il/funds-lobby/training-funds/fund-1535/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/funds-lobby/training-funds/fund-8679/",
+  "text": "29 items",
+  "href": "https://www.analyst.co.il/funds-lobby/training-funds/fund-8679/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/funds-lobby/training-funds/fund-8779/",
+  "text": "29 items",
+  "href": "https://www.analyst.co.il/funds-lobby/training-funds/fund-8779/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/funds-lobby/training-funds/fund-13853/",
+  "text": "29 items",
+  "href": "https://www.analyst.co.il/funds-lobby/training-funds/fund-13853/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/funds-lobby/training-funds/fund-15311/",
+  "text": "29 items",
+  "href": "https://www.analyst.co.il/funds-lobby/training-funds/fund-15311/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/funds-lobby/training-funds/fund-15312/",
+  "text": "29 items",
+  "href": "https://www.analyst.co.il/funds-lobby/training-funds/fund-15312/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/funds-lobby/training-funds/fund-8129/",
+  "text": "29 items",
+  "href": "https://www.analyst.co.il/funds-lobby/training-funds/fund-8129/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/provident-fund-deposit/",
+  "text": "30 items",
+  "href": "https://www.analyst.co.il/provident-fund-deposit/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/funds-lobby/provident-funds/fund-814/",
+  "text": "30 items",
+  "href": "https://www.analyst.co.il/funds-lobby/provident-funds/fund-814/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/funds-lobby/provident-funds/fund-817/",
+  "text": "30 items",
+  "href": "https://www.analyst.co.il/funds-lobby/provident-funds/fund-817/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/funds-lobby/provident-funds/fund-813/",
+  "text": "31 items",
+  "href": "https://www.analyst.co.il/funds-lobby/provident-funds/fund-813/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/funds-lobby/provident-funds/fund-815/",
+  "text": "30 items",
+  "href": "https://www.analyst.co.il/funds-lobby/provident-funds/fund-815/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/funds-lobby/provident-funds/fund-818/",
+  "text": "31 items",
+  "href": "https://www.analyst.co.il/funds-lobby/provident-funds/fund-818/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
+ },
+ {
+  "kind": "new_page",
+  "page": "https://www.analyst.co.il/funds-lobby/provident-funds/fund-1412/",
+  "text": "30 items",
+  "href": "https://www.analyst.co.il/funds-lobby/provident-funds/fund-1412/",
+  "legal_id": "511880460",
+  "company": "אנליסט קופות גמל בע\"מ",
+  "detected": "2026-12-11T20:52:52+00:00"
  }
 ]
