@@ -1,6 +1,6 @@
 {
  "legal_id": "520023185",
- "taken": "2026-12-08T14:33:35+00:00",
+ "taken": "2026-12-11T04:50:41+00:00",
  "pages": {
   "https://www.fnx.co.il/SPF/": {
    "product": null,
@@ -1537,21 +1537,29 @@
   "https://www.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx": {
    "product": "פנסיה",
    "status": 200,
+   "method": "requests",
+   "text_hash": "0e5d35721e87bf2c99158116d6be6118dee289e1",
+   "text_head": "Radware Captcha Page We apologize for the inconvenience... ...but your activity and behavior on this site made us think that you are a bot. Note: A number of things could be going on here. If you are attempting to access this site using an anonymous Private/Proxy network, please disable that and try accessing site again. Due to previously detected malicious behavior which originated from the network you're using, please request unblock to site. Incident ID: 3ea8e3ec-db3u-4254-8bb6-260885b605c7 Please solve this CAPTCHA to request unblock to the website You reached this page when trying to acce",
+   "items": []
+  },
+  "https://www.fnx.co.il/SPF/iframe-phoenix-general-pension-yield-components.aspx": {
+   "product": "פנסיה",
+   "status": 200,
+   "method": "requests",
+   "text_hash": "70e2291648c7be348d24b6ad668b5375a705f84f",
+   "text_head": "Radware Captcha Page We apologize for the inconvenience... ...but your activity and behavior on this site made us think that you are a bot. Note: A number of things could be going on here. If you are attempting to access this site using an anonymous Private/Proxy network, please disable that and try accessing site again. Due to previously detected malicious behavior which originated from the network you're using, please request unblock to site. Incident ID: 54006105-db3u-4342-b133-01689d038d5f Please solve this CAPTCHA to request unblock to the website You reached this page when trying to acce",
+   "items": []
+  },
+  "https://www.fnx.co.il/SPF/iframe-basic-member-pension-fund-yield-components.aspx": {
+   "product": "פנסיה",
+   "status": 200,
    "method": "browser",
-   "text_hash": "a6f367f694f53abee5484f193e8b3c988d97564f",
-   "text_head": " מרכיבי התשואה ינואר - ספטמבר 2026 ינואר - יוני 2026 ינואר - מרץ 2026 ינואר - דצמבר 2025 ינואר - ספטמבר 2025 ינואר - יוני 2025 ינואר - מרץ 2025 ינואר - דצמבר 2024 ינואר - ספטמבר 2024 ינואר - יוני 2024 << | < הבא | 1 2 | הקודם > | >> נגישות ",
+   "text_hash": "decf0d39810f1bb7267a7c2afb0f544b7fa8b1ac",
+   "text_head": " מרכיבי התשואה ינואר - יוני 2026 ינואר - מרץ 2026 ינואר - דצמבר 2025 ינואר - ספטמבר 2025 ינואר - יוני 2025 ינואר - מרץ 2025 << | < הבא | 1 | הקודם > | >> נגישות ",
    "items": [
     {
-     "text": "מרכיבי התשואה ינואר - ספטמבר 2026 ינואר - יוני 2026 ינואר - מרץ 2026 ינואר - דצמבר 2025 ינואר - ספטמבר 2025 ינואר - יוני 2025 ינואר - מרץ 2025 ינואר - דצמבר 2024 ינואר - ספטמבר 2024 ינואר - יוני 2024 הורדה",
-     "href": "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx",
-     "year": "2026",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - ספטמבר 2026",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_26.xlsx",
+     "text": "מרכיבי התשואה ינואר - יוני 2026 ינואר - מרץ 2026 ינואר - דצמבר 2025 ינואר - ספטמבר 2025 ינואר - יוני 2025 ינואר - מרץ 2025 << | < הבא | 1 | הקודם > | >> הורדה",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-basic-member-pension-fund-yield-components.aspx",
      "year": "2026",
      "iframe": false,
      "doc": true,
@@ -1559,7 +1567,7 @@
     },
     {
      "text": "ינואר - מרץ 2026",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-03_26.xlsx",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_yesod_01-03_26.xlsx",
      "year": "2026",
      "iframe": false,
      "doc": true,
@@ -1567,7 +1575,15 @@
     },
     {
      "text": "ינואר - יוני 2026",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_26.xlsx",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/%D7%9E%D7%A8%D7%9B%D7%99%D7%91%D7%99-%D7%AA%D7%A9%D7%95%D7%90%D7%95%D7%94-%D7%95%D7%AA%D7%99%D7%A7%D7%95%D7%AA-%D7%A8%D7%91%D7%A2%D7%95%D7%9F2-26.xlsx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2026",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/מרכיבי-תשואוה-ותיקות-רבעון2-26.xlsx",
      "year": "2026",
      "iframe": false,
      "doc": true,
@@ -1575,7 +1591,7 @@
     },
     {
      "text": "ינואר - ספטמבר 2025",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_25.xlsx",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_yesod_01-09_25.xlsx",
      "year": "2025",
      "iframe": false,
      "doc": true,
@@ -1583,7 +1599,7 @@
     },
     {
      "text": "ינואר - מרץ 2025",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-03_25.xlsx",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_yesod_01-03_25.xlsx",
      "year": "2025",
      "iframe": false,
      "doc": true,
@@ -1591,7 +1607,7 @@
     },
     {
      "text": "ינואר - יוני 2025",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_25.xlsx",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_yesod_01-06_25.xlsx",
      "year": "2025",
      "iframe": false,
      "doc": true,
@@ -1599,32 +1615,16 @@
     },
     {
      "text": "ינואר - דצמבר 2025",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-12_25.xlsx",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/%D7%9E%D7%A8%D7%9B%D7%99%D7%91%D7%99-%D7%AA%D7%A9%D7%95%D7%90%D7%94-%D7%95%D7%AA%D7%99%D7%A7%D7%95%D7%AA-q4-25.xlsx",
      "year": "2025",
      "iframe": false,
      "doc": true,
      "internal": true
     },
     {
-     "text": "ינואר - ספטמבר 2024",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_24.xls",
-     "year": "2024",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - יוני 2024",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_24.xls",
-     "year": "2024",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - דצמבר 2024",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-12_24.xls",
-     "year": "2024",
+     "text": "ינואר - דצמבר 2025",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/מרכיבי-תשואה-ותיקות-q4-25.xlsx",
+     "year": "2025",
      "iframe": false,
      "doc": true,
      "internal": true
@@ -1636,14 +1636,6 @@
      "iframe": false,
      "doc": true,
      "internal": false
-    },
-    {
-     "text": "<<",
-     "href": "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx?page=2",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
     },
     {
      "text": "(iframe)",
@@ -1663,28 +1655,12 @@
     }
    ]
   },
-  "https://www.fnx.co.il/SPF/iframe-phoenix-general-pension-yield-components.aspx": {
-   "product": "פנסיה",
-   "status": 200,
-   "method": "requests",
-   "text_hash": "8f6515004c8ba7da18c7e7b08f7dc05afe9f54fb",
-   "text_head": "Radware Captcha Page We apologize for the inconvenience... ...but your activity and behavior on this site made us think that you are a bot. Note: A number of things could be going on here. If you are attempting to access this site using an anonymous Private/Proxy network, please disable that and try accessing site again. Due to previously detected malicious behavior which originated from the network you're using, please request unblock to site. Incident ID: f518f017-db3u-4b82-8ecf-9f20fec30522 Please solve this CAPTCHA to request unblock to the website You reached this page when trying to acce",
-   "items": []
-  },
-  "https://www.fnx.co.il/SPF/iframe-basic-member-pension-fund-yield-components.aspx": {
-   "product": "פנסיה",
-   "status": 200,
-   "method": "requests",
-   "text_hash": "4df21bdccc4531ad6dea8a607aa7424cbe59f0ba",
-   "text_head": "Radware Captcha Page We apologize for the inconvenience... ...but your activity and behavior on this site made us think that you are a bot. Note: A number of things could be going on here. If you are attempting to access this site using an anonymous Private/Proxy network, please disable that and try accessing site again. Due to previously detected malicious behavior which originated from the network you're using, please request unblock to site. Incident ID: e7615a23-db3u-41e4-8cb5-e8629abd8a3c Please solve this CAPTCHA to request unblock to the website You reached this page when trying to acce",
-   "items": []
-  },
   "https://www.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx?page=2": {
    "product": "פנסיה",
-   "status": 403,
+   "status": 200,
    "method": "requests",
-   "text_hash": null,
-   "text_head": "",
+   "text_hash": "e6de7e81e64129b6122e8df9dbc575135499916d",
+   "text_head": "Radware Captcha Page We apologize for the inconvenience... ...but your activity and behavior on this site made us think that you are a bot. Note: A number of things could be going on here. If you are attempting to access this site using an anonymous Private/Proxy network, please disable that and try accessing site again. Due to previously detected malicious behavior which originated from the network you're using, please request unblock to site. Incident ID: f47bc4d7-db3u-4d6e-8afd-c6880d3eb743 Please solve this CAPTCHA to request unblock to the website You reached this page when trying to acce",
    "items": []
   },
   "https://www.fnx.co.il/savings/quarterly-yield-components-maslul-life/": {
