@@ -82,6 +82,7 @@ jobs:
           python-version: "3.12"
       - run: |
           pip install --prefer-binary requests beautifulsoup4 pdfplumber openpyxl python-docx xlrd playwright
+          sudo grep -lsr packages.microsoft.com /etc/apt/sources.list.d | xargs -r sudo rm -f || true  # מקור apt של Microsoft בתמונת ה-runner מחזיר 403 ומפיל את apt-get update
           if [ "${{ needs.matrix.outputs.mode }}" != "parse" ]; then python -m playwright install --with-deps chromium || { sudo add-apt-repository -y universe >/dev/null 2>&1 || true; python -m playwright install --with-deps chromium || { echo "::warning::playwright system deps failed (runner image apt); installing chromium only"; python -m playwright install chromium; }; }; fi
           # סריקות (דן: מכתב מדיניות מסורק) - OCR עברית רק לאתרים שסומנו ocr
           if [ "$(jq -r '.ocr // false' scripts/policy/sites/${{ matrix.id }}.json 2>/dev/null)" = "true" ]; then sudo apt-get update -q >/dev/null; sudo apt-get install -y -q tesseract-ocr tesseract-ocr-heb >/dev/null; fi
@@ -90,12 +91,20 @@ jobs:
         continue-on-error: true
         env:
           POLICY_FORCE_CLOUD: ${{ inputs.cloud }}
+        # שומר זמן: סריקה שנתקעה (מנורה, 12/2026: 52 דק' בלי פלט) הפילה את הג'וב ב-55 דק' בלי Parse/Commit.
+        # עוצרים אותה כ-15 דק' לפני הסוף; SIGABRT + faulthandler מדפיסים היכן נתקעה
         run: |
+          left=$(( 55*60 - ($(date +%s) - JOB_T0) - 900 ))
+          [ "$left" -lt 300 ] && left=300
+          W="timeout -s ABRT -k 30 $left python -X faulthandler -m scripts.policy.crawl --only $ID"
+          rc=0
           if [ "$(jq -r '.browser // "headless"' scripts/policy/sites/$ID.json)" = "headed" ]; then
-            POLICY_HEADED=1 xvfb-run -a python -m scripts.policy.crawl --only "$ID"
+            POLICY_HEADED=1 xvfb-run -a $W || rc=$?
           else
-            python -m scripts.policy.crawl --only "$ID"
+            $W || rc=$?
           fi
+          if [ "$rc" = 124 ] || [ "$rc" = 134 ] || [ "$rc" = 137 ]; then echo "::warning::crawl $ID stopped by watchdog after ${left}s"; fi
+          exit $rc
       - name: Parse
         continue-on-error: true
         # תקציב: מה שנשאר מ-55 הדקות פחות 6 לשמירה; מה שלא הספיק - בריצה הבאה (מסמכים שפוענחו מסומנים)
