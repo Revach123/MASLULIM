@@ -20254,7 +20254,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.303048,
+  "equity_total": 0.335886,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -20280,6 +20280,16 @@
     }
    },
    {
+    "id": "msci_world",
+    "label": "מדד עולמי",
+    "pct": 0.047325,
+    "il": false,
+    "sources": {
+     "funds_foreign": 0.00015,
+     "futures": 0.047175
+    }
+   },
+   {
     "id": "stocks:ארה\"ב",
     "label": "מניות ארה\"ב",
     "pct": 0.023371,
@@ -20288,16 +20298,6 @@
      "direct": 0.0219,
      "funds_foreign": 0.00144,
      "options": 3.1e-05
-    }
-   },
-   {
-    "id": "msci_world",
-    "label": "מדד עולמי",
-    "pct": 0.014487,
-    "il": false,
-    "sources": {
-     "funds_foreign": 0.00015,
-     "futures": 0.014337
     }
    },
    {
