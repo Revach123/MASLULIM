@@ -188,7 +188,7 @@
   "sha256": "1e79400109e97ccbece72cd7d5ee01f0061ced713878bbdf358a4bc861944848",
   "size": 43008,
   "last_seen": "2026-09-30T23:38:23+00:00",
-  "link_text": "מדיניות השקעה מוצהרת מעודכן החל מ-24.03.25 – על יסודי 2025",
+  "link_text": "מדיניות השקעה מוצהרת מעודכן החל מ-24.03.25 – מישור 2025",
   "source_page": "https://kereni.co.il/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%94-%D7%95%D7%A0%D7%94%D7%9C%D7%99%D7%9D/",
   "product": "גמל",
   "parser_version": 23,
@@ -1337,5 +1337,35 @@
   "product": "גמל",
   "parser_version": 23,
   "last_modified": "Thu, 25 Jan 2024 15:15:12 GMT"
+ },
+ "https://kereni.co.il/wp-content/uploads/2026/12/מדיניות_השקעה_מוצהרת_מעודכן_החל_מ-01.12.26-על_יסודי.xlsx.xls": {
+  "legal_id": "520024985",
+  "first_seen": "2026-12-15T22:47:02+00:00",
+  "last_seen": "2026-12-15T22:47:02+00:00",
+  "file": "policy/companies/520024985/raw/520024985/44734e2e3c0d_מדיניות_השקעה_מוצהרת_מעודכן_החל_מ-01.12.26-על_יסודי.xlsx.xls",
+  "sha256": "44734e2e3c0d71b5a5310856ad1dcb35dc29dc8e8f821cf86d0cb3d81f6c2344",
+  "size": 29696,
+  "parsed_sha": "44734e2e3c0d71b5a5310856ad1dcb35dc29dc8e8f821cf86d0cb3d81f6c2344",
+  "history": [],
+  "link_text": "מדיניות השקעה מוצהרת מעודכן החל מ-01.12.26 – על יסודי 2026",
+  "source_page": "https://kereni.co.il/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%94-%D7%95%D7%A0%D7%94%D7%9C%D7%99%D7%9D/",
+  "via": "extension",
+  "last_modified": "Wed, 02 Dec 2026 10:23:34 GMT",
+  "parser_version": 23
+ },
+ "https://kereni.co.il/wp-content/uploads/2026/12/מדיניות_השקעה_מוצהרת_מעודכן_החל_מ-01.12.26_-קרן_מישור.xlsx": {
+  "legal_id": "520024985",
+  "first_seen": "2026-12-15T22:47:02+00:00",
+  "last_seen": "2026-12-15T22:47:02+00:00",
+  "file": "policy/companies/520024985/raw/520024985/db8b485c0475_מדיניות_השקעה_מוצהרת_מעודכן_החל_מ-01.12.26_-קרן_מישור.xlsx",
+  "sha256": "db8b485c0475ae7c50095e3095cf8f77f5d5a370c1d7b3b9d713df4fe316fbf5",
+  "size": 14456,
+  "parsed_sha": "db8b485c0475ae7c50095e3095cf8f77f5d5a370c1d7b3b9d713df4fe316fbf5",
+  "history": [],
+  "link_text": "מדיניות השקעה מוצהרת מעודכן החל מ-01.12.26 – מישור 2026",
+  "source_page": "https://kereni.co.il/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%94-%D7%95%D7%A0%D7%94%D7%9C%D7%99%D7%9D/",
+  "via": "extension",
+  "last_modified": "Wed, 02 Dec 2026 10:23:34 GMT",
+  "parser_version": 23
  }
 }
