@@ -87,6 +87,22 @@
     "https://www.jewishagency-kupa.org.il/wp-content/uploads/2021/10/10_מדיניותהשקעהסוכנותיהודית2011-2.xls"
    ],
    "log_tail": "[520022518] sitemap policy pages: 0\n[520022518] החברה לניהול קופת התגמולים והפנסיה של עובדי הסוכנות היהודית לארץ ישראל בע\"מ: pages=8 docs=12 errs=0\n[crawl] new/changed docs this run: 12\n"
+  },
+  {
+   "legal_id": "520024985",
+   "name": "עגור חברה לניהול קופות גמל וקרנות השתלמות בע\"מ",
+   "status": "ok",
+   "blocked": false,
+   "new_docs": 2,
+   "known_docs": 89,
+   "skipped": 0,
+   "meta_updates": 1,
+   "seconds": 3013,
+   "new": [
+    "https://kereni.co.il/wp-content/uploads/2026/12/מדיניות_השקעה_מוצהרת_מעודכן_החל_מ-01.12.26-על_יסודי.xlsx.xls",
+    "https://kereni.co.il/wp-content/uploads/2026/12/מדיניות_השקעה_מוצהרת_מעודכן_החל_מ-01.12.26_-קרן_מישור.xlsx"
+   ],
+   "log_tail": "[520024985] sitemap policy pages: 1\n  https://kereni.co.il/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%94%d7%a9%d7%a7%d7%a2%d7%94-%d7%95%d7%a0%d7%94%d7%9c%d7%99%d7%9d/\n[snapshot] crawl budget reached after 1 pages - stopping\n[520024985] עגור חברה לניהול קופות גמל וקרנות השתלמות בע\"מ: pages=1 docs=91 errs=4\n[crawl] new/changed docs this run: 2\n"
   }
  ]
 }
