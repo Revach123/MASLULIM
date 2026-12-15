@@ -1,21 +1,37 @@
 {
  "legal_id": "517085874",
- "taken": "2026-10-08T13:46:55+00:00",
+ "taken": "2026-12-15T21:49:03+00:00",
  "pages": {
-  "https://www.ayalon-ins.co.il/": {
-   "product": null,
-   "status": 403,
-   "method": "browser",
-   "text_hash": "92b8a086ca7dea4b76ed8ab3f2a9f00fd9b025b9",
-   "text_head": "403 Forbidden Transaction ID: f860690c668499d7505b29ade664dee6eed6a6e6a66b120bb1007ffd51424552 ",
+  "https://www.ayalon-ins.co.il/providents/provident-fund-invest": {
+   "product": "גמל",
+   "status": 200,
+   "method": "requests",
+   "text_hash": "1387ec02142ed17a9e1bf55573c657b244218bef",
+   "text_head": "ShieldSquare Captcha Incident ID: a9e5bdb8-bpnz-43e0-9f53-bc0dca09e966",
    "items": []
   },
-  "https://www.ayalon-ins.co.il": {
+  "https://www.ayalon-ins.co.il/savings/provident-fund": {
+   "product": "גמל",
+   "status": 200,
+   "method": "requests",
+   "text_hash": "041f212f3372751e8bc6f53aa1b4019b54af61c0",
+   "text_head": "ShieldSquare Captcha Incident ID: 5020456c-bpnz-4268-b2ed-f9b38a21e053",
+   "items": []
+  },
+  "https://www.ayalon-ins.co.il/savings/study-fund": {
+   "product": "גמל",
+   "status": 200,
+   "method": "requests",
+   "text_hash": "624dd82bf551b6ad9f81810f99e48596a558a827",
+   "text_head": "ShieldSquare Captcha Incident ID: fbb4779e-bpnz-4266-8359-ea88bc44126e",
+   "items": []
+  },
+  "http://validate.perfdrive.com/9173f36d92939444046c6ccf70c6d670/?ssa=5cec18be-20dc-4368-9a92-28d99e40aa35&ssb=66686241638&ssc=https%3A%2F%2Fwww.ayalon-ins.co.il%2F&ssi=2ec0799d-bpnz-4542-bb3e-61e6cd3d2aa6&ssk=support@shieldsquare.com&ssm=41777163319563510100623730733568&ssn=7fd8039228d501721e0dd09887704821e5dc48d15573-af18-4fd6-b4ed81&sso=2c5dc7d6-8cc40ca19898c3a43e454bf276c9f43b0c1d7fd04e250915&ssp=49347457461797355980179732331638579&ssq=70136657134563201616471345282589946041572&ssr=MTUxLjE0NS45NC4xNDM=&sst=Mozilla/5.0%20(X11;%20Linux%20x86_64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/124%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA0OGQxNTU3My1hZjE4LTRmZDYtYjdkNi04Y2M0MGNhMTk4OTgxLTE3OTczNzEzNDU0MTEwLTAwNWQwMmUzMWQ3OGNkYjEwMzYxMCIsInV6bXgiOiI3ZmMwMDAzZjhhNjZjMi1hZDc2LTQxY2EtODc5Zi01MWFlZmE5MTY4YWIxLTE3OTczNzEzNDU0MTEwLTAxMmRmZDczODEyMmQwZDA1YTIxMCIsInJkIjoiYXlhbG9uLWlucy5jby5pbCJ9": {
    "product": null,
-   "status": 403,
-   "method": "browser",
-   "text_hash": "c9d2eda37da6b271b5a8011f0aaa17fd2ba797a4",
-   "text_head": "403 Forbidden Transaction ID: 13f9071e3e1142c68d76c95f5b4551bf8d007c8d27e924220188e73ac02d93a8 ",
+   "status": 200,
+   "method": "requests",
+   "text_hash": "ba50eb4f436e4739803bae2dfa98002f24f3b30c",
+   "text_head": "ShieldSquare Captcha Incident ID: 2ec0799d-bpnz-4542-bb3e-61e6cd3d2aa6",
    "items": []
   }
  }
