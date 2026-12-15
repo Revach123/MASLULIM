@@ -65,6 +65,28 @@
    "seconds": 50,
    "new": [],
    "log_tail": "[517085874] sitemap policy pages: 0\n[517085874] איילון קופות גמל בע\"מ: pages=3 docs=0 errs=0\n[crawl] new/changed docs this run: 0\n"
+  },
+  {
+   "legal_id": "520022518",
+   "name": "החברה לניהול קופת התגמולים והפנסיה של עובדי הסוכנות היהודית לארץ ישראל בע\"מ",
+   "status": "ok",
+   "blocked": false,
+   "new_docs": 8,
+   "known_docs": 11,
+   "skipped": 4,
+   "meta_updates": 0,
+   "seconds": 63,
+   "new": [
+    "https://www.jewishagency-kupa.org.il/wp-content/uploads/2023/01/מדיניות-השקעה-צפויה-2023-1-1.xls",
+    "https://www.jewishagency-kupa.org.il/wp-content/uploads/2022/12/מדיניות-השקעה-צפויה-2023.xls",
+    "https://www.jewishagency-kupa.org.il/wp-content/uploads/2021/10/10_מדיניות_השקעה_צפויה_2020-1.xls",
+    "https://www.jewishagency-kupa.org.il/wp-content/uploads/2021/10/10_מדיניות_השקעה_צפויה_2019.xls",
+    "https://www.jewishagency-kupa.org.il/wp-content/uploads/2021/10/10_מדיניות_השקעה_צפויה_2018.xls",
+    "https://www.jewishagency-kupa.org.il/wp-content/uploads/2021/10/10_מדיניות_השקעה_צפויה_2017.xls",
+    "https://www.jewishagency-kupa.org.il/wp-content/uploads/2021/10/10_מדיניות_השקעה_צפוייה_2016.xls",
+    "https://www.jewishagency-kupa.org.il/wp-content/uploads/2021/10/10_מדיניותהשקעהסוכנותיהודית2011-2.xls"
+   ],
+   "log_tail": "[520022518] sitemap policy pages: 0\n[520022518] החברה לניהול קופת התגמולים והפנסיה של עובדי הסוכנות היהודית לארץ ישראל בע\"מ: pages=8 docs=12 errs=0\n[crawl] new/changed docs this run: 12\n"
   }
  ]
 }
