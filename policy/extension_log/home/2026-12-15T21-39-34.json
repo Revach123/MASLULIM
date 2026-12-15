@@ -1,0 +1,31 @@
+{
+ "started": "2026-12-15T21:39:34+00:00",
+ "sites": [
+  {
+   "legal_id": "520030677",
+   "name": "איילון חברה לביטוח בע\"מ",
+   "status": "ok",
+   "blocked": false,
+   "new_docs": 0,
+   "known_docs": 1,
+   "skipped": 0,
+   "meta_updates": 0,
+   "seconds": 392,
+   "new": [],
+   "log_tail": "llenge, skipping: https://www.ayalon-ins.co.il/savings/nispah_prat/\n[snapshot] bot challenge, skipping: https://www.ayalon-ins.co.il/investments\n[snapshot] bot challenge, skipping: http://validate.perfdrive.com/9173f36d92939444046c6ccf70c6d670/?ssa=0df1f1bd-5c2f-4828-9567-95c816a20fa1&ssb=87022250142&ssc=https%3A%2F%2Fwww.ayalon-ins.co.il%2F&ssi=f2fb8b00-bpnz-4ec1-bb56-09bd669ece29&ssk=support@shieldsquare.com&ssm=19064014878389016109773997091707&ssn=fb613ab93463034bd0d15367ea9a98be91edcc1041a9-f51e-49fc-90b86a&sso=8c33ca49-4d571147fd40b0148ed44e24a68296e2f3b03f7077566c4e&ssp=85378547541797374243179732745622315&ssq=25775057080278102820170802238566907335252&ssr=MTUxLjE0NS45NC4xNDM=&sst=Mozilla/5.0%20(X11;%20Linux%20x86_64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/124%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImF5YWxvbi1pbnMuY28uaWwiLCJfX3V6bWYiOiI3ZjkwMDBjYzEwNDFhOS1mNTFlLTQ5ZmMtOWE0OS00ZDU3MTE0N2ZkNDAxLTE3OTczNzA4MDIyMzkwLTAwNTljZWU5YjFlZjcxNGEwZmUxMCIsInV6bXgiOiI3ZmMwMDA2ZmQzYjhlNS1jYjkzLTRmMTAtOGZmZC0yNzljNzljMDA4MGIxLTE3OTczNzA4MDIyMzkwLTAxMjJjZGZjMjAyMzRkMTlkZGIxMCJ9\n[520030677] איילון חברה לביטוח בע\"מ: pages=5 docs=0 errs=0\n[crawl] new/changed docs this run: 0\n"
+  },
+  {
+   "legal_id": "570009449",
+   "name": "עוצ\"מ - אגודה שיתופית לניהול קופות גמל בע\"מ",
+   "status": "ok",
+   "blocked": false,
+   "new_docs": 0,
+   "known_docs": 24,
+   "skipped": 1,
+   "meta_updates": 0,
+   "seconds": 88,
+   "new": [],
+   "log_tail": "[570009449] sitemap policy pages: 1\n  https://otzem-gemel.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%94%d7%a9%d7%a7%d7%a2%d7%94-%d7%a6%d7%a4%d7%95%d7%99%d7%94/\n[570009449] עוצ\"מ - אגודה שיתופית לניהול קופות גמל בע\"מ: pages=20 docs=24 errs=0\n[crawl] new/changed docs this run: 1\n"
+  }
+ ]
+}
