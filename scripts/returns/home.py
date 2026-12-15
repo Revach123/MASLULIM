@@ -166,7 +166,7 @@ def main():
                 except subprocess.TimeoutExpired:
                     pass
         out = log.read_text("utf-8", errors="replace") if log.exists() else ""
-        print((f"[{lid}] timeout after {tmo} min (killed)\n" if timed_out else "") + out[-1500 if timed_out else -600:], flush=True)
+        print((f"[{lid}] timeout after {tmo} min (killed)\n" if timed_out else "") + (out if os.environ.get("HOME_FULL_LOG") == "1" else out[-1500 if timed_out else -600:]), flush=True)
         after = json.loads((work / "docs_index.json").read_text("utf-8")) if (work / "docs_index.json").exists() else {}
         n = 0
         for url, ent in after.items():
