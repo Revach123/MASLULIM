@@ -1,48 +1,22 @@
 {
  "legal_id": "511789190",
- "taken": "2026-12-14T07:00:05+00:00",
+ "taken": "2026-12-16T02:04:47+00:00",
  "pages": {
   "https://atudotvatika.co.il/%d7%a0%d7%aa%d7%95%d7%a0%d7%99-%d7%94%d7%a7%d7%a8%d7%9f/": {
    "product": null,
    "status": 403,
    "method": "browser",
-   "text_hash": "6fe87253594f21c428c951ca945f488b0f146871",
-   "text_head": "atudotvatika.co.il ביצוע אימות אבטחה אתר זה משתמש בשירות אבטחה להגנה מפני בוטים זדוניים. דף זה מופיע בזמן שהאתר מוודא שאינך בוט. Ray ID: a69b56eebbb30ba3 ביצועים ואבטחה מבית Cloudflare פרטיות",
-   "items": [
-    {
-     "text": "(iframe)",
-     "href": "https://netfree.link/misc/go-payment.html?v=3",
-     "year": null,
-     "iframe": true,
-     "doc": false,
-     "internal": false
-    }
-   ]
-  },
-  "https://netfree.link/misc/go-payment.html?v=3": {
-   "product": null,
-   "status": 200,
-   "method": "browser",
-   "text_hash": null,
-   "text_head": "",
+   "text_hash": "28cb577b3a5eacd4dbdb842b636109b51d87389e",
+   "text_head": "atudotvatika.co.il ביצוע אימות אבטחה אתר זה משתמש בשירות אבטחה להגנה מפני בוטים זדוניים. דף זה מופיע בזמן שהאתר מוודא שאינך בוט. Ray ID: a6aa200018bf0bed ביצועים ואבטחה מבית Cloudflare פרטיות",
    "items": []
   },
   "https://atudotvatika.co.il": {
    "product": null,
    "status": 403,
    "method": "browser",
-   "text_hash": "ec6d99ffa4a61588995619f2f2e94cc036f97496",
-   "text_head": "atudotvatika.co.il ביצוע אימות אבטחה אתר זה משתמש בשירות אבטחה להגנה מפני בוטים זדוניים. דף זה מופיע בזמן שהאתר מוודא שאינך בוט. Ray ID: a69b58e17935acfb ביצועים ואבטחה מבית Cloudflare פרטיות",
-   "items": [
-    {
-     "text": "(iframe)",
-     "href": "https://netfree.link/misc/go-payment.html?v=3",
-     "year": null,
-     "iframe": true,
-     "doc": false,
-     "internal": false
-    }
-   ]
+   "text_hash": "62b85ef691dac8fd67cc0fbd2b7030bd34c4695c",
+   "text_head": "atudotvatika.co.il ביצוע אימות אבטחה אתר זה משתמש בשירות אבטחה להגנה מפני בוטים זדוניים. דף זה מופיע בזמן שהאתר מוודא שאינך בוט. Ray ID: a6aa22135e50d31d ביצועים ואבטחה מבית Cloudflare פרטיות",
+   "items": []
   }
  }
 }
