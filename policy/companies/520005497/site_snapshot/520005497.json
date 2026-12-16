@@ -1,7 +1,7 @@
 {
  "legal_id": "520005497",
  "company": "החברה לניהול קופות התגמולים והפיצויים של עובדי בנק לאומי בע\"מ",
- "taken": "2026-12-16T00:49:25+00:00",
+ "taken": "2026-12-16T15:57:20+00:00",
  "pages": {
   "https://www.leumi.co.il/he/Articles/40446": {
    "product": "גמל",
@@ -556,7 +556,7 @@
     },
     {
      "text": "(iframe)",
-     "href": "https://8083177.fls.doubleclick.net/activityi;src=8083177;type=remar0;cat=leumi002;rcb=9;ord=7938765172272;npa=0;auiddc=211128793.1797382177;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9189583035z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115616986~115938466~115938469~119404697~120213116~120385422~123322203~124706729~124706737~124896445;epver=2;dc_random=1797382177__NCJ4swWfkojaRJzdxI5Dga-s0AQd_fB-Q;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FArticles%2F40446",
+     "href": "https://8083177.fls.doubleclick.net/activityi;src=8083177;type=remar0;cat=leumi002;rcb=14;ord=5821746576635;npa=0;auiddc=1302366902.1797436647;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9189583035z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115616986~115938466~115938469~119317810~120213116~120385423~121399757~123322203~124706729~124706737;epver=2;dc_random=1797436647_T0Rk7W2dKCjK_nGo3uQT9_ToKB4p240gAQ;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FArticles%2F40446",
      "year": "2021",
      "iframe": true,
      "doc": false,
@@ -564,7 +564,7 @@
     },
     {
      "text": "(iframe)",
-     "href": "https://4694204.fls.doubleclick.net/activityi;src=4694204;type=invmedia;cat=uczoryjr;rcb=6;ord=6753357921842;npa=0;auiddc=211128793.1797382177;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9181662105z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115938466~115938469~119404696~120213116~120385422~123322203~124706729~124706737~124896446;epver=2;dc_random=1797382177_PSr3Ewh-_IUKyZsl9n585sM2okL8m8L0vg;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FArticles%2F40446",
+     "href": "https://4694204.fls.doubleclick.net/activityi;src=4694204;type=invmedia;cat=uczoryjr;rcb=4;ord=6647170121472;npa=0;auiddc=1302366902.1797436647;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9181662105z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115938466~115938468~119317810~119404696~120213116~120385422~121399757~123322203~124706729~124706737;epver=2;dc_random=1797436647_vHRpj4vbMVC89-xr5ab0AsJ4NgdJ4NL1aQ;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FArticles%2F40446",
      "year": "2021",
      "iframe": true,
      "doc": false,
@@ -884,7 +884,7 @@
    "text_head": "Ready",
    "items": []
   },
-  "https://www.leumi.co.il": {
+  "https://www.leumi.co.il/he": {
    "product": null,
    "status": 200,
    "method": "requests",
@@ -941,7 +941,7 @@
     },
     {
      "text": "טפסים להורדה",
-     "href": "https://www.leumi.co.il",
+     "href": "https://www.leumi.co.il/he",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -961,15 +961,55 @@
    "product": "פנסיה",
    "status": 200,
    "method": "requests",
-   "text_hash": "1915281ba723101ea895016dce6d27b8575ed9fa",
-   "text_head": "ייעוץ פנסיוני בלאומי – עושים סדר במוצרים הפנסיוניים דילוג לתוכן העיקרי דילוג לתפריט הראשי דילוג לתפריט התחתון פרטיים פרטיים עסקים מוצרים ושירותים בחירת שפה דברו איתנו נגישות מוצרים ושירותים פתיחת חשבון הלוואות כרטיסי אשראי מטבע חוץ משכנתאות שוק ההון פיקדונות מוצרי שוק הכסף לאומי בונוס פעולות בדיגיטל ייעוץ פנסיוני חשבון נאמנות ערבות בנקאית פיקדון ללקוחות כל הבנקים דברו איתנו בחירת שפה דברו איתנו נגישות דברו איתנו 5522* איתור סניפים הזמנת פגישה עם בנקאי הזמנת שיחה בנקאי/תמיכה בדיגיטל פנייה לבנקאי חפש חיפושים נפוצים: חיסכון לכל ילד שינוי סיסמה כניסה לחשבון התכתבות עם בנקאי סניפים טפסים להורדה IBA",
+   "text_hash": "bce940391e935a22aa4c45f548642032a20059b2",
+   "text_head": "ייעוץ פנסיוני בלאומי – עושים סדר במוצרים הפנסיוניים דילוג לתוכן העיקרי דילוג לתפריט הראשי דילוג לתפריט התחתון באתר זה נעשה שימוש בטכנולוגיות איסוף מידע כגון Cookies, לרבות על ידי צדדים שלישיים, כדי לספק לך חווית גלישה טובה יותר וכן למטרות סטטיסטיקה, איפיון ושיווק. המשך הגלישה באתר מהווה הסכמתך לכך. למידע נוסף בנושא ואפשרות לנהל את השימוש באמצעים הללו, ראו את מדיניות הפרטיות המעודכנת של הבנק × סגירה פרטיים פרטיים עסקים מוצרים ושירותים בחירת שפה דברו איתנו נגישות מוצרים ושירותים פתיחת חשבון הלוואות כרטיסי אשראי מטבע חוץ משכנתאות שוק ההון פיקדונות מוצרי שוק הכסף לאומי בונוס פעולות בדיגיטל ייעוץ פ",
    "items": [
+    {
+     "text": "ראו את מדיניות הפרטיות המעודכנת של הבנק",
+     "href": "https://www.leumi.co.il/he/privacy_policy",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "קשרי משקיעים",
+     "href": "https://www.leumi.co.il/he/Investor-Relations",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "קופת התגמולים והפיצויים של עובדי לאומי",
+     "href": "https://www.leumi.co.il/he/pension-and-provident-funds",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "עיקרי מדיניות-במטבעות וירטואליים",
+     "href": "https://www.leumi.co.il/he/about-leumi/about_compliance_at_Leumi/virtual_currencies",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
     {
      "text": "נספח א' - הרשאה חד פעמית ליועץ פנסיוני לקבלת מידע מהמסלקה הפנסיונית",
      "href": "https://www.leumi.co.il/leumi-hebrew/s3fs-public/complex_link_file/10-24/pension_adv_acc_17855.pdf",
      "year": null,
      "iframe": false,
      "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מדיניות הפרטיות בלאומי",
+     "href": "https://www.leumi.co.il/he/Articles/privacy_policy",
+     "year": null,
+     "iframe": false,
+     "doc": false,
      "internal": true
     },
     {
@@ -983,6 +1023,14 @@
     {
      "text": "למידע על השירות",
      "href": "https://www.leumi.co.il/he/pension-advising/pension-information/pension-advising/pension-information",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "הודעות לעיתונות",
+     "href": "https://www.leumi.co.il/he/about-leumi/Investor-Relations/Press-Releases",
      "year": null,
      "iframe": false,
      "doc": false,
@@ -1461,9 +1509,49 @@
    "product": "פנסיה",
    "status": 200,
    "method": "requests",
-   "text_hash": "eebbb94fdd3d96cfeb175ee4e73f734a4e8d50a0",
-   "text_head": "עושים סדר בפנסיה - בנק לאומי דילוג לתוכן העיקרי דילוג לתפריט הראשי דילוג לתפריט התחתון פרטיים פרטיים עסקים מוצרים ושירותים בחירת שפה דברו איתנו נגישות מוצרים ושירותים פתיחת חשבון הלוואות כרטיסי אשראי מטבע חוץ משכנתאות שוק ההון פיקדונות מוצרי שוק הכסף לאומי בונוס פעולות בדיגיטל ייעוץ פנסיוני חשבון נאמנות ערבות בנקאית פיקדון ללקוחות כל הבנקים דברו איתנו בחירת שפה דברו איתנו נגישות דברו איתנו 5522* איתור סניפים הזמנת פגישה עם בנקאי הזמנת שיחה בנקאי/תמיכה בדיגיטל פנייה לבנקאי חפש חיפושים נפוצים: חיסכון לכל ילד שינוי סיסמה כניסה לחשבון התכתבות עם בנקאי סניפים טפסים להורדה IBAN SWIFT בחירת שפה Engli",
+   "text_hash": "6712cf378fb644c80fc48f32c64e1c65e1654ace",
+   "text_head": "עושים סדר בפנסיה - בנק לאומי דילוג לתוכן העיקרי דילוג לתפריט הראשי דילוג לתפריט התחתון באתר זה נעשה שימוש בטכנולוגיות איסוף מידע כגון Cookies, לרבות על ידי צדדים שלישיים, כדי לספק לך חווית גלישה טובה יותר וכן למטרות סטטיסטיקה, איפיון ושיווק. המשך הגלישה באתר מהווה הסכמתך לכך. למידע נוסף בנושא ואפשרות לנהל את השימוש באמצעים הללו, ראו את מדיניות הפרטיות המעודכנת של הבנק × סגירה פרטיים פרטיים עסקים מוצרים ושירותים בחירת שפה דברו איתנו נגישות מוצרים ושירותים פתיחת חשבון הלוואות כרטיסי אשראי מטבע חוץ משכנתאות שוק ההון פיקדונות מוצרי שוק הכסף לאומי בונוס פעולות בדיגיטל ייעוץ פנסיוני חשבון נאמנות ערב",
    "items": [
+    {
+     "text": "ראו את מדיניות הפרטיות המעודכנת של הבנק",
+     "href": "https://www.leumi.co.il/he/privacy_policy",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "קשרי משקיעים",
+     "href": "https://www.leumi.co.il/he/Investor-Relations",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "קופת התגמולים והפיצויים של עובדי לאומי",
+     "href": "https://www.leumi.co.il/he/pension-and-provident-funds",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "עיקרי מדיניות-במטבעות וירטואליים",
+     "href": "https://www.leumi.co.il/he/about-leumi/about_compliance_at_Leumi/virtual_currencies",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "מדיניות הפרטיות בלאומי",
+     "href": "https://www.leumi.co.il/he/Articles/privacy_policy",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
     {
      "text": "להרשמה לשירות",
      "href": "https://leumiservices.bankleumi.co.il/PensionClient/",
@@ -1475,6 +1563,14 @@
     {
      "text": "ייעוץ פנסיוני",
      "href": "https://www.leumi.co.il/he/pension-advising",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "הודעות לעיתונות",
+     "href": "https://www.leumi.co.il/he/about-leumi/Investor-Relations/Press-Releases",
      "year": null,
      "iframe": false,
      "doc": false,
@@ -1499,16 +1595,16 @@
    "items": [
     {
      "text": "(iframe)",
-     "href": "https://4694204.fls.doubleclick.net/activityi;src=4694204;type=invmedia;cat=uczoryjr;rcb=19;ord=6255795271615;npa=0;auiddc=1820000430.1797382251;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9181662105z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115616985~115938465~115938468~120213116~120385423~121399758~123322201~124411063~124706729~124706737~124843772;epver=2;dc_random=1797382251_BBWrdpRkbDLi1wOp1oxuSZgfDnlYyNmsYw;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2Fabout-leumi",
-     "year": "2021",
+     "href": "https://4694204.fls.doubleclick.net/activityi;src=4694204;type=invmedia;cat=uczoryjr;rcb=7;ord=7004332501487;npa=0;auiddc=1202559677.1797436720;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9181662105z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115616986~115938465~115938469~117227715~120213116~120385422~123322203~124706729~124706737;epver=2;dc_random=1797436779_0L2OYwjv9BPn31-4KLJG4ovd1d6Cuoeh7g;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2Fabout-leumi",
+     "year": "2025",
      "iframe": true,
      "doc": false,
      "internal": false
     },
     {
      "text": "(iframe)",
-     "href": "https://8083177.fls.doubleclick.net/activityi;src=8083177;type=remar0;cat=leumi002;rcb=10;ord=5736805833570;npa=0;auiddc=1820000430.1797382251;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9189583035z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115616985~115938465~115938469~120213116~120385423~121399758~123322201~124706729~124706737~124843772;epver=2;dc_random=1797382251_sXnHANjP0ujmONjDmmbdy906HBsPUMJcrQ;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2Fabout-leumi",
-     "year": "2021",
+     "href": "https://8083177.fls.doubleclick.net/activityi;src=8083177;type=remar0;cat=leumi002;rcb=1;ord=9260239697140;npa=0;auiddc=1202559677.1797436720;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9189583035z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115938465~115938468~117227715~120213116~120385423~123322203~124706729~124706737;epver=2;dc_random=1797436779_HunraSHl2Cx7sPcmX91t_ljnaFAmrgL1uw;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2Fabout-leumi",
+     "year": "2025",
      "iframe": true,
      "doc": false,
      "internal": false
@@ -1644,7 +1740,7 @@
    "items": [
     {
      "text": "(iframe)",
-     "href": "https://8083177.fls.doubleclick.net/activityi;src=8083177;type=remar0;cat=leumi002;rcb=8;ord=2386485251132;npa=0;auiddc=1447241224.1797382264;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cf0h2v9189583035z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115938465~115938468~120213116~120385423~123322201~124706729~124706737;epver=2;dc_random=1797382264_NhLmDhuOK50SX5d5xk95zsVk8muoH9tAvg;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2FSubsidiaries-and-affiliates",
+     "href": "https://4694204.fls.doubleclick.net/activityi;src=4694204;type=invmedia;cat=uczoryjr;rcb=4;ord=8032219197807;npa=0;auiddc=407111595.1797436795;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9181662105z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115938465~115938469~120213116~120385423~123322203~124706729~124706737;epver=2;dc_random=1797436795_XcSRf5emBRcibA_JJrHNaJdLS72krXFtQw;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2FSubsidiaries-and-affiliates",
      "year": "2021",
      "iframe": true,
      "doc": false,
@@ -1652,7 +1748,7 @@
     },
     {
      "text": "(iframe)",
-     "href": "https://4694204.fls.doubleclick.net/activityi;src=4694204;type=invmedia;cat=uczoryjr;rcb=17;ord=3999342208947;npa=0;auiddc=1447241224.1797382264;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cf0h2v9181662105z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115616986~115938465~115938469~120213116~120385423~123322201~124411064~124706729~124706737;epver=2;dc_random=1797382264_vWOq48_PAHh_9FJWy-JwG86uuUsWj6_acA;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2FSubsidiaries-and-affiliates",
+     "href": "https://8083177.fls.doubleclick.net/activityi;src=8083177;type=remar0;cat=leumi002;rcb=9;ord=7263959738102;npa=0;auiddc=407111595.1797436795;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9189583035z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115938465~115938469~120213116~120385423~123322203~124706729~124706737;epver=2;dc_random=1797436795_iZrK9krokLupXf44Qo90vpin7VDXMnlUoQ;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2FSubsidiaries-and-affiliates",
      "year": "2021",
      "iframe": true,
      "doc": false,
@@ -1783,26 +1879,10 @@
   "https://www.leumi.co.il/he/Investor-Relations/Vision-and-Values": {
    "product": null,
    "status": 200,
-   "method": "browser",
-   "text_hash": "56363b023211659b4bc3edeb6b3986f29f8a97d0",
-   "text_head": "דילוג לתוכן העיקרי דילוג לתפריט הראשי דילוג לתפריט התחתון פרטיים עסקים מוצרים ושירותים דברו איתנו פתיחת חשבון כניסה לחשבון דף הבית קשרי משקיעים חזון וערכים חזון וערכים החזון של בנק לאומי להיות הגוף הפיננסי המצטיין במשק הישראלי ולהוביל בנקאות יוזמת, חדשנית ואחראית עבור לקוחותינו. כגוף פיננסי מוביל במשק הישראלי, בנק לאומי מהווה עוגן משמעותי עבור הכלכלה הישראלית ומחויב להמשיך להניע אותה קדימה בכל מצב. במסגרת מחויבות זו, אנו שואפים להעניק ללקוחותינו חוויית שירות מתקדמת, מקיפה ואיכותית, שמבוססת על יוזמה מתמדת ועל חדשנות טכנולוגית פורצת דרך, במטרה לתת מענה מדויק ומותאם לצרכיהם הפיננסיים המשתנים. לאו",
+   "method": "requests",
+   "text_hash": "80f20c78c846f13e0f7e486874203b84ea5aa9bf",
+   "text_head": "חזון וערכים בלאומי דילוג לתוכן העיקרי דילוג לתפריט הראשי דילוג לתפריט התחתון באתר זה נעשה שימוש בטכנולוגיות איסוף מידע כגון Cookies, לרבות על ידי צדדים שלישיים, כדי לספק לך חווית גלישה טובה יותר וכן למטרות סטטיסטיקה, איפיון ושיווק. המשך הגלישה באתר מהווה הסכמתך לכך. למידע נוסף בנושא ואפשרות לנהל את השימוש באמצעים הללו, ראו את מדיניות הפרטיות המעודכנת של הבנק × סגירה פרטיים פרטיים עסקים מוצרים ושירותים בחירת שפה דברו איתנו נגישות מוצרים ושירותים פתיחת חשבון הלוואות כרטיסי אשראי מטבע חוץ משכנתאות שוק ההון פיקדונות מוצרי שוק הכסף לאומי בונוס פעולות בדיגיטל ייעוץ פנסיוני חשבון נאמנות ערבות בנקאית ",
    "items": [
-    {
-     "text": "(iframe)",
-     "href": "https://8083177.fls.doubleclick.net/activityi;src=8083177;type=remar0;cat=leumi002;rcb=13;ord=1767641104276;npa=0;auiddc=1781314240.1797382278;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9189583035z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115938465~115938469~119793972~120032690~120213116~120385423~123322201~124411063~124706729~124706737;epver=2;dc_random=1797382278_ALq_L-D7ayMimKNVvZ4uXIIbncpGw-eBOg;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2FVision-and-Values",
-     "year": "2021",
-     "iframe": true,
-     "doc": false,
-     "internal": false
-    },
-    {
-     "text": "(iframe)",
-     "href": "https://4694204.fls.doubleclick.net/activityi;src=4694204;type=invmedia;cat=uczoryjr;rcb=15;ord=1490663950019;npa=0;auiddc=1781314240.1797382278;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9181662105z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115938465~115938468~120213116~120385422~123322201~124706729~124706737;epver=2;dc_random=1797382278_gmVFzIlUQfOen5viVLpNt7OtffAuUXI7uA;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2FVision-and-Values",
-     "year": "2021",
-     "iframe": true,
-     "doc": false,
-     "internal": false
-    },
     {
      "text": "ראו את מדיניות הפרטיות המעודכנת של הבנק",
      "href": "https://www.leumi.co.il/he/privacy_policy",
@@ -1868,14 +1948,6 @@
      "internal": true
     },
     {
-     "text": "(iframe)",
-     "href": "https://cache.bankleumi.co.il/adrum-xd.686372e97eae8d992d3f1df53d051927.html",
-     "year": null,
-     "iframe": true,
-     "doc": false,
-     "internal": false
-    },
-    {
      "text": "\"דרך לאומי\" - הקוד האתי וההתנהגותי שלנו",
      "href": "https://www.leumi.co.il/leumi-hebrew/s3fs-public/newsite/generalpages/Code_of_Ethics_Document_acc.pdf",
      "year": null,
@@ -1894,7 +1966,7 @@
    "items": [
     {
      "text": "(iframe)",
-     "href": "https://8083177.fls.doubleclick.net/activityi;src=8083177;type=remar0;cat=leumi002;rcb=8;ord=3695094190880;npa=0;auiddc=235207254.1797382338;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9189583035z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115938465~115938468~118131810~119793974~120213116~120385422~123322203~124411064~124706729~124706737~124843770~125030195;epver=2;dc_random=1797382338_4pxbo360r4EhALd7a2nV3Mr6WAEY8BXrhQ;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2FAI",
+     "href": "https://4694204.fls.doubleclick.net/activityi;src=4694204;type=invmedia;cat=uczoryjr;rcb=9;ord=4482340954245;npa=0;auiddc=1384700450.1797436809;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9181662105z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115938466~115938468~119793974~120213116~120385422~123322201~124411063~124706729~124706737~124843772;epver=2;dc_random=1797436868_vn4pYAuamoep3y7sEBSup8TodfAEBMKaHQ;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2FAI",
      "year": "2021",
      "iframe": true,
      "doc": false,
@@ -1902,7 +1974,7 @@
     },
     {
      "text": "(iframe)",
-     "href": "https://4694204.fls.doubleclick.net/activityi;src=4694204;type=invmedia;cat=uczoryjr;rcb=11;ord=1272415639606;npa=0;auiddc=235207254.1797382338;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9181662105z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115616986~115938465~115938469~118131810~120213116~120385423~123322203~124706729~124706737~124843770~125030195;epver=2;dc_random=1797382338_SKhSRGMydXtklngnyFyCSVe4_hpFLbvJ8Q;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2FAI",
+     "href": "https://8083177.fls.doubleclick.net/activityi;src=8083177;type=remar0;cat=leumi002;rcb=9;ord=3364386295347;npa=0;auiddc=1384700450.1797436809;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9189583035z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115616985~115938466~115938469~120213116~120385422~123322201~124706729~124706737~124843772;epver=2;dc_random=1797436868_-z8hbOvbdAZ3AGUooYnFKFOztGdyjq2iPQ;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2FAI",
      "year": "2021",
      "iframe": true,
      "doc": false,
@@ -2216,7 +2288,7 @@
    "items": [
     {
      "text": "(iframe)",
-     "href": "https://4694204.fls.doubleclick.net/activityi;src=4694204;type=invmedia;cat=uczoryjr;rcb=13;ord=8722086308102;npa=0;auiddc=740518778.1797382351;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9181662105z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115938465~115938469~120213116~120385423~123322203~124411062~124706729~124706737;epver=2;dc_random=1797382351_19rlQoL5ddCf9eoyK90gRb2FvQpXIs_scg;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2Fabout-leumi%2FInvestor-Relations%2FCredit_Rating",
+     "href": "https://8083177.fls.doubleclick.net/activityi;src=8083177;type=remar0;cat=leumi002;rcb=3;ord=2425661723862;npa=0;auiddc=1197911804.1797436884;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9189583035z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115938466~115938469~120213116~120385422~123322203~124706729~124706737;epver=2;dc_random=1797436884_DDm7VtNewmfdntABcLXpm0OcUx7pDmbaPg;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2Fabout-leumi%2FInvestor-Relations%2FCredit_Rating",
      "year": "2021",
      "iframe": true,
      "doc": false,
@@ -2224,7 +2296,7 @@
     },
     {
      "text": "(iframe)",
-     "href": "https://8083177.fls.doubleclick.net/activityi;src=8083177;type=remar0;cat=leumi002;rcb=0;ord=2992521097993;npa=0;auiddc=740518778.1797382351;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9189583035z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115616985~115938465~115938469~120213116~120385423~123322203~124411064~124706729~124706737;epver=2;dc_random=1797382351_MpaLEkgl1_qQ7gz13OYJbVgm1BaeN72BLA;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2Fabout-leumi%2FInvestor-Relations%2FCredit_Rating",
+     "href": "https://4694204.fls.doubleclick.net/activityi;src=4694204;type=invmedia;cat=uczoryjr;rcb=14;ord=3097638090371;npa=0;auiddc=1197911804.1797436884;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9181662105z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115616985~115938466~115938469~120213116~120385423~123322203~124706729~124706737~124896446;epver=2;dc_random=1797436884_8zvjUj-0yS9UOQiQXNuVnA3CZZ2QBCtbpg;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2Fabout-leumi%2FInvestor-Relations%2FCredit_Rating",
      "year": "2021",
      "iframe": true,
      "doc": false,
@@ -2361,7 +2433,7 @@
    "items": [
     {
      "text": "(iframe)",
-     "href": "https://4694204.fls.doubleclick.net/activityi;src=4694204;type=invmedia;cat=uczoryjr;rcb=11;ord=7722528889974;npa=0;auiddc=879423635.1797382400;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1h1v9181662105z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115616986~115938466~115938468~118131809~119404697~120213116~120385422~123322203~124411063~124706729~124706737~124896444;epver=2;dc_random=1797382400_xfoS0r9qmx1G38LwH6z6YXMp-lmgFLboxg;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2FFinancial-Targets",
+     "href": "https://4694204.fls.doubleclick.net/activityi;src=4694204;type=invmedia;cat=uczoryjr;rcb=0;ord=2845653731516;npa=0;auiddc=2128673569.1797436897;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9181662105z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115938466~115938468~119948852~120213116~120385422~123322203~124706729~124706737~124896445;epver=2;dc_random=1797436957_V5y0mSBA0YmtRc3vJ1yj51PFQ5u_JHcKXA;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2FFinancial-Targets",
      "year": "2021",
      "iframe": true,
      "doc": false,
@@ -2369,7 +2441,7 @@
     },
     {
      "text": "(iframe)",
-     "href": "https://8083177.fls.doubleclick.net/activityi;src=8083177;type=remar0;cat=leumi002;rcb=2;ord=5285794336332;npa=0;auiddc=879423635.1797382400;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1h1v9189583035z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115938466~115938468~118131809~120213116~120385423~123322203~124706729~124706737;epver=2;dc_random=1797382400_RC6lG58O05LGWD1PBoaXW8ai91wUi_hvUA;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2FFinancial-Targets",
+     "href": "https://8083177.fls.doubleclick.net/activityi;src=8083177;type=remar0;cat=leumi002;rcb=11;ord=7358428806369;npa=0;auiddc=2128673569.1797436897;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9189583035z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115616986~115938466~115938468~119404696~119948852~120213116~120385422~123322203~124411062~124706729~124706737~124896446~124970090;epver=2;dc_random=1797436957_oHvPpPoWd3KR2DZepLlmm3UkjYdc8OjEBg;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2FFinancial-Targets",
      "year": "2021",
      "iframe": true,
      "doc": false,
@@ -2506,7 +2578,7 @@
    "items": [
     {
      "text": "(iframe)",
-     "href": "https://4694204.fls.doubleclick.net/activityi;src=4694204;type=invmedia;cat=uczoryjr;rcb=15;ord=6322058229202;npa=0;auiddc=706366659.1797382414;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9181662105z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115616985~115938465~115938469~119404697~120213116~120385422~123322201~124411064~124706729~124706737;epver=2;dc_random=1797382414_-MdWZAv0HGStOkbqLfO5sQ5e96NorzeRuQ;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2FAnalyst-Coverage",
+     "href": "https://4694204.fls.doubleclick.net/activityi;src=4694204;type=invmedia;cat=uczoryjr;rcb=4;ord=5973329082228;npa=0;auiddc=1645199585.1797436973;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9181662105z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115938465~115938468~120213116~120385423~123322203~124706729~124706737;epver=2;dc_random=1797436973_U32T-ErwolVXm8JGj0IEh6uxqjPOkdh9Zg;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2FAnalyst-Coverage",
      "year": "2021",
      "iframe": true,
      "doc": false,
@@ -2514,7 +2586,7 @@
     },
     {
      "text": "(iframe)",
-     "href": "https://8083177.fls.doubleclick.net/activityi;src=8083177;type=remar0;cat=leumi002;rcb=14;ord=2377839111838;npa=0;auiddc=706366659.1797382414;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9189583035z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115616986~115938465~115938469~119404696~120213116~120385423~123322201~124411064~124706729~124706737;epver=2;dc_random=1797382414_9GjC9ajDV_uTFwfkxgvn9yQhmGBwF8Ffaw;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2FAnalyst-Coverage",
+     "href": "https://8083177.fls.doubleclick.net/activityi;src=8083177;type=remar0;cat=leumi002;rcb=12;ord=1345308767221;npa=0;auiddc=1645199585.1797436973;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9189583035z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115938465~115938469~120213116~120385422~123322203~124411062~124706729~124706737;epver=2;dc_random=1797436973_I0LCpLJ1AXbwDadJa552_VVdLAerpS6xZw;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2FAnalyst-Coverage",
      "year": "2021",
      "iframe": true,
      "doc": false,
@@ -2646,8 +2718,8 @@
    "product": null,
    "status": 200,
    "method": "requests",
-   "text_hash": "91d0bb443df41b943246e1bf73c30eb78d2c6a73",
-   "text_head": "ESG - בנק לאומי דילוג לתוכן העיקרי דילוג לתפריט הראשי דילוג לתפריט התחתון בחירת שפה דברו איתנו נגישות לוגו ראשי בחירת שפה דברו איתנו נגישות ראשי אודות בחירת שפה דברו איתנו נגישות אודות אודות לאומי חברי הנהלה מבנה ארגוני חברות בנות חזון וערכים AI בבנק לאומי מידע פיננסי בחירת שפה דברו איתנו נגישות מידע פיננסי דוחות כספיים ושיחות משקיעים דירוג אשראי יעדים פיננסיים סיקור אנליסטים הודעות לעיתונות בחירת שפה דברו איתנו נגישות הודעות לעיתונות אירועים בחירת שפה דברו איתנו נגישות אירועים ESG בחירת שפה דברו איתנו נגישות ESG חיפוש חפש חיפושים נפוצים: חיסכון לכל ילד שינוי סיסמה כניסה לחשבון התכתבות עם בנקא",
+   "text_hash": "29c8736c3aa26c00a55dd8cda8743b3991605793",
+   "text_head": "ESG - בנק לאומי דילוג לתוכן העיקרי דילוג לתפריט הראשי דילוג לתפריט התחתון באתר זה נעשה שימוש בטכנולוגיות איסוף מידע כגון Cookies, לרבות על ידי צדדים שלישיים, כדי לספק לך חווית גלישה טובה יותר וכן למטרות סטטיסטיקה, איפיון ושיווק. המשך הגלישה באתר מהווה הסכמתך לכך. למידע נוסף בנושא ואפשרות לנהל את השימוש באמצעים הללו, ראו את מדיניות הפרטיות המעודכנת של הבנק × סגירה בחירת שפה דברו איתנו נגישות לוגו ראשי בחירת שפה דברו איתנו נגישות ראשי אודות בחירת שפה דברו איתנו נגישות אודות אודות לאומי חברי הנהלה מבנה ארגוני חברות בנות חזון וערכים AI בבנק לאומי מידע פיננסי בחירת שפה דברו איתנו נגישות מידע פיננסי",
    "items": [
     {
      "text": "Leumi ESG Report 2025",
@@ -2690,8 +2762,24 @@
      "internal": true
     },
     {
+     "text": "ראו את מדיניות הפרטיות המעודכנת של הבנק",
+     "href": "https://www.leumi.co.il/he/privacy_policy",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
      "text": "סיקור אנליסטים",
      "href": "https://www.leumi.co.il/he/Investor-Relations/Analyst-Coverage",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "מדיניות הפרטיות",
+     "href": "https://www.leumi.co.il/he/Articles/privacy_policy",
      "year": null,
      "iframe": false,
      "doc": false,
@@ -2944,8 +3032,8 @@
    "product": null,
    "status": 200,
    "method": "requests",
-   "text_hash": "162e91aeb4fe18567cd0a78715b0656108ef00b5",
-   "text_head": "הודעות לעיתונות - בנק לאומי דילוג לתוכן העיקרי דילוג לתפריט הראשי דילוג לתפריט התחתון בחירת שפה דברו איתנו נגישות לוגו ראשי בחירת שפה דברו איתנו נגישות ראשי אודות בחירת שפה דברו איתנו נגישות אודות אודות לאומי חברי הנהלה מבנה ארגוני חברות בנות חזון וערכים AI בבנק לאומי מידע פיננסי בחירת שפה דברו איתנו נגישות מידע פיננסי דוחות כספיים ושיחות משקיעים דירוג אשראי יעדים פיננסיים סיקור אנליסטים הודעות לעיתונות בחירת שפה דברו איתנו נגישות הודעות לעיתונות אירועים בחירת שפה דברו איתנו נגישות אירועים ESG בחירת שפה דברו איתנו נגישות ESG חיפוש חפש חיפושים נפוצים: חיסכון לכל ילד שינוי סיסמה כניסה לחשבון התכ",
+   "text_hash": "4a7eafdbd5714818cead6c6f77b3fb901ec4a83d",
+   "text_head": "הודעות לעיתונות - בנק לאומי דילוג לתוכן העיקרי דילוג לתפריט הראשי דילוג לתפריט התחתון באתר זה נעשה שימוש בטכנולוגיות איסוף מידע כגון Cookies, לרבות על ידי צדדים שלישיים, כדי לספק לך חווית גלישה טובה יותר וכן למטרות סטטיסטיקה, איפיון ושיווק. המשך הגלישה באתר מהווה הסכמתך לכך. למידע נוסף בנושא ואפשרות לנהל את השימוש באמצעים הללו, ראו את מדיניות הפרטיות המעודכנת של הבנק × סגירה בחירת שפה דברו איתנו נגישות לוגו ראשי בחירת שפה דברו איתנו נגישות ראשי אודות בחירת שפה דברו איתנו נגישות אודות אודות לאומי חברי הנהלה מבנה ארגוני חברות בנות חזון וערכים AI בבנק לאומי מידע פיננסי בחירת שפה דברו איתנו נגישות",
    "items": [
     {
      "text": "ראשי",
@@ -2956,8 +3044,24 @@
      "internal": true
     },
     {
+     "text": "ראו את מדיניות הפרטיות המעודכנת של הבנק",
+     "href": "https://www.leumi.co.il/he/privacy_policy",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
      "text": "סיקור אנליסטים",
      "href": "https://www.leumi.co.il/he/Investor-Relations/Analyst-Coverage",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "מדיניות הפרטיות",
+     "href": "https://www.leumi.co.il/he/Articles/privacy_policy",
      "year": null,
      "iframe": false,
      "doc": false,
@@ -3070,7 +3174,7 @@
     },
     {
      "text": "(iframe)",
-     "href": "https://4694204.fls.doubleclick.net/activityi;src=4694204;type=invmedia;cat=uczoryjr;rcb=4;ord=3471980455105;npa=0;auiddc=1165004314.1797382428;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cf0h2v9181662105z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115938466~115938468~120213116~120385422~123322201~124411063~124706729~124706737~124896445;epver=2;dc_random=1797382428_b29_hBBVh6Pi5p-RFwXqN7WPa0HFUL825g;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2FPress-Releas%2F2024-02-ESG-strategy",
+     "href": "https://4694204.fls.doubleclick.net/activityi;src=4694204;type=invmedia;cat=uczoryjr;rcb=4;ord=1207678752131;npa=0;auiddc=400160228.1797436986;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9181662105z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115616985~115938466~115938469~119948854~120213116~120385422~123322201~124706729~124706737;epver=2;dc_random=1797437046_a11ZkY1EWeL_mItpPdzQcW-ge3S_Q9098g;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2FPress-Releas%2F2024-02-ESG-strategy",
      "year": "2021",
      "iframe": true,
      "doc": false,
@@ -3078,7 +3182,7 @@
     },
     {
      "text": "(iframe)",
-     "href": "https://8083177.fls.doubleclick.net/activityi;src=8083177;type=remar0;cat=leumi002;rcb=4;ord=9605754774004;npa=0;auiddc=1165004314.1797382428;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cf0h2v9189583035z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115616985~115938466~115938469~120213116~120385423~123322201~124411064~124706729~124706737;epver=2;dc_random=1797382428_YUt_a2KrHbTUd5R9-rAP-_k68af3dTahuQ;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2FPress-Releas%2F2024-02-ESG-strategy",
+     "href": "https://8083177.fls.doubleclick.net/activityi;src=8083177;type=remar0;cat=leumi002;rcb=19;ord=6791168602630;npa=0;auiddc=400160228.1797436986;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9189583035z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115616986~115938466~115938469~119948854~120213116~120385422~123322201~124411063~124706729~124706737;epver=2;dc_random=1797437046_9ClsRrieab2NECepAdsPdsXWtoh_NYAE3w;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2FInvestor-Relations%2FPress-Releas%2F2024-02-ESG-strategy",
      "year": "2021",
      "iframe": true,
      "doc": false,
@@ -3295,7 +3399,7 @@
     },
     {
      "text": "(iframe)",
-     "href": "https://8083177.fls.doubleclick.net/activityi;src=8083177;type=remar0;cat=leumi002;rcb=19;ord=4262063378938;npa=0;auiddc=757283104.1797382441;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9189583035z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115938466~115938469~120213116~120385422~123322201~124706729~124706737;epver=2;dc_random=1797382441_odkqj7m-uPl104VM_YLSmAh2fRny9k2KbA;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2Fabout-leumi%2FInvestor-Relations%2FFinancial_Statements%2FFinancial-Statements-Archive",
+     "href": "https://4694204.fls.doubleclick.net/activityi;src=4694204;type=invmedia;cat=uczoryjr;rcb=15;ord=4637154749909;npa=0;auiddc=1545869697.1797437062;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9181662105z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115938466~115938468~119318177~120213116~120385423~123322201~124706729~124706737;epver=2;dc_random=1797437062_QozOWIVMbl4x9v8eYW64Rx_pQfRcWFqufA;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2Fabout-leumi%2FInvestor-Relations%2FFinancial_Statements%2FFinancial-Statements-Archive",
      "year": "2021",
      "iframe": true,
      "doc": false,
@@ -3303,7 +3407,7 @@
     },
     {
      "text": "(iframe)",
-     "href": "https://4694204.fls.doubleclick.net/activityi;src=4694204;type=invmedia;cat=uczoryjr;rcb=18;ord=8668769058499;npa=0;auiddc=757283104.1797382441;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9181662105z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115938466~115938468~119404697~120213116~120385423~123322201~124706729~124706737~124896445;epver=2;dc_random=1797382441_0Dse0STHBGk-0gXPaeUhD31FepAiWX_-hg;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2Fabout-leumi%2FInvestor-Relations%2FFinancial_Statements%2FFinancial-Statements-Archive",
+     "href": "https://8083177.fls.doubleclick.net/activityi;src=8083177;type=remar0;cat=leumi002;rcb=6;ord=7023220072594;npa=0;auiddc=1545869697.1797437062;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ce1v9189583035z871741711za20gzb71741711zd71741711xeaxf1;gcs=G111;gcd=13v3v3v3v5l1;dma=0;dc_fmt=2;tag_exp=115616986~115938466~115938469~119318177~120213116~120385423~123322201~124325909~124706729~124706737;epver=2;dc_random=1797437062_172-5eR5ZBx3bdfXn0yL5FTsZ4DbCs9Cmg;_dc_test=1;~oref=https%3A%2F%2Fwww.leumi.co.il%2Fhe%2Fabout-leumi%2FInvestor-Relations%2FFinancial_Statements%2FFinancial-Statements-Archive",
      "year": "2021",
      "iframe": true,
      "doc": false,
@@ -3464,55 +3568,15 @@
    ]
   },
   "https://www.leumi.co.il/he/privacy_policy": {
-   "product": null,
+   "product": "פנסיה",
    "status": 200,
    "method": "requests",
-   "text_hash": "2a1c2759bdc3fc1c4afc697cc4de0ee5c9ab133b",
-   "text_head": "מדיניות הפרטיות - בנק לאומי דילוג לתוכן העיקרי דילוג לתפריט הראשי דילוג לתפריט התחתון באתר זה נעשה שימוש בטכנולוגיות איסוף מידע כגון Cookies, לרבות על ידי צדדים שלישיים, כדי לספק לך חווית גלישה טובה יותר וכן למטרות סטטיסטיקה, איפיון ושיווק. המשך הגלישה באתר מהווה הסכמתך לכך. למידע נוסף בנושא ואפשרות לנהל את השימוש באמצעים הללו, ראו את מדיניות הפרטיות המעודכנת של הבנק × סגירה פרטיים פרטיים עסקים מוצרים ושירותים בחירת שפה דברו איתנו נגישות מוצרים ושירותים פתיחת חשבון הלוואות כרטיסי אשראי מטבע חוץ משכנתאות שוק ההון פיקדונות מוצרי שוק הכסף לאומי בונוס פעולות בדיגיטל ייעוץ פנסיוני חשבון נאמנות ערבו",
+   "text_hash": "513d2cc5490922b68979ee41f1d5ec63156cf9b7",
+   "text_head": "מדיניות הפרטיות - בנק לאומי דילוג לתוכן העיקרי דילוג לתפריט הראשי דילוג לתפריט התחתון פרטיים פרטיים עסקים מוצרים ושירותים בחירת שפה דברו איתנו נגישות מוצרים ושירותים פתיחת חשבון הלוואות כרטיסי אשראי מטבע חוץ משכנתאות שוק ההון פיקדונות מוצרי שוק הכסף לאומי בונוס פעולות בדיגיטל ייעוץ פנסיוני חשבון נאמנות ערבות בנקאית פיקדון ללקוחות כל הבנקים דברו איתנו בחירת שפה דברו איתנו נגישות דברו איתנו 5522* איתור סניפים הזמנת פגישה עם בנקאי הזמנת שיחה בנקאי/תמיכה בדיגיטל פנייה לבנקאי חפש חיפושים נפוצים: חיסכון לכל ילד שינוי סיסמה כניסה לחשבון התכתבות עם בנקאי סניפים טפסים להורדה IBAN SWIFT בחירת שפה Englis",
    "items": [
-    {
-     "text": "קשרי משקיעים",
-     "href": "https://www.leumi.co.il/he/Investor-Relations",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "קופת התגמולים והפיצויים של עובדי לאומי",
-     "href": "https://www.leumi.co.il/he/pension-and-provident-funds",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "עיקרי מדיניות-במטבעות וירטואליים",
-     "href": "https://www.leumi.co.il/he/about-leumi/about_compliance_at_Leumi/virtual_currencies",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "מדיניות הפרטיות בלאומי",
-     "href": "https://www.leumi.co.il/he/Articles/privacy_policy",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
     {
      "text": "ייעוץ פנסיוני",
      "href": "https://www.leumi.co.il/he/pension-advising",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "הודעות לעיתונות",
-     "href": "https://www.leumi.co.il/he/about-leumi/Investor-Relations/Press-Releases",
      "year": null,
      "iframe": false,
      "doc": false,
@@ -3564,9 +3628,41 @@
    "product": null,
    "status": 200,
    "method": "requests",
-   "text_hash": "42e2968f5839911ba44bcd0064f464b1529e2ec1",
-   "text_head": "עיקרי מדיניות - מטבעות וירטואליים - בנק לאומי דילוג לתוכן העיקרי דילוג לתפריט הראשי דילוג לתפריט התחתון פרטיים פרטיים עסקים מוצרים ושירותים בחירת שפה דברו איתנו נגישות מוצרים ושירותים פתיחת חשבון הלוואות כרטיסי אשראי מטבע חוץ משכנתאות שוק ההון פיקדונות מוצרי שוק הכסף לאומי בונוס פעולות בדיגיטל ייעוץ פנסיוני חשבון נאמנות ערבות בנקאית פיקדון ללקוחות כל הבנקים דברו איתנו בחירת שפה דברו איתנו נגישות דברו איתנו 5522* איתור סניפים הזמנת פגישה עם בנקאי הזמנת שיחה בנקאי/תמיכה בדיגיטל פנייה לבנקאי חפש חיפושים נפוצים: חיסכון לכל ילד שינוי סיסמה כניסה לחשבון התכתבות עם בנקאי סניפים טפסים להורדה IBAN SWIF",
+   "text_hash": "086d78b0247657eac4c5af50cacc1c13c8e530b3",
+   "text_head": "עיקרי מדיניות - מטבעות וירטואליים - בנק לאומי דילוג לתוכן העיקרי דילוג לתפריט הראשי דילוג לתפריט התחתון באתר זה נעשה שימוש בטכנולוגיות איסוף מידע כגון Cookies, לרבות על ידי צדדים שלישיים, כדי לספק לך חווית גלישה טובה יותר וכן למטרות סטטיסטיקה, איפיון ושיווק. המשך הגלישה באתר מהווה הסכמתך לכך. למידע נוסף בנושא ואפשרות לנהל את השימוש באמצעים הללו, ראו את מדיניות הפרטיות המעודכנת של הבנק × סגירה פרטיים פרטיים עסקים מוצרים ושירותים בחירת שפה דברו איתנו נגישות מוצרים ושירותים פתיחת חשבון הלוואות כרטיסי אשראי מטבע חוץ משכנתאות שוק ההון פיקדונות מוצרי שוק הכסף לאומי בונוס פעולות בדיגיטל ייעוץ פנסיוני",
    "items": [
+    {
+     "text": "ראו את מדיניות הפרטיות המעודכנת של הבנק",
+     "href": "https://www.leumi.co.il/he/privacy_policy",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "קשרי משקיעים",
+     "href": "https://www.leumi.co.il/he/Investor-Relations",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "קופת התגמולים והפיצויים של עובדי לאומי",
+     "href": "https://www.leumi.co.il/he/pension-and-provident-funds",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "מדיניות הפרטיות בלאומי",
+     "href": "https://www.leumi.co.il/he/Articles/privacy_policy",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
     {
      "text": "ייעוץ פנסיוני",
      "href": "https://www.leumi.co.il/he/pension-advising",
@@ -3581,6 +3677,14 @@
      "year": null,
      "iframe": false,
      "doc": true,
+     "internal": true
+    },
+    {
+     "text": "הודעות לעיתונות",
+     "href": "https://www.leumi.co.il/he/about-leumi/Investor-Relations/Press-Releases",
+     "year": null,
+     "iframe": false,
+     "doc": false,
      "internal": true
     }
    ]
