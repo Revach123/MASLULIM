@@ -1,6 +1,6 @@
 {
  "legal_id": "520028390",
- "taken": "2026-12-16T04:36:45+00:00",
+ "taken": "2026-12-17T02:42:56+00:00",
  "pages": {
   "https://www.kranoth.org.il/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%95%D7%A0%D7%94%D7%9C%D7%99%D7%9D/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%95%D7%A0%D7%94%D7%9C%D7%99%D7%9D-%D7%9E%D7%95%D7%A8%D7%99%D7%9D-%D7%AA%D7%99%D7%9B%D7%95%D7%A0%D7%99%D7%99%D7%9D/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA-%D7%9E%D7%95%D7%A8%D7%99%D7%9D-%D7%AA%D7%99%D7%9B%D7%95%D7%A0%D7%99%D7%99%D7%9D-%D7%90%D7%92%D7%97/": {
    "product": null,
@@ -78,12 +78,437 @@
    ]
   },
   "https://www.kranoth.org.il/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%95%D7%A0%D7%94%D7%9C%D7%99%D7%9D/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%95%D7%A0%D7%94%D7%9C%D7%99%D7%9D-%D7%9E%D7%95%D7%A8%D7%99%D7%9D-%D7%AA%D7%99%D7%9B%D7%95%D7%A0%D7%99%D7%99%D7%9D/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA-%D7%9E%D7%95%D7%A8%D7%99%D7%9D-%D7%AA%D7%99%D7%9B%D7%95%D7%A0%D7%99%D7%99%D7%9D-%D7%A8%D7%92%D7%99%D7%9C/": {
-   "product": null,
-   "status": "browser:Error:Page.eval_on_selector_all: Execution context was destroyed, most likely because of a navigation",
-   "method": "requests",
-   "text_hash": null,
-   "text_head": "",
-   "items": []
+   "product": "גמל",
+   "status": 200,
+   "method": "browser",
+   "text_hash": "08a5c9e897c4185d063793ab426b70297d45f410",
+   "text_head": "Skip to content הצטרפות לקרנות פורטל משתלמים מידע לעמית מידע למעסיק/גורם מתפעל מדיניות ותקנונים נתוני הקרנות צרו קשר אודות דף הבית » מדיניות ותקנונים » מדיניות השקעות מורים תיכוניים רגיל מדיניות השקעות מורים תיכוניים רגיל מדיניות השקעות צפויה – קרן רגילה קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ז קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ו – מרץ 2026 קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ו – דצמבר 2025 קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ו קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ה – דצמבר 2024 קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ה קרן השתל",
+   "items": [
+    {
+     "text": "קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ז",
+     "href": "https://kranoth.org.il/wp-content/uploads/2026/09/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%A6%D7%A4%D7%95%D7%99%D7%94_%D7%AA%D7%A9%D7%A4%D7%96-%D7%9E%D7%95%D7%A8%D7%99%D7%9D_%D7%AA%D7%99%D7%9B%D7%95%D7%A0%D7%99%D7%99%D7%9D_%D7%9E%D7%A1%D7%9C%D7%95%D7%9C_%D7%9B%D7%9C%D7%9C%D7%99.xlsx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ו – מרץ 2026",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2026/06/%D7%9E%D7%95%D7%AA_%D7%A8%D7%92%D7%99%D7%9C%D7%94-%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%9E%D7%A8%D7%A5_2026.xlsx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ו – מרץ 2026",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2026/06/מות_רגילה-מדיניות_השקעות_מרץ_2026.xlsx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים ללא מניות – מדיניות צפויה תשפ\"ז",
+     "href": "https://kranoth.org.il/wp-content/uploads/2026/09/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%A6%D7%A4%D7%95%D7%99%D7%94_%D7%AA%D7%A9%D7%A4%D7%96-%D7%9E%D7%95%D7%A8%D7%99%D7%9D_%D7%AA%D7%99%D7%9B%D7%95%D7%A0%D7%99%D7%99%D7%9D-_%D7%9E%D7%A1%D7%9C%D7%95%D7%9C_%D7%90%D7%A9%D7%A8%D7%90%D7%99_%D7%95%D7%90%D7%92%D7%97.xlsx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים ללא מניות – מדיניות צפויה תשפ\"ו",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2026/07/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%A6%D7%A4%D7%95%D7%99%D7%94_%D7%AA%D7%A9%D7%A4%D7%95-%D7%9E%D7%95%D7%AA_%D7%90%D7%A9%D7%A8%D7%90%D7%99_%D7%95%D7%90%D7%92%D7%97.xlsx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים ללא מניות – מדיניות צפויה תשפ\"ו",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2026/07/מדיניות_השקעות_צפויה_תשפו-מות_אשראי_ואגח.xlsx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים הלכתי – מדיניות צפויה תשפ\"ז",
+     "href": "https://kranoth.org.il/wp-content/uploads/2026/09/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%A6%D7%A4%D7%95%D7%99%D7%94_%D7%AA%D7%A9%D7%A4%D7%96-%D7%9E%D7%95%D7%A8%D7%99%D7%9D_%D7%AA%D7%99%D7%9B%D7%95%D7%A0%D7%99%D7%99%D7%9D_%D7%9E%D7%A1%D7%9C%D7%95%D7%9C_%D7%94%D7%9C%D7%9B%D7%94.xlsx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים הלכתי – מדיניות צפויה תשפ\"ו – מרץ 2026",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2026/06/%D7%9E%D7%95%D7%AA_%D7%A8%D7%92%D7%99%D7%9C%D7%94_%D7%94%D7%9C%D7%9B%D7%94-%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%9E%D7%A8%D7%A5_2026.xlsx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים הלכתי – מדיניות צפויה תשפ\"ו – מרץ 2026",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2026/06/מות_רגילה_הלכה-מדיניות_השקעות_מרץ_2026.xlsx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ו – דצמבר 2025",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2026/01/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%94_%D7%A6%D7%A4%D7%95%D7%99%D7%94_%D7%9E%D7%95%D7%A8%D7%99%D7%9D_%D7%AA%D7%99%D7%9B%D7%95%D7%A0%D7%99%D7%9D_%D7%AA%D7%A9%D7%A4%D7%95_%D7%9E%D7%95%D7%A0%D7%92%D7%A9_%D7%A2%D7%93%D7%9B%D7%95%D7%9F_%D7%93%D7%A6%D7%9E%D7%91%D7%A8__2025.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ו – דצמבר 2025",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2026/01/מדיניות_השקעה_צפויה_מורים_תיכונים_תשפו_מונגש_עדכון_דצמבר__2025.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ו",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2025/11/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%A6%D7%A4%D7%95%D7%99%D7%94_%D7%AA%D7%A9%D7%A4%D7%95-%D7%9E%D7%95%D7%AA_%D7%90%D7%A9%D7%A8%D7%90%D7%99_%D7%95%D7%90%D7%92%D7%97.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ו",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2025/11/מדיניות_השקעות_צפויה_תשפו-מות_אשראי_ואגח.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים הלכתי – מדיניות צפויה תשפ\"ו",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2025/10/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%A6%D7%A4%D7%95%D7%99%D7%94_%D7%AA%D7%A9%D7%A4%D7%95-%D7%9E%D7%95%D7%AA_%D7%94%D7%9C%D7%9B%D7%AA%D7%99.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים הלכתי – מדיניות צפויה תשפ\"ו",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2025/10/מדיניות_השקעות_צפויה_תשפו-מות_הלכתי.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ה – דצמבר 2024",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2024/12/%D7%9E%D7%95%D7%AA_%D7%A8%D7%92%D7%99%D7%9C%D7%94-%D7%9E%D7%A1%D7%9C%D7%95%D7%9C_%D7%9B%D7%9C%D7%9C%D7%99-%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%AA%D7%A9%D7%A4%D7%94_%D7%93%D7%A6%D7%9E%D7%91%D7%A8_2024.xlsx",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ה – דצמבר 2024",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2024/12/מות_רגילה-מסלול_כללי-מדיניות_תשפה_דצמבר_2024.xlsx",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ה",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2024/11/%D7%9E%D7%95%D7%AA_%D7%A8%D7%92%D7%99%D7%9C%D7%94_%D7%9E%D7%A1%D7%9C%D7%95%D7%9C_%D7%9B%D7%9C%D7%9C%D7%99_%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%A6%D7%A4%D7%95%D7%99%D7%94_%D7%AA%D7%A9%D7%A4%D7%94-1.xlsx",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ה",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2024/11/מות_רגילה_מסלול_כללי_מדיניות_השקעות_צפויה_תשפה-1.xlsx",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ד – עידכון ביום 25.12.23",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2024/01/%D7%9E%D7%95%D7%A8%D7%99%D7%9D_%D7%AA%D7%99%D7%9B%D7%95%D7%A0%D7%99%D7%99%D7%9D_%D7%A8%D7%92%D7%99%D7%9C%D7%94_%D7%9B%D7%9C%D7%9C%D7%99-%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%A6%D7%A4%D7%95%D7%99%D7%94_25.12.23.xlsx",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ד – עידכון ביום 25.12.23",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2024/01/מורים_תיכוניים_רגילה_כללי-מדיניות_השקעות_צפויה_25.12.23.xlsx",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים ללא מניות – מדיניות צפויה תשפ\"ה – דצמבר 2024",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2024/12/%D7%9E%D7%95%D7%AA_%D7%A8%D7%92%D7%99%D7%9C%D7%94-%D7%9E%D7%A1%D7%9C%D7%95%D7%9C_%D7%90%D7%A9%D7%A8%D7%90%D7%99_%D7%95%D7%90%D7%92%D7%97-%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%AA%D7%A9%D7%A4%D7%94_%D7%93%D7%A6%D7%9E%D7%91%D7%A8_2024.xlsx",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים ללא מניות – מדיניות צפויה תשפ\"ה – דצמבר 2024",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2024/12/מות_רגילה-מסלול_אשראי_ואגח-מדיניות_תשפה_דצמבר_2024.xlsx",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים ללא מניות – מדיניות צפויה תשפ\"ה",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2024/11/%D7%9E%D7%95%D7%AA_%D7%A8%D7%92%D7%99%D7%9C%D7%94_%D7%9E%D7%A1%D7%9C%D7%95%D7%9C_%D7%90%D7%A9%D7%A8%D7%90%D7%99_%D7%95%D7%90%D7%92%D7%97_%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%A6%D7%A4%D7%95%D7%99%D7%94_%D7%AA%D7%A9%D7%A4%D7%94-1.xlsx",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים ללא מניות – מדיניות צפויה תשפ\"ה",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2024/11/מות_רגילה_מסלול_אשראי_ואגח_מדיניות_השקעות_צפויה_תשפה-1.xlsx",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים ללא מניות – מדיניות צפויה תשפ\"ד – עידכון ביום 25.12.23",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2024/01/%D7%9E%D7%95%D7%A8%D7%99%D7%9D_%D7%AA%D7%99%D7%9B%D7%95%D7%A0%D7%99%D7%99%D7%9D_%D7%A8%D7%92%D7%99%D7%9C%D7%94_%D7%90%D7%92%D7%97-%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%A6%D7%A4%D7%95%D7%99%D7%94_25.12.23.xlsx",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים ללא מניות – מדיניות צפויה תשפ\"ד – עידכון ביום 25.12.23",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2024/01/מורים_תיכוניים_רגילה_אגח-מדיניות_השקעות_צפויה_25.12.23.xlsx",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים הלכתי – מדיניות צפויה תשפ\"ה – דצמבר 2024",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2024/12/%D7%9E%D7%95%D7%AA_%D7%A8%D7%92%D7%99%D7%9C%D7%94-%D7%9E%D7%A1%D7%9C%D7%95%D7%9C_%D7%94%D7%9C%D7%9B%D7%94-%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%AA%D7%A9%D7%A4%D7%94_%D7%93%D7%A6%D7%9E%D7%91%D7%A8_2024.xlsx",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים הלכתי – מדיניות צפויה תשפ\"ה – דצמבר 2024",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2024/12/מות_רגילה-מסלול_הלכה-מדיניות_תשפה_דצמבר_2024.xlsx",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים הלכתי – מדיניות צפויה תשפ\"ה",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2024/11/%D7%9E%D7%95%D7%AA_%D7%A8%D7%92%D7%99%D7%9C%D7%94_%D7%9E%D7%A1%D7%9C%D7%95%D7%9C_%D7%94%D7%9C%D7%9B%D7%94_%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%A6%D7%A4%D7%95%D7%99%D7%94_%D7%AA%D7%A9%D7%A4%D7%94-1.xlsx",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים הלכתי – מדיניות צפויה תשפ\"ה",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2024/11/מות_רגילה_מסלול_הלכה_מדיניות_השקעות_צפויה_תשפה-1.xlsx",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים הלכתי – מדיניות צפויה תשפ\"ד – עידכון ביום 25.12.23",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2024/01/%D7%9E%D7%95%D7%A8%D7%99%D7%9D_%D7%AA%D7%99%D7%9B%D7%95%D7%A0%D7%99%D7%99%D7%9D_%D7%A8%D7%92%D7%99%D7%9C%D7%94_%D7%94%D7%9C%D7%9B%D7%AA%D7%99-%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%A6%D7%A4%D7%95%D7%99%D7%94_25.12.23.xlsx",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים הלכתי – מדיניות צפויה תשפ\"ד – עידכון ביום 25.12.23",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2024/01/מורים_תיכוניים_רגילה_הלכתי-מדיניות_השקעות_צפויה_25.12.23.xlsx",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ד",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2023/08/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%94_%D7%A6%D7%A4%D7%95%D7%99%D7%94_%D7%AA%D7%A9%D7%A4%D7%93-%D7%9E%D7%95%D7%AA_%D7%A8%D7%92%D7%99%D7%9C%D7%94-%D7%9E%D7%A1%D7%9C%D7%95%D7%9C_%D7%9B%D7%9C%D7%9C%D7%99.xlsx",
+     "year": "2023",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ד",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2023/08/מדיניות_השקעה_צפויה_תשפד-מות_רגילה-מסלול_כללי.xlsx",
+     "year": "2023",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים ללא מניות – מדיניות צפויה תשפ\"ד",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2023/08/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%A6%D7%A4%D7%95%D7%99%D7%94_%D7%AA%D7%A9%D7%A4%D7%93-%D7%9E%D7%95%D7%AA_%D7%A8%D7%92%D7%99%D7%9C%D7%94-%D7%9E%D7%A1%D7%9C%D7%95%D7%9C_%D7%90%D7%92%D7%97.xlsx",
+     "year": "2023",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים ללא מניות – מדיניות צפויה תשפ\"ד",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2023/08/מדיניות_השקעות_צפויה_תשפד-מות_רגילה-מסלול_אגח.xlsx",
+     "year": "2023",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים הלכתי – מדיניות צפויה תשפ\"ד",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2023/08/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%A6%D7%A4%D7%95%D7%99%D7%94_%D7%AA%D7%A9%D7%A4%D7%93-%D7%9E%D7%95%D7%AA_%D7%A8%D7%92%D7%99%D7%9C%D7%94-%D7%9E%D7%A1%D7%9C%D7%95%D7%9C_%D7%94%D7%9C%D7%9B%D7%94.xlsx",
+     "year": "2023",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים הלכתי – מדיניות צפויה תשפ\"ד",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2023/08/מדיניות_השקעות_צפויה_תשפד-מות_רגילה-מסלול_הלכה.xlsx",
+     "year": "2023",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים – עידכון מדיניות צפויה תשפ\"ג דצמבר 2022",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2023/01/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%A6%D7%A4%D7%95%D7%99%D7%94_%D7%9E%D7%95%D7%AA_%D7%A8%D7%92%D7%99%D7%9C%D7%94_%D7%AA%D7%A9%D7%A4%D7%92-%D7%9E%D7%A1%D7%9C%D7%95%D7%9C_%D7%9B%D7%9C%D7%9C%D7%99-_%D7%A2%D7%93%D7%9B%D7%95%D7%9F_%D7%93%D7%A6%D7%9E%D7%91%D7%A8_2022.xlsx",
+     "year": "2022",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים – עידכון מדיניות צפויה תשפ\"ג דצמבר 2022",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2023/01/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%A6%D7%A4%D7%95%D7%99%D7%94_%D7%9E%D7%95%D7%AA_%D7%A8%D7%92%D7%99%D7%9C%D7%94_%D7%AA%D7%A9%D7%A4%D7%92-%D7%9E%D7%A1%D7%9C%D7%95%D7%9C_%D7%94%D7%9C%D7%9B%D7%94-%D7%A2%D7%93%D7%9B%D7%95%D7%9F_%D7%93%D7%A6%D7%9E%D7%91%D7%A8_2022.xlsx",
+     "year": "2022",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים – עידכון מדיניות צפויה תשפ\"ג דצמבר 2022",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2023/01/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%A6%D7%A4%D7%95%D7%99%D7%94_%D7%9E%D7%95%D7%AA_%D7%A8%D7%92%D7%99%D7%9C%D7%94_%D7%AA%D7%A9%D7%A4%D7%92-%D7%9E%D7%A1%D7%9C%D7%95%D7%9C_%D7%90%D7%92%D7%97-%D7%A2%D7%93%D7%9B%D7%95%D7%9F_%D7%93%D7%A6%D7%9E%D7%91%D7%A8_2022-1.xlsx",
+     "year": "2022",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים – עידכון מדיניות צפויה תשפ\"ג דצמבר 2022",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2023/01/מדיניות_השקעות_צפויה_מות_רגילה_תשפג-מסלול_כללי-_עדכון_דצמבר_2022.xlsx",
+     "year": "2022",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים – עידכון מדיניות צפויה תשפ\"ג דצמבר 2022",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2023/01/מדיניות_השקעות_צפויה_מות_רגילה_תשפג-מסלול_הלכה-עדכון_דצמבר_2022.xlsx",
+     "year": "2022",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים – עידכון מדיניות צפויה תשפ\"ג דצמבר 2022",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2023/01/מדיניות_השקעות_צפויה_מות_רגילה_תשפג-מסלול_אגח-עדכון_דצמבר_2022-1.xlsx",
+     "year": "2022",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ג",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2022/10/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%A6%D7%A4%D7%95%D7%99%D7%94_%D7%AA%D7%A9%D7%A4%D7%92_%D7%9E%D7%95%D7%AA_%D7%A8%D7%92%D7%99%D7%9C%D7%94_%D7%9E%D7%A1%D7%9C%D7%95%D7%9C_%D7%9B%D7%9C%D7%9C%D7%99.xlsx",
+     "year": "2022",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים – מדיניות צפויה תשפ\"ג",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2022/10/מדיניות_השקעות_צפויה_תשפג_מות_רגילה_מסלול_כללי.xlsx",
+     "year": "2022",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים ללא מניות – מדיניות צפויה תשפ\"ג",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2022/10/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%A6%D7%A4%D7%95%D7%99%D7%94_%D7%AA%D7%A9%D7%A4%D7%92_%D7%9E%D7%95%D7%AA_%D7%A8%D7%92%D7%99%D7%9C%D7%94_%D7%9E%D7%A1%D7%9C%D7%95%D7%9C_%D7%90%D7%92%D7%97.xlsx",
+     "year": "2022",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים ללא מניות – מדיניות צפויה תשפ\"ג",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2022/10/מדיניות_השקעות_צפויה_תשפג_מות_רגילה_מסלול_אגח.xlsx",
+     "year": "2022",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים הלכתי – מדיניות צפויה תשפ\"ג",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2022/10/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%A6%D7%A4%D7%95%D7%99%D7%94_%D7%AA%D7%A9%D7%A4%D7%92_%D7%9E%D7%95%D7%AA_%D7%A8%D7%92%D7%99%D7%9C%D7%94_%D7%9E%D7%A1%D7%9C%D7%95%D7%9C_%D7%94%D7%9C%D7%9B%D7%94.xlsx",
+     "year": "2022",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן השתלמות למורים תיכוניים הלכתי – מדיניות צפויה תשפ\"ג",
+     "href": "https://www.kranoth.org.il/wp-content/uploads/2022/10/מדיניות_השקעות_צפויה_תשפג_מות_רגילה_מסלול_הלכה.xlsx",
+     "year": "2022",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרנות השתלמות לעובדי הוראה",
+     "href": "https://www.kranoth.org.il/",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "Skip to content",
+     "href": "https://www.kranoth.org.il/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%95%d7%aa%d7%a7%d7%a0%d7%95%d7%a0%d7%99%d7%9d/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%94%d7%a9%d7%a7%d7%a2%d7%95%d7%aa-%d7%9e%d7%95%d7%a8%d7%99%d7%9d-%d7%aa%d7%99%d7%9b%d7%95%d7%a0%d7%99%d7%99%d7%9d-%d7%a8%d7%92%d7%99%d7%9c/",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    }
+   ]
   },
   "https://www.kranoth.org.il/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%95%D7%A0%D7%94%D7%9C%D7%99%D7%9D/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%95%D7%A0%D7%94%D7%9C%D7%99%D7%9D-%D7%9E%D7%95%D7%A8%D7%99%D7%9D-%D7%AA%D7%99%D7%9B%D7%95%D7%A0%D7%99%D7%99%D7%9D/": {
    "product": null,
@@ -641,6 +1066,14 @@
    "text_head": "",
    "items": []
   },
+  "https://www.kranoth.org.il/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%95%d7%aa%d7%a7%d7%a0%d7%95%d7%a0%d7%99%d7%9d/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%94%d7%a9%d7%a7%d7%a2%d7%95%d7%aa-%d7%9e%d7%95%d7%a8%d7%99%d7%9d-%d7%aa%d7%99%d7%9b%d7%95%d7%a0%d7%99%d7%99%d7%9d-%d7%a8%d7%92%d7%99%d7%9c/": {
+   "product": null,
+   "status": 403,
+   "method": "requests",
+   "text_hash": null,
+   "text_head": "",
+   "items": []
+  },
   "https://www.kranoth.org.il/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%95%d7%a0%d7%94%d7%9c%d7%99%d7%9d-%d7%9e%d7%95%d7%a8%d7%99%d7%9d-%d7%aa%d7%99%d7%9b%d7%95%d7%a0%d7%99%d7%99%d7%9d/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%94%d7%a9%d7%a7%d7%a2%d7%95%d7%aa-%d7%9e%d7%95%d7%a8%d7%99%d7%9d-%d7%aa%d7%99%d7%9b%d7%95%d7%a0%d7%99%d7%99%d7%9d-%d7%a8%d7%92%d7%99%d7%9c/": {
    "product": null,
    "status": 403,
@@ -761,6 +1194,14 @@
      "internal": true
     },
     {
+     "text": "מה תרצו לדעת? היערכות לשנת השתלמות לימודים בשנת ההשתלמות ואישור וותק תשלומים והחזרים נוספים בשנת ההשתלמות מה עוד תרצו לדעת? מה תרצו לעשות סרטוני הדרכה אזור אישי יצירת קשר לאתר הקרנות חיפוש חיפוש",
+     "href": "https://www.kranoth.org.il/",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
      "text": "למה כדאי לצאת לשנת השתלמות?",
      "href": "https://mishtalmim.kranoth.org.il/%d7%9c%d7%9e%d7%94-%d7%9b%d7%93%d7%90%d7%99-%d7%9c%d7%a6%d7%90%d7%aa-%d7%9c%d7%a9%d7%a0%d7%aa-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/",
      "year": null,
@@ -834,225 +1275,15 @@
     }
    ]
   },
-  "https://mishtalmim.kranoth.org.il/%d7%a9%d7%a0%d7%aa-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa-%d7%95%d7%97%d7%a6%d7%99-%d7%a9%d7%a0%d7%aa-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/": {
-   "product": "גמל",
-   "status": 200,
-   "method": "browser",
-   "text_hash": "b28f8f5706af62156a38b23c1d8ec1d6929de135",
-   "text_head": "דילוג לתוכן פתח סרגל נגישות כלי נגישות הגדל טקסט הקטן טקסט גווני אפור ניגודיות גבוהה ניגודיות הפוכה רקע בהיר הדגשת קישורים פונט קריא איפוס מפת אתר הצהרת נגישות יצירת קשר דלג לתוכן מה תרצו לדעת? מה תרצו לעשות סרטוני הדרכה אזור אישי יצירת קשר לאתר הקרנות חיפוש חיפוש אתם כאן: דף הבית מה תרצו לעשות מה תרצו לעשות? בדיקת זכאות ובקשת יציאה לשנת השתלמות הגשת בקשה לאישור/שינוי תוכנית לימודים קבלת החזרים הגשת אישורי סיום לימודים, צפייה והורדת אישורי ותק שינוי שיעור השתלמות כניסה לאזור האישי פניות לבירור בנושאים פדגוגיים פניות לבירור בנושאים כספיים המדריך למשתלם המדריך למשתלם תשפ\"ו מה תרצו לעשות בדיקת זכ",
-   "items": [
-    {
-     "text": "תשלומים והחזרים נוספים בשנת ההשתלמות",
-     "href": "https://mishtalmim.kranoth.org.il/category/%d7%9e%d7%94-%d7%aa%d7%a8%d7%a6%d7%95-%d7%9c%d7%93%d7%a2%d7%aa/%d7%aa%d7%a9%d7%9c%d7%95%d7%9e%d7%99%d7%9d-%d7%95%d7%94%d7%97%d7%96%d7%a8%d7%99%d7%9d-%d7%a0%d7%95%d7%a1%d7%a4%d7%99%d7%9d-%d7%91%d7%a9%d7%a0%d7%aa-%d7%94%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "שינוי שיעור השתלמות",
-     "href": "https://mishtalmim.kranoth.org.il/%d7%9c%d7%a9%d7%a0%d7%95%d7%aa-%d7%a9%d7%99%d7%a2%d7%95%d7%a8-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "למה כדאי לצאת לשנת השתלמות?",
-     "href": "https://mishtalmim.kranoth.org.il/%d7%9c%d7%9e%d7%94-%d7%9b%d7%93%d7%90%d7%99-%d7%9c%d7%a6%d7%90%d7%aa-%d7%9c%d7%a9%d7%a0%d7%aa-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "לימודים בשנת ההשתלמות ואישור וותק",
-     "href": "https://mishtalmim.kranoth.org.il/category/%d7%9e%d7%94-%d7%aa%d7%a8%d7%a6%d7%95-%d7%9c%d7%93%d7%a2%d7%aa/%d7%9c%d7%99%d7%9e%d7%95%d7%93%d7%99%d7%9d-%d7%91%d7%a9%d7%a0%d7%aa-%d7%94%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa-%d7%95%d7%90%d7%99%d7%a9%d7%95%d7%a8-%d7%95%d7%95%d7%aa%d7%a7/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "לוח הזמנים ביציאה לשנת השתלמות",
-     "href": "https://mishtalmim.kranoth.org.il/%d7%a9%d7%9c%d7%91%d7%99%d7%9d-%d7%91%d7%aa%d7%94%d7%9c%d7%99%d7%9a-%d7%94%d7%99%d7%a6%d7%99%d7%90%d7%94-%d7%9c%d7%a9%d7%a0%d7%aa-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "יצירת קשר",
-     "href": "https://www.kranoth.org.il/contact/%d7%9e%d7%a9%d7%aa%d7%9c%d7%9d-%d7%9e%d7%95%d7%a2%d7%9e%d7%93-%d7%9c%d7%99%d7%a6%d7%99%d7%90%d7%94-%d7%9c%d7%a9%d7%a0%d7%aa-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "היערכות לשנת השתלמות",
-     "href": "https://mishtalmim.kranoth.org.il/category/%d7%9e%d7%94-%d7%aa%d7%a8%d7%a6%d7%95-%d7%9c%d7%93%d7%a2%d7%aa/%d7%94%d7%99%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9c%d7%a9%d7%a0%d7%aa-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "היערכות לשנת השתלמות",
-     "href": "https://mishtalmim.kranoth.org.il/%d7%94%d7%99%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9c%d7%a9%d7%a0%d7%aa-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "הגשת אישורי סיום לימודים, צפייה והורדת אישורי ותק",
-     "href": "https://mishtalmim.kranoth.org.il/%d7%9c%d7%94%d7%92%d7%99%d7%a9-%d7%90%d7%99%d7%a9%d7%95%d7%a8%d7%99-%d7%a1%d7%99%d7%95%d7%9d-%d7%9c%d7%99%d7%9e%d7%95%d7%93%d7%99%d7%9d/",
-     "year": null,
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "דילוג לתוכן",
-     "href": "https://mishtalmim.kranoth.org.il/%d7%a9%d7%a0%d7%aa-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa-%d7%95%d7%97%d7%a6%d7%99-%d7%a9%d7%a0%d7%aa-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "גופים המטפלים בעובדי הוראה בשנת השתלמות",
-     "href": "https://mishtalmim.kranoth.org.il/%d7%9e%d7%99-%d7%99%d7%9b%d7%95%d7%9c-%d7%9c%d7%a2%d7%96%d7%95%d7%a8-%d7%91%d7%90%d7%99%d7%96%d7%94-%d7%a0%d7%95%d7%a9%d7%90/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "בדיקת זכאות ובקשת יציאה לשנת השתלמות",
-     "href": "https://mishtalmim.kranoth.org.il/%d7%9c%d7%91%d7%93%d7%95%d7%a7-%d7%96%d7%9b%d7%90%d7%95%d7%aa-%d7%9c%d7%99%d7%a6%d7%99%d7%90%d7%94-%d7%9c%d7%a9%d7%a0%d7%aa-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    }
-   ]
-  },
-  "https://mishtalmim.kranoth.org.il/%d7%9c%d7%9e%d7%94-%d7%9b%d7%93%d7%90%d7%99-%d7%9c%d7%a6%d7%90%d7%aa-%d7%9c%d7%a9%d7%a0%d7%aa-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/": {
-   "product": "גמל",
-   "status": 200,
-   "method": "browser",
-   "text_hash": "e31f85265ff442ffcd38b6eca64cbf92ada3e83e",
-   "text_head": "דילוג לתוכן פתח סרגל נגישות כלי נגישות הגדל טקסט הקטן טקסט גווני אפור ניגודיות גבוהה ניגודיות הפוכה רקע בהיר הדגשת קישורים פונט קריא איפוס מפת אתר הצהרת נגישות יצירת קשר דלג לתוכן מה תרצו לדעת? מה תרצו לעשות סרטוני הדרכה אזור אישי יצירת קשר לאתר הקרנות חיפוש חיפוש אתם כאן: דף הבית מה תרצו לדעת? היערכות לשנת השתלמות היערכות לשנת ההשתלמות חזרה ל\"מה תרצו לדעת?\" חישוב שיעור משרה ממוצע זכויות וחובות שנת השתלמות וחצי שנת השתלמות לוח הזמנים ביציאה לשנת השתלמות למה כדאי לצאת לשנת השתלמות? מחשבון להערכת גובה המענק המדריך למשתלם המדריך למשתלם תשפ\"ו מה תרצו לעשות בדיקת זכאות ובקשה יציאה לשנת השתלמות כניס",
-   "items": [
-    {
-     "text": "תשלומים והחזרים נוספים בשנת ההשתלמות",
-     "href": "https://mishtalmim.kranoth.org.il/category/%d7%9e%d7%94-%d7%aa%d7%a8%d7%a6%d7%95-%d7%9c%d7%93%d7%a2%d7%aa/%d7%aa%d7%a9%d7%9c%d7%95%d7%9e%d7%99%d7%9d-%d7%95%d7%94%d7%97%d7%96%d7%a8%d7%99%d7%9d-%d7%a0%d7%95%d7%a1%d7%a4%d7%99%d7%9d-%d7%91%d7%a9%d7%a0%d7%aa-%d7%94%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "שנת השתלמות וחצי שנת השתלמות",
-     "href": "https://mishtalmim.kranoth.org.il/%d7%a9%d7%a0%d7%aa-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa-%d7%95%d7%97%d7%a6%d7%99-%d7%a9%d7%a0%d7%aa-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "שינוי שיעור השתלמות",
-     "href": "https://mishtalmim.kranoth.org.il/%d7%9c%d7%a9%d7%a0%d7%95%d7%aa-%d7%a9%d7%99%d7%a2%d7%95%d7%a8-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "לימודים בשנת ההשתלמות ואישור וותק",
-     "href": "https://mishtalmim.kranoth.org.il/category/%d7%9e%d7%94-%d7%aa%d7%a8%d7%a6%d7%95-%d7%9c%d7%93%d7%a2%d7%aa/%d7%9c%d7%99%d7%9e%d7%95%d7%93%d7%99%d7%9d-%d7%91%d7%a9%d7%a0%d7%aa-%d7%94%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa-%d7%95%d7%90%d7%99%d7%a9%d7%95%d7%a8-%d7%95%d7%95%d7%aa%d7%a7/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "לוח הזמנים ביציאה לשנת השתלמות",
-     "href": "https://mishtalmim.kranoth.org.il/%d7%a9%d7%9c%d7%91%d7%99%d7%9d-%d7%91%d7%aa%d7%94%d7%9c%d7%99%d7%9a-%d7%94%d7%99%d7%a6%d7%99%d7%90%d7%94-%d7%9c%d7%a9%d7%a0%d7%aa-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "יצירת קשר",
-     "href": "https://www.kranoth.org.il/contact/%d7%9e%d7%a9%d7%aa%d7%9c%d7%9d-%d7%9e%d7%95%d7%a2%d7%9e%d7%93-%d7%9c%d7%99%d7%a6%d7%99%d7%90%d7%94-%d7%9c%d7%a9%d7%a0%d7%aa-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "היערכות לשנת השתלמות",
-     "href": "https://mishtalmim.kranoth.org.il/category/%d7%9e%d7%94-%d7%aa%d7%a8%d7%a6%d7%95-%d7%9c%d7%93%d7%a2%d7%aa/%d7%94%d7%99%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9c%d7%a9%d7%a0%d7%aa-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "היערכות לשנת השתלמות",
-     "href": "https://mishtalmim.kranoth.org.il/%d7%94%d7%99%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9c%d7%a9%d7%a0%d7%aa-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "הגשת אישורי סיום לימודים, צפייה והורדת אישורי ותק",
-     "href": "https://mishtalmim.kranoth.org.il/%d7%9c%d7%94%d7%92%d7%99%d7%a9-%d7%90%d7%99%d7%a9%d7%95%d7%a8%d7%99-%d7%a1%d7%99%d7%95%d7%9d-%d7%9c%d7%99%d7%9e%d7%95%d7%93%d7%99%d7%9d/",
-     "year": null,
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "דילוג לתוכן",
-     "href": "https://mishtalmim.kranoth.org.il/%d7%9c%d7%9e%d7%94-%d7%9b%d7%93%d7%90%d7%99-%d7%9c%d7%a6%d7%90%d7%aa-%d7%9c%d7%a9%d7%a0%d7%aa-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "גופים המטפלים בעובדי הוראה בשנת השתלמות",
-     "href": "https://mishtalmim.kranoth.org.il/%d7%9e%d7%99-%d7%99%d7%9b%d7%95%d7%9c-%d7%9c%d7%a2%d7%96%d7%95%d7%a8-%d7%91%d7%90%d7%99%d7%96%d7%94-%d7%a0%d7%95%d7%a9%d7%90/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "בקישור",
-     "href": "https://mishtalmim.kranoth.org.il/%d7%a2%d7%9c%d7%95%d7%aa-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "בדיקת זכאות ובקשת יציאה לשנת השתלמות",
-     "href": "https://mishtalmim.kranoth.org.il/%d7%9c%d7%91%d7%93%d7%95%d7%a7-%d7%96%d7%9b%d7%90%d7%95%d7%aa-%d7%9c%d7%99%d7%a6%d7%99%d7%90%d7%94-%d7%9c%d7%a9%d7%a0%d7%aa-%d7%94%d7%a9%d7%aa%d7%9c%d7%9e%d7%95%d7%aa/",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    }
-   ]
-  },
   "https://yos2026.kranoth.org.il/": {
+   "product": null,
+   "status": 403,
+   "method": "requests",
+   "text_hash": null,
+   "text_head": "",
+   "items": []
+  },
+  "https://mishtalmim.kranoth.org.il/%d7%9e%d7%99-%d7%99%d7%9b%d7%95%d7%9c-%d7%9c%d7%a2%d7%96%d7%95%d7%a8-%d7%91%d7%90%d7%99%d7%96%d7%94-%d7%a0%d7%95%d7%a9%d7%90/": {
    "product": null,
    "status": 403,
    "method": "requests",
