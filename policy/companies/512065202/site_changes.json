@@ -1,83 +1,38 @@
 [
  {
-  "kind": "new_item",
+  "kind": "fetch_failed",
   "page": "https://www.meitav.co.il/provident_pension/statement_investment_policy/",
-  "text": "(iframe)",
-  "href": "https://10951420.fls.doubleclick.net/activityi;src=10951420;type=gemel0;cat=gemel004;rcb=13;ord=4283826989680;npa=0;auiddc=1916813530.1797590578;uaa=x86;uab=64;uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ch0h2v9190351460z871097163za20gzb71097163zd71097163xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115616985~115938466~115938468~120213116~120385422~123322201~125040403~125040411;epver=2;dc_random=1797590578_0rneYagD0YnYAzA1nOpn6lMcB-PQDyb3tg;_dc_test=1;~oref=https%3A%2F%2Fwww.meitav.co.il%2Fprovident_pension%2Fstatement_investment_policy%2F",
+  "text": "browser:TimeoutError:Page.goto: Timeout 60000ms exceeded.",
+  "href": "https://www.meitav.co.il/provident_pension/statement_investment_policy/",
   "legal_id": "512065202",
   "company": "מיטב גמל ופנסיה בע\"מ",
-  "detected": "2026-12-18T10:42:04+00:00"
+  "detected": "2026-12-19T10:11:46+00:00"
  },
  {
-  "kind": "removed_item",
-  "page": "https://www.meitav.co.il/provident_pension/statement_investment_policy/",
-  "text": "(iframe)",
-  "href": "https://10951420.fls.doubleclick.net/activityi;src=10951420;type=gemel0;cat=gemel004;rcb=5;ord=1370841550277;npa=0;auiddc=122543787.1797505625;uaa=x86;uab=64;uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cf1h1v9190351460z871097163za20gzb71097163zd71097163xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115616985~115938466~115938468~120213116~120385422~121284210~123322203~124706729~124706737~124896446;epver=2;dc_random=1797505625_dAFYV6zRHafMg1r08vGWzGwgxqSibdsY6A;_dc_test=1;~oref=https%3A%2F%2Fwww.meitav.co.il%2Fprovident_pension%2Fstatement_investment_policy%2F",
-  "legal_id": "512065202",
-  "company": "מיטב גמל ופנסיה בע\"מ",
-  "detected": "2026-12-18T10:42:04+00:00"
- },
- {
-  "kind": "new_item",
+  "kind": "fetch_failed",
   "page": "https://www.meitav.co.il/companies-and-business-units/kupat-gemel/gemel-info/a-list-of-funds-to-the-employer-compensations/",
-  "text": "(iframe)",
-  "href": "https://10951420.fls.doubleclick.net/activityi;src=10951420;type=gemel0;cat=gemel004;rcb=19;ord=9724472231428;npa=0;auiddc=1301994849.1797590599;uaa=x86;uab=64;uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cg1v9190351460z871097163za20gzb71097163zd71097163xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115616985~115938466~115938469~118131808~120213116~120385422~123322203~125040403~125040411;epver=2;dc_random=1797590599_7j2rv01syah8I6mlCzMhuC-67QYcp_nEsQ;_dc_test=1;~oref=https%3A%2F%2Fwww.meitav.co.il%2Fprovident_pension%2Fgemel%2Fa_list_of_funds_to_the_employer_compensations",
+  "text": "browser:TimeoutError:Page.goto: Timeout 60000ms exceeded.",
+  "href": "https://www.meitav.co.il/companies-and-business-units/kupat-gemel/gemel-info/a-list-of-funds-to-the-employer-compensations/",
   "legal_id": "512065202",
   "company": "מיטב גמל ופנסיה בע\"מ",
-  "detected": "2026-12-18T10:42:04+00:00"
+  "detected": "2026-12-19T10:11:46+00:00"
  },
  {
-  "kind": "removed_item",
-  "page": "https://www.meitav.co.il/companies-and-business-units/kupat-gemel/gemel-info/a-list-of-funds-to-the-employer-compensations/",
-  "text": "(iframe)",
-  "href": "https://10951420.fls.doubleclick.net/activityi;src=10951420;type=gemel0;cat=gemel004;rcb=17;ord=8179119376051;npa=0;auiddc=1177367574.1797505646;uaa=x86;uab=64;uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cf1v9190351460z871097163za20gzb71097163zd71097163xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115616986~115938466~115938468~120213116~120385422~123322201~124706729~124706737;epver=2;dc_random=1797505646_TnMMFLcXd5of7hPswwNyrAOS9akOaEK32w;_dc_test=1;~oref=https%3A%2F%2Fwww.meitav.co.il%2Fprovident_pension%2Fgemel%2Fa_list_of_funds_to_the_employer_compensations",
-  "legal_id": "512065202",
-  "company": "מיטב גמל ופנסיה בע\"מ",
-  "detected": "2026-12-18T10:42:04+00:00"
- },
- {
-  "kind": "new_item",
+  "kind": "fetch_failed",
   "page": "https://www.meitav.co.il/provident_pension/compensation_reports/",
-  "text": "(iframe)",
-  "href": "https://10951420.fls.doubleclick.net/activityi;src=10951420;type=gemel0;cat=gemel004;rcb=18;ord=9577617071366;npa=0;auiddc=1339024638.1797590611;uaa=x86;uab=64;uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cg1v9190351460z871097163za20gzb71097163zd71097163xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115938465~115938469~118131810~120213116~120385423~123322201~124411064~125040403~125040411;epver=2;dc_random=1797590611_t6XDG_lndAd2twln4OyK4i6bJPDJa0TpOw;_dc_test=1;~oref=https%3A%2F%2Fwww.meitav.co.il%2Fprovident_pension%2Fcompensation_reports%2F",
+  "text": "browser:TimeoutError:Page.goto: Timeout 60000ms exceeded.",
+  "href": "https://www.meitav.co.il/provident_pension/compensation_reports/",
   "legal_id": "512065202",
   "company": "מיטב גמל ופנסיה בע\"מ",
-  "detected": "2026-12-18T10:42:04+00:00"
+  "detected": "2026-12-19T10:11:46+00:00"
  },
  {
-  "kind": "removed_item",
-  "page": "https://www.meitav.co.il/provident_pension/compensation_reports/",
-  "text": "(iframe)",
-  "href": "https://10951420.fls.doubleclick.net/activityi;src=10951420;type=gemel0;cat=gemel004;rcb=7;ord=9256278216150;npa=0;auiddc=2072859737.1797505657;uaa=x86;uab=64;uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cf1v9190351460z871097163za20gzb71097163zd71097163xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115938465~115938469~120213116~120385423~123322201~124706729~124706737~124896445;epver=2;dc_random=1797505657_Acfs8cIEYODiw7MvvJQ54XfYpvtKzMPwGA;_dc_test=1;~oref=https%3A%2F%2Fwww.meitav.co.il%2Fprovident_pension%2Fcompensation_reports%2F",
+  "kind": "fetch_failed",
+  "page": "https://www.meitav.co.il",
+  "text": "browser:TimeoutError:Page.goto: Timeout 60000ms exceeded.",
+  "href": "https://www.meitav.co.il",
   "legal_id": "512065202",
   "company": "מיטב גמל ופנסיה בע\"מ",
-  "detected": "2026-12-18T10:42:04+00:00"
- },
- {
-  "kind": "new_page",
-  "page": "https://10951420.fls.doubleclick.net/activityi;src=10951420;type=gemel0;cat=gemel004;rcb=13;ord=4283826989680;npa=0;auiddc=1916813530.1797590578;uaa=x86;uab=64;uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ch0h2v9190351460z871097163za20gzb71097163zd71097163xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115616985~115938466~115938468~120213116~120385422~123322201~125040403~125040411;epver=2;dc_random=1797590578_0rneYagD0YnYAzA1nOpn6lMcB-PQDyb3tg;_dc_test=1;~oref=https%3A%2F%2Fwww.meitav.co.il%2Fprovident_pension%2Fstatement_investment_policy%2F",
-  "text": "0 items",
-  "href": "https://10951420.fls.doubleclick.net/activityi;src=10951420;type=gemel0;cat=gemel004;rcb=13;ord=4283826989680;npa=0;auiddc=1916813530.1797590578;uaa=x86;uab=64;uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6ch0h2v9190351460z871097163za20gzb71097163zd71097163xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115616985~115938466~115938468~120213116~120385422~123322201~125040403~125040411;epver=2;dc_random=1797590578_0rneYagD0YnYAzA1nOpn6lMcB-PQDyb3tg;_dc_test=1;~oref=https%3A%2F%2Fwww.meitav.co.il%2Fprovident_pension%2Fstatement_investment_policy%2F",
-  "legal_id": "512065202",
-  "company": "מיטב גמל ופנסיה בע\"מ",
-  "detected": "2026-12-18T10:42:04+00:00"
- },
- {
-  "kind": "new_page",
-  "page": "https://10951420.fls.doubleclick.net/activityi;src=10951420;type=gemel0;cat=gemel004;rcb=19;ord=9724472231428;npa=0;auiddc=1301994849.1797590599;uaa=x86;uab=64;uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cg1v9190351460z871097163za20gzb71097163zd71097163xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115616985~115938466~115938469~118131808~120213116~120385422~123322203~125040403~125040411;epver=2;dc_random=1797590599_7j2rv01syah8I6mlCzMhuC-67QYcp_nEsQ;_dc_test=1;~oref=https%3A%2F%2Fwww.meitav.co.il%2Fprovident_pension%2Fgemel%2Fa_list_of_funds_to_the_employer_compensations",
-  "text": "0 items",
-  "href": "https://10951420.fls.doubleclick.net/activityi;src=10951420;type=gemel0;cat=gemel004;rcb=19;ord=9724472231428;npa=0;auiddc=1301994849.1797590599;uaa=x86;uab=64;uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cg1v9190351460z871097163za20gzb71097163zd71097163xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115616985~115938466~115938469~118131808~120213116~120385422~123322203~125040403~125040411;epver=2;dc_random=1797590599_7j2rv01syah8I6mlCzMhuC-67QYcp_nEsQ;_dc_test=1;~oref=https%3A%2F%2Fwww.meitav.co.il%2Fprovident_pension%2Fgemel%2Fa_list_of_funds_to_the_employer_compensations",
-  "legal_id": "512065202",
-  "company": "מיטב גמל ופנסיה בע\"מ",
-  "detected": "2026-12-18T10:42:04+00:00"
- },
- {
-  "kind": "new_page",
-  "page": "https://10951420.fls.doubleclick.net/activityi;src=10951420;type=gemel0;cat=gemel004;rcb=18;ord=9577617071366;npa=0;auiddc=1339024638.1797590611;uaa=x86;uab=64;uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cg1v9190351460z871097163za20gzb71097163zd71097163xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115938465~115938469~118131810~120213116~120385423~123322201~124411064~125040403~125040411;epver=2;dc_random=1797590611_t6XDG_lndAd2twln4OyK4i6bJPDJa0TpOw;_dc_test=1;~oref=https%3A%2F%2Fwww.meitav.co.il%2Fprovident_pension%2Fcompensation_reports%2F",
-  "text": "0 items",
-  "href": "https://10951420.fls.doubleclick.net/activityi;src=10951420;type=gemel0;cat=gemel004;rcb=18;ord=9577617071366;npa=0;auiddc=1339024638.1797590611;uaa=x86;uab=64;uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cg1v9190351460z871097163za20gzb71097163zd71097163xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115938465~115938469~118131810~120213116~120385423~123322201~124411064~125040403~125040411;epver=2;dc_random=1797590611_t6XDG_lndAd2twln4OyK4i6bJPDJa0TpOw;_dc_test=1;~oref=https%3A%2F%2Fwww.meitav.co.il%2Fprovident_pension%2Fcompensation_reports%2F",
-  "legal_id": "512065202",
-  "company": "מיטב גמל ופנסיה בע\"מ",
-  "detected": "2026-12-18T10:42:04+00:00"
+  "detected": "2026-12-19T10:11:46+00:00"
  }
 ]
