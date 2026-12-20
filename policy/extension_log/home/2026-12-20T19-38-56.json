@@ -78,6 +78,71 @@
    "seconds": 28,
    "new": [],
    "log_tail": "[520022518] sitemap policy pages: 0\n[520022518] החברה לניהול קופת התגמולים והפנסיה של עובדי הסוכנות היהודית לארץ ישראל בע\"מ: pages=8 docs=12 errs=0\n[crawl] new/changed docs this run: 4\n"
+  },
+  {
+   "legal_id": "520024985",
+   "name": "עגור חברה לניהול קופות גמל וקרנות השתלמות בע\"מ",
+   "status": "ok",
+   "blocked": false,
+   "new_docs": 0,
+   "known_docs": 91,
+   "skipped": 0,
+   "meta_updates": 0,
+   "seconds": 2298,
+   "new": [],
+   "log_tail": "[520024985] sitemap policy pages: 1\n  https://kereni.co.il/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%94%d7%a9%d7%a7%d7%a2%d7%94-%d7%95%d7%a0%d7%94%d7%9c%d7%99%d7%9d/\n[520024985] עגור חברה לניהול קופות גמל וקרנות השתלמות בע\"מ: pages=17 docs=91 errs=4\n[crawl] new/changed docs this run: 0\n"
+  },
+  {
+   "legal_id": "520027251",
+   "name": "קרנות השתלמות למורים ולגננות - חברה מנהלת בע\"מ",
+   "status": "ok",
+   "blocked": false,
+   "new_docs": 0,
+   "known_docs": 51,
+   "skipped": 53,
+   "meta_updates": 0,
+   "seconds": 50,
+   "new": [],
+   "log_tail": "[520027251] sitemap policy pages: 0\n[520027251] קרנות השתלמות למורים ולגננות - חברה מנהלת בע\"מ: pages=20 docs=53 errs=5\n[crawl] new/changed docs this run: 53\n"
+  },
+  {
+   "legal_id": "520028390",
+   "name": "קרנות השתלמות למורים תיכוניים, מורי סמינרים ומפקחים - חברה מנהלת בע\"מ",
+   "status": "ok",
+   "blocked": false,
+   "new_docs": 0,
+   "known_docs": 52,
+   "skipped": 53,
+   "meta_updates": 0,
+   "seconds": 67,
+   "new": [],
+   "log_tail": "[520028390] sitemap policy pages: 0\n[520028390] קרנות השתלמות למורים תיכוניים, מורי סמינרים ומפקחים - חברה מנהלת בע\"מ: pages=20 docs=53 errs=5\n[crawl] new/changed docs this run: 53\n"
+  },
+  {
+   "legal_id": "520030677",
+   "name": "איילון חברה לביטוח בע\"מ",
+   "status": "ok",
+   "blocked": false,
+   "new_docs": 0,
+   "known_docs": 1,
+   "skipped": 0,
+   "meta_updates": 0,
+   "seconds": 471,
+   "new": [],
+   "log_tail": " challenge, skipping: https://www.ayalon-ins.co.il/savings/nispah_prat/\n[snapshot] bot challenge, skipping: https://www.ayalon-ins.co.il/investments\n[snapshot] bot challenge, skipping: http://validate.perfdrive.com/9173f36d92939444046c6ccf70c6d670/?ssa=37b3b69d-569b-469a-a91c-9e02264df627&ssb=27457255038&ssc=https%3A%2F%2Fwww.ayalon-ins.co.il%2F&ssi=2ea74873-bpnz-44cb-b15d-2fcf95d0c2cd&ssk=support@shieldsquare.com&ssm=92634851497640211105153260275636&ssn=d182fc2c14f246c01604fffba7dc11f316fa4e49a8ba-f322-4362-a94e25&sso=e01d1ef6-11793261eb8ae9e6a912df190258aa51647fc5f9860f5a57&ssp=61465610261797742533179779933255976&ssq=54584659944380789254699443733039899656710&ssr=ODQuMTMuODEuMTY2&sst=Mozilla/5.0%20(X11;%20Linux%20x86_64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/124%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA0ZTQ5YThiYS1mMzIyLTQzNjItYWVmNi0xMTc5MzI2MWViOGExLTE3OTc3OTk0NDMzOTgwLTAwNjJjODkwNjBmNWZmM2Q0YmYxMCIsInV6bXgiOiI3ZmMwMDA5OThiNDIyZS0zOTExLTRjZTktYjE3Mi02MDI5MTAyODc3OTExLTE3OTc3OTk0NDMzOTgwLTAxMjE0OWZjOTkwNzdmMmQ5ZmQxMCIsInJkIjoiYXlhbG9uLWlucy5jby5pbCJ9\n[520030677] איילון חברה לביטוח בע\"מ: pages=5 docs=0 errs=0\n[crawl] new/changed docs this run: 0\n"
+  },
+  {
+   "legal_id": "520030990",
+   "name": "החברה המנהלת של מינהל קרן ההשתלמות לפקידים עובדי המנהל והשירותים בע\"מ",
+   "status": "ok",
+   "blocked": false,
+   "new_docs": 0,
+   "known_docs": 101,
+   "skipped": 116,
+   "meta_updates": 0,
+   "seconds": 63,
+   "new": [],
+   "log_tail": "[520030990] sitemap policy pages: 0\n[520030990] החברה המנהלת של מינהל קרן ההשתלמות לפקידים עובדי המנהל והשירותים בע\"מ: pages=10 docs=146 errs=1\n[crawl] new/changed docs this run: 116\n"
   }
  ]
 }
