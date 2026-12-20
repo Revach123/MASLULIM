@@ -67,6 +67,25 @@ def _info(row: dict) -> str | None:
     return " · ".join(parts) or None
 
 
+def _fx_direction(row: dict) -> str | None:
+    """כיוון עסקת מט"ח לפי הסימן של "ערך נקוב" בשתי הרגליים: "+ILS/-USD" = קנייה של שקלים
+    ומכירה של דולרים (גידור). None כשאין שתי רגליים במטבעות שונים עם סימנים מנוגדים."""
+    legs = []
+    for n in (1, 2):
+        ccy = str(row.get(f"מטבע פעילות (רגל {n})") or "").strip().upper()
+        u = row.get(f"ערך נקוב (רגל {n})")
+        try:
+            u = float(u)
+        except (TypeError, ValueError):
+            u = None
+        if len(ccy) == 3 and ccy.isalpha() and u:
+            legs.append((ccy, u))
+    if len(legs) != 2 or legs[0][0] == legs[1][0] or (legs[0][1] > 0) == (legs[1][1] > 0):
+        return None
+    buy, sell = (legs[0], legs[1]) if legs[0][1] > 0 else (legs[1], legs[0])
+    return f"+{buy[0]}/-{sell[0]}"
+
+
 # סיווג "שאר הנכסים" לדף המסלול
 CASH_CATEGORY, DEPOSIT_CATEGORY = "מזומנים ושווי מזומנים", "פיקדונות מעל 3 חודשים"
 GOV_BOND_CATEGORIES = {"איגרות חוב ממשלתיות", "לא סחיר איגרות חוב ממשלתיות", "לא סחיר איגרות חוב מיועדות"}
@@ -331,6 +350,10 @@ def build_holdings_detail(source: list[dict], isin_swap: list[dict], funds_ref: 
                 if ref and ref.get("נכס בסיס"):
                     parts.append(str(ref["נכס בסיס"]))
                 info = " · ".join(p for p in parts if p) or info
+            if FX_UNDERLYING in (row.get("סוג הנכס"), row.get("נכס בסיס")):
+                d = _fx_direction(row)
+                if d:
+                    info = (info + " · " if info else "") + d  # כיוון העסקה - לדף המסלול
             rows_by_key[key].append([
                 cats.index(cat),
                 text_from(name).strip() if name is not None else None,
