@@ -128,7 +128,62 @@ def tracks_side(reports: Path, kashrut: dict[str, set[str]], universe: dict[str,
                 cnt_tracks[g].add(key)
                 by_product[product][g] += v
                 per_isin[isin][g] += v
-    return tot, {g: len(s) for g, s in cnt_tracks.items()}, by_product, per_isin, skipped, {f.report_month for f in files}, stale
+    return (tot, {g: len(s) for g, s in cnt_tracks.items()}, by_product, per_isin, skipped,
+            {f.report_month for f in files}, stale, source)
+
+
+def lookthrough(source, kashrut, funds_dir: Path):
+    """אג"ח שמסלולים מחזיקים *דרך קרנות* (קרנות סל/נאמנות ישראליות): לכל החזקה של מסלול בקרן -
+    שווי ההחזקה * (אג"ח הקרן / שווי הקרן). מזהה הקרן = ספרות 4-10 מה-ISIN (IL00+מספר+ספרת ביקורת).
+    -> (סך לפי רמת כשרות המסלול, סך לפי רמת כשרות הקרן, חצייה, שווי S&P, כיסוי)"""
+    fk = {f["id"]: f for f in json.load(open(funds_dir / "data/stage1_bonds/funds_kashrut.json", encoding="utf-8"))["funds"]}
+    nav = {f["id"]: f["nav"] for f in json.load(open(funds_dir / "data/stage5_fund_summary/funds.json", encoding="utf-8"))["funds"]}
+    by_track = defaultdict(float)
+    by_fund = defaultdict(float)
+    cross = defaultdict(float)
+    owned = defaultdict(lambda: defaultdict(float))  # קרן -> {track_group: שווי החזקה}
+    cover = defaultdict(float)
+    extra = defaultdict(float)  # רמה -> אג"ח דרך קרן שאין לה אותה רמה, ממסלול שיש לו (אין כפילות עם צד הקרנות)
+    extra_isin = defaultdict(lambda: defaultdict(float))
+    status = json.load(open(funds_dir / "data/stage1_bonds/bonds_status.json", encoding="utf-8"))
+    sec2isin = {str(b["security_id"]): b.get("isin") for b in status}
+    for rec in source:
+        if rec["Category"] not in ("קרנות סל", "קרנות נאמנות") or rec["מידע"] != "מידע":
+            continue
+        for row in rec["Clean"]:
+            v = _num(row.get(VALUE_COL)) * 1000
+            isin = row.get(SECNO_COL)
+            if v <= 0 or not isinstance(isin, str) or not isin.startswith("IL"):
+                cover["לא ISIN ישראלי"] += v
+                continue
+            fid = isin[4:11]
+            f, n = fk.get(fid), nav.get(fid)
+            if not f or not n:
+                cover["קרן ישראלית שלא נמצאה בנתוני הקרנות"] += v
+                continue
+            cover["נמצא"] += v
+            bonds = f["bonds_value"] * v / n
+            tm = kashrut.get(text_from(row.get("מספר מסלול")), set())
+            fm = set(f["marks"])
+            tg = ["all"] + list(tm) + (["any3"] if tm & set(CORE) else [])
+            fg = ["all"] + list(fm) + (["any3"] if fm & set(CORE) else [])
+            for g in tg:
+                by_track[g] += bonds
+                owned[fid][g] += v
+            for g in fg:
+                by_fund[g] += bonds
+            for g in tg:
+                if g != "all" and g not in fg:
+                    extra[g] += bonds
+                    for sid, val in f["bonds"].items():
+                        extra_isin[sec2isin.get(str(sid)) or str(sid)][g] += val * v / n
+            cross[("track_kosher" if tm & set(CORE) else "track_other",
+                   "fund_kosher" if fm & set(CORE) else "fund_regular")] += bonds
+    sp = [f for f in fk.values() if "S&P" in f["name"] and set(f["marks"]) & set(CORE)]
+    sp_nav = sum(nav.get(f["id"], 0) for f in sp)
+    sp_bonds = sum(f["bonds_value"] for f in sp)
+    sp_by_track = {g: sum(owned[f["id"]].get(g, 0) for f in sp) for g in ["any3", "glatt", "ada", "tshua"]}
+    return by_track, by_fund, cross, extra, extra_isin, {"קרנות": len(sp), "NAV": sp_nav, "אג\"ח": sp_bonds, "מוחזק ע\"י מסלולים": sp_by_track}, cover
 
 
 def pct(a, b):
@@ -146,8 +201,9 @@ def main():
     kashrut = load_track_kashrut(a.revach)
     universe = load_bond_universe(a.revach)
     f_tot, f_cnt, f_kind, f_isin, f_period = funds_side(a.funds)
-    t_tot, t_cnt, t_prod, t_isin, skipped, months, stale = tracks_side(a.reports_dir, kashrut, universe)
+    t_tot, t_cnt, t_prod, t_isin, skipped, months, stale, source = tracks_side(a.reports_dir, kashrut, universe)
 
+    lt_track, lt_fund, lt_cross, extra, extra_isin, sp, cover = lookthrough(source, kashrut, a.funds)
     rows = []
     for g, name in [("all", "סך הכול")] + [(k, n) for k, n in LEVELS] + [("any3", "לפחות אחת משלוש (גלאט/עדה/תש\"כ)")]:
         fv, tv = f_tot.get(g, 0.0), t_tot.get(g, 0.0)
@@ -157,10 +213,29 @@ def main():
             "מס' קרנות": f_cnt.get(g, 0),
             "מסלולים ₪ מיליון": round(tv / 1e6, 1), "מסלולים % מכלל המסלולים": round(pct(tv, t_tot["all"]), 2),
             "מס' מסלולים": t_cnt.get(g, 0),
+            "מסלולים דרך קרנות ₪ מיליון": round(lt_track.get(g, 0.0) / 1e6, 1),
+            "מסלולים סה\"כ (ישיר+דרך קרנות) ₪ מיליון": round((tv + lt_track.get(g, 0.0)) / 1e6, 1),
+            "% מביקוש המסלולים הכולל": round(pct(tv + lt_track.get(g, 0.0), t_tot["all"] + lt_track.get("all", 0.0)), 2),
             "סה\"כ ₪ מיליון": round((fv + tv) / 1e6, 1),
             "% מהביקוש המשולב": round(pct(fv + tv, f_tot["all"] + t_tot["all"]), 2),
         })
+    total_all = f_tot["all"] + t_tot["all"]
+    bound = []
+    for g, name in [(k, n) for k, n in LEVELS] + [("any3", "לפחות אחת משלוש (גלאט/עדה/תש\"כ)")]:
+        fv, tv, ex = f_tot.get(g, 0.0), t_tot.get(g, 0.0), extra.get(g, 0.0)
+        bound.append({
+            "רמת כשרות": name,
+            "קרנות עם הכשרות ₪ מיליון": round(fv / 1e6, 1),
+            "מסלולים עם הכשרות - ישיר ₪ מיליון": round(tv / 1e6, 1),
+            "מסלולים עם הכשרות דרך קרנות בלי הכשרות ₪ מיליון": round(ex / 1e6, 1),
+            "ביקוש כפוף לכשרות ₪ מיליון": round((fv + tv + ex) / 1e6, 1),
+            "% מכלל הביקוש המוסדי": round(pct(fv + tv + ex, total_all), 2),
+        })
     a.out_dir.mkdir(parents=True, exist_ok=True)
+    with open(a.out_dir / "bound_demand.csv", "w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(bound[0]))
+        w.writeheader()
+        w.writerows(bound)
     with open(a.out_dir / "summary.csv", "w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
         w.writeheader()
@@ -174,6 +249,12 @@ def main():
         for g in ["all"] + CORE + ["dvir", "any3"]:
             row[f"funds_{g}"] = round(f_isin.get(i, {}).get(g, 0.0))
             row[f"tracks_{g}"] = round(t_isin.get(i, {}).get(g, 0.0))
+            if g != "all":
+                row[f"extra_{g}"] = round(extra_isin.get(i, {}).get(g, 0.0))
+                b = row[f"funds_{g}"] + row[f"tracks_{g}"] + row[f"extra_{g}"]
+                row[f"bound_{g}"] = b
+                tot_i = row["funds_all"] + row["tracks_all"]
+                row[f"bound_{g}_pct"] = round(100 * b / tot_i, 1) if tot_i else 0.0
         per_bond.append(row)
     per_bond.sort(key=lambda r: -(r["funds_all"] + r["tracks_all"]))
     with open(a.out_dir / "per_bond.csv", "w", encoding="utf-8-sig", newline="") as f:
@@ -185,7 +266,14 @@ def main():
         "funds_period": f_period,
         "tracks_report_months": sorted(str(m) for m in months if m),
         "tracks_stale_files_excluded": stale,
+        "total_institutional_demand_mil": round(total_all / 1e6, 1),
+        "bound_demand": bound,
         "summary": rows,
+        "lookthrough_tracks_by_fund_kashrut_mil": {g: round(v / 1e6, 1) for g, v in lt_fund.items()},
+        "lookthrough_cross_mil": {f"{a}|{b}": round(v / 1e6, 1) for (a, b), v in lt_cross.items()},
+        "sp500_kosher_funds": {"קרנות": sp["קרנות"], "NAV_mil": round(sp["NAV"] / 1e6), "bonds_mil": round(sp["אג\"ח"] / 1e6),
+                               "held_by_tracks_mil": {g: round(v / 1e6) for g, v in sp["מוחזק ע\"י מסלולים"].items()}},
+        "lookthrough_coverage_mil": {k: round(v / 1e6) for k, v in cover.items()},
         "funds_by_kind_mil": {k: {g: round(v / 1e6, 1) for g, v in d.items()} for k, d in f_kind.items()},
         "tracks_by_product_mil": {k: {g: round(v / 1e6, 1) for g, v in d.items()} for k, d in t_prod.items()},
         "tracks_excluded_mil": {k: round(v / 1e6, 1) for k, v in skipped.items()},
