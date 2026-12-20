@@ -1,6 +1,6 @@
 {
  "legal_id": "512237744",
- "taken": "2026-12-18T11:48:56+00:00",
+ "taken": "2026-12-20T11:19:35+00:00",
  "pages": {
   "https://www.migdal.co.il/regulations/": {
    "product": null,
@@ -215,7 +215,7 @@
    "product": "פנסיה",
    "status": 200,
    "method": "browser",
-   "text_hash": "e0f253f79d0b2b8e8b4b46bae0a1d0f8dadfb54b",
+   "text_hash": "c95b5e205a5b577eef314c722400b3b2e44db619",
    "text_head": "אתר זה עושה שימוש בטכנולוגיות איסוף מידע כגון עוגיות (Cookies), לרבות על ידי צדדים שלישיים, כדי לספק לך חווית גלישה טובה יותר, וכן לניתוח השימוש ולצרכי פרסום מותאם. המשך הגלישה מהווה את הסכמתך לשימוש זה. למידע נוסף, יש לעיין במדיניות הפרטיות המעודכנת לדלג לתוכן הראשי חיסכון אישי והשקעות חיסכון פנסיוני ביטוחים תביעות שירותים פעולות כניסה לפורטלים עברית מגדל שלי דף הבית מרכיבי תשואה מגדל מקפת - מרכיבי תשואה ​ ​ קופות גמל מצטבר - רבעוני מגדל מקפת אישית מגדל מקפת משלימה פירוט מרכיבי תשואה רבעון שלישי 2026 מגדל השתלמות- מסלול כללי להורדה מגדל השתלמות- מסלול מניות להורדה מגדל השתלמות- מסלול אג\"ח ממש",
    "items": [
     {
@@ -224,6 +224,22 @@
      "year": "2020",
      "iframe": false,
      "doc": true,
+     "internal": true
+    },
+    {
+     "text": "קרן פנסיה משלימה",
+     "href": "https://www.migdal.co.il/product-lobby/upplementary-pension-fund",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "קרן פנסיה אישית",
+     "href": "https://www.migdal.co.il/product-lobby/pensionary-savings",
+     "year": null,
+     "iframe": false,
+     "doc": false,
      "internal": true
     },
     {
@@ -283,32 +299,8 @@
      "internal": true
     },
     {
-     "text": "פנסיה משלימה",
-     "href": "https://www.migdal.co.il/product-lobby/upplementary-pension-fund",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "פנסיה אישית",
-     "href": "https://www.migdal.co.il/product-lobby/pensionary-savings",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
      "text": "פדיון פנסיה",
      "href": "https://my.migdal.co.il/mymigdal/process/pensionredemption",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "מנהלים לשכירים",
-     "href": "https://www.migdal.co.il/product-lobby/personal-pension-complementary",
      "year": null,
      "iframe": false,
      "doc": false,
@@ -340,7 +332,7 @@
     },
     {
      "text": "מגדל לתגמולים ולפיצויים- עוקב מדדי מניות להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_65e0b4d026c84b5eab425007dbb87645.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfNjVlMGI0ZDAyNmM4NGI1ZWFiNDI1MDA3ZGJiODc2NDUueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nMTUwNTVfWWllbGQ0MjUueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMDc2NSwianRpIjoiZmJjYjgyM2ItY2Y3OC00NDA1LWE1ODgtZWIyZWEwYjQyMzc1IiwiaWF0IjoxNzk3NTk0NzY1LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.jJUyNWC2AqYs-kITNQSvqohrIkvaOKp6nWMMrKmFkvE",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_65e0b4d026c84b5eab425007dbb87645.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfNjVlMGI0ZDAyNmM4NGI1ZWFiNDI1MDA3ZGJiODc2NDUueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nMTUwNTVfWWllbGQ0MjUueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMTgwMSwianRpIjoiMTAyZjg3NzYtNTVkNy00NDAyLTg4ODYtMGVhZGNiNTczYjMwIiwiaWF0IjoxNzk3NzY1ODAxLCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.iaZwS7rLSmVwiX4OF0-MVCEcmrdJ4f_vsQt_N8xvjJQ",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -348,15 +340,7 @@
     },
     {
      "text": "מגדל לתגמולים ולפיצויים- מסלול לבני 60 ומעלה להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_1469e84976564c1786ace4aae28b3f3d.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfMTQ2OWU4NDk3NjU2NGMxNzg2YWNlNGFhZTI4YjNmM2QueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nOTc4MV9ZaWVsZDQyNS54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3NjMwNzYzLCJqdGkiOiI2MjBjYTM0MS0xNzA1LTQ5OWItOTVhZC03ZGI0YjcwYjBlYzAiLCJpYXQiOjE3OTc1OTQ3NjMsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.7oc2iIFDMStZpkFdhbXhNIn2BCufiWvUIfhyk3kqS60",
-     "year": null,
-     "iframe": false,
-     "doc": true,
-     "internal": false
-    },
-    {
-     "text": "מגדל לתגמולים ולפיצויים- מסלול לבני 50 עד 60 להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/ebf348_f018471ea2e54384910f0e8b95b3d140.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC9lYmYzNDhfZjAxODQ3MWVhMmU1NDM4NDkxMGYwZThiOTViM2QxNDAueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nOTc4MF9ZaWVsZDEyNi54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3NjMwNzU3LCJqdGkiOiJiMjU1MDQ0Mi1jY2IzLTQzZWItYWIxNS03OTgzYjZjMTBkOGQiLCJpYXQiOjE3OTc1OTQ3NTcsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.MUCn3KvGz_L1HDvuScPJ6Xky0hW7a0AMC3Lq3IZ_8OQ",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_1469e84976564c1786ace4aae28b3f3d.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfMTQ2OWU4NDk3NjU2NGMxNzg2YWNlNGFhZTI4YjNmM2QueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nOTc4MV9ZaWVsZDQyNS54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3ODAxNzk5LCJqdGkiOiJlZWM0NDczMS04NjgxLTRlNGUtYjAzYy1mZTBlMTZkZWNmMDIiLCJpYXQiOjE3OTc3NjU3OTksImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.6QAjCd_tgTaJxAVjMCvrdEONASGgHKYm7Jgso9TOCF8",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -364,23 +348,7 @@
     },
     {
      "text": "מגדל לתגמולים ולפיצויים- מסלול אשראי ואג\"ח להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_02c4efbc15fd4a03bf57df762e559ce2.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfMDJjNGVmYmMxNWZkNGEwM2JmNTdkZjc2MmU1NTljZTIueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nODAxMl9ZaWVsZDQyNS54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3NjMwNzY0LCJqdGkiOiJhZDcyMDYyZi00MTY3LTRlYzgtYTQ1MC0xMDkyYTU4MjY5MGEiLCJpYXQiOjE3OTc1OTQ3NjQsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.7cKf0cD3yN80ArlxT9-wZvBXbngljudtBNUJuCy0pAk",
-     "year": null,
-     "iframe": false,
-     "doc": true,
-     "internal": false
-    },
-    {
-     "text": "מגדל לתגמולים ולפיצויים- מסלול אג\"ח ממשלות להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/ebf348_c46c1d20f80847d59d89a29efc120f88.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC9lYmYzNDhfYzQ2YzFkMjBmODA4NDdkNTlkODlhMjllZmMxMjBmODgueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nODU5X1lpZWxkMTI2Lnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc2MzA3NjEsImp0aSI6IjYxNGE2YjI4LWRhM2UtNDgwMi1hZThjLTU0YzFkODFjY2M2YyIsImlhdCI6MTc5NzU5NDc2MSwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.bkmuGJ64q37Qz8PQkDdmcmMTek5wINte_Lj9KjOX7hE",
-     "year": null,
-     "iframe": false,
-     "doc": true,
-     "internal": false
-    },
-    {
-     "text": "מגדל לתגמולים ולפיצויים - מסלול מניות סחיר להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/ebf348_a00f607408d44928b0dea709c8d0a93b.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC9lYmYzNDhfYTAwZjYwNzQwOGQ0NDkyOGIwZGVhNzA5YzhkMGE5M2IueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nMTU0NTNfWWllbGQxMjYueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMDc1OCwianRpIjoiN2ZmYmUwYmEtODA1ZS00YTA5LWEyODYtNzE0MmM3NGIwY2IxIiwiaWF0IjoxNzk3NTk0NzU4LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.IjZ6zwdlSKvoMPBZKxKZdbufKRrZcJ4pjN5PjAzuyhY",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_02c4efbc15fd4a03bf57df762e559ce2.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfMDJjNGVmYmMxNWZkNGEwM2JmNTdkZjc2MmU1NTljZTIueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nODAxMl9ZaWVsZDQyNS54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3ODAxODAwLCJqdGkiOiIxZTIwMjIwMC0wODdhLTQ5ODYtODQwNy05MTM0Nzk1MGViNzMiLCJpYXQiOjE3OTc3NjU4MDAsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.uvf7TJ8KfsfFA0sXg60irFLQeA9zT13nXDwMKARRVnM",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -388,7 +356,7 @@
     },
     {
      "text": "מגדל חסכון לילד- מסלול חוסכים המעדיפים סיכון מוגבר להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_66748c7e756b4ca0bb306e9eabb66c1f.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfNjY3NDhjN2U3NTZiNGNhMGJiMzA2ZTllYWJiNjZjMWYueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nOTg5OF9ZaWVsZDQyNS54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3NjMwNzYyLCJqdGkiOiI3NzRmZmZjYS1jNWMyLTQ2ZDMtYWQ2NS03MmZlNTIyNjVhOGQiLCJpYXQiOjE3OTc1OTQ3NjIsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.yQsi3QxRKwu4HIK-EVlWIYB6U5lTzHKcJmnokgC2-nA",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_66748c7e756b4ca0bb306e9eabb66c1f.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfNjY3NDhjN2U3NTZiNGNhMGJiMzA2ZTllYWJiNjZjMWYueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nOTg5OF9ZaWVsZDQyNS54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3ODAxNzk4LCJqdGkiOiIzYWNmNmZiNS1kNWZmLTQ1MWUtOWFhZS02YzE2YzMzZDJkYmYiLCJpYXQiOjE3OTc3NjU3OTgsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.M2oKB0_QH89nXssIdjXfKcAnIaTYv962bCBHJ6HLeos",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -396,7 +364,7 @@
     },
     {
      "text": "מגדל חסכון לילד- מסלול חוסכים המעדיפים סיכון בינוני להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_534d6f62b8cb476cba920a307d23e5e9.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfNTM0ZDZmNjJiOGNiNDc2Y2JhOTIwYTMwN2QyM2U1ZTkueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nOTg5N19ZaWVsZDQyNS54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3NjMwNzYxLCJqdGkiOiJhM2FkZjMzYi0wY2VhLTQ2NzktOTg4Zi1iZDg0NTYwM2YzZjIiLCJpYXQiOjE3OTc1OTQ3NjEsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.t_gGwnmlTjbS_Oe8UP263f53ME6wPlWJW8-CmOis6a0",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_534d6f62b8cb476cba920a307d23e5e9.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfNTM0ZDZmNjJiOGNiNDc2Y2JhOTIwYTMwN2QyM2U1ZTkueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nOTg5N19ZaWVsZDQyNS54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3ODAxNzk4LCJqdGkiOiJlNjQ2M2Q3Yi1jYmJkLTQzM2MtOGUwZC04NTNhZTEzNThhNGQiLCJpYXQiOjE3OTc3NjU3OTgsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.9OfwSuYBr7Sl5Osy2xvtB00uC5kWEqe352_wTGMaGZs",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -404,7 +372,15 @@
     },
     {
      "text": "מגדל חיסכון לילד סיכון מועט להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/5adfdb_95d78e4545674122b1434dd7e3ff6c9b.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81YWRmZGJfOTVkNzhlNDU0NTY3NDEyMmIxNDM0ZGQ3ZTNmZjZjOWIueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Im1pZ2RhbC1tYWtlZmV0LXNhdmluZy1wbGFuLWZvci1jaGlsZHJlbi1sb3ctcmlzay10cmFjay0zMTEyMjIueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMDc3MCwianRpIjoiNmU2YmRjM2EtYzU2Ni00NjVjLWJkYmQtYmRiYTQ0NTdlMmE0IiwiaWF0IjoxNzk3NTk0NzcwLCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.VhRRqqOFLAbidbtraWNRn9M29temHxoZEnYqTkhJ_LM",
+     "href": "https://download-files.wixmp.com/ugd/5adfdb_95d78e4545674122b1434dd7e3ff6c9b.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81YWRmZGJfOTVkNzhlNDU0NTY3NDEyMmIxNDM0ZGQ3ZTNmZjZjOWIueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Im1pZ2RhbC1tYWtlZmV0LXNhdmluZy1wbGFuLWZvci1jaGlsZHJlbi1sb3ctcmlzay10cmFjay0zMTEyMjIueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMTgwNywianRpIjoiOGRhYmFmYWItNzU1Yy00MTczLThlNzYtNWM5OTRkNDIyZjk4IiwiaWF0IjoxNzk3NzY1ODA3LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.YhCAwv3wTGhqdyKeZDnVoaSurfdO0CN8nZGn-mgXsCs",
+     "year": null,
+     "iframe": false,
+     "doc": true,
+     "internal": false
+    },
+    {
+     "text": "מגדל חיסכון לילד סיכון מועט להורדה להורדה להורדה",
+     "href": "https://download-files.wixmp.com/ugd/5adfdb_732285dac577495ba3eb110876934ba6.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81YWRmZGJfNzMyMjg1ZGFjNTc3NDk1YmEzZWIxMTA4NzY5MzRiYTYueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Im1pZ2RhbC1tYWtlZmV0LXNhdmluZy1wbGFuLWZvci1jaGlsZHJlbi1sb3ctcmlzay10cmFja195aWVsZDQyMy54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3ODAxODExLCJqdGkiOiJlMzEyOWVlMC01YmQ3LTQ3MDEtYmE1ZC1jOTI2NTcyY2U5MmQiLCJpYXQiOjE3OTc3NjU4MTEsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.pVWt-yLwYP7l05w_CCkR20RiHVG2sUhCmUbrC6LtHJU",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -412,7 +388,15 @@
     },
     {
      "text": "מגדל חיסכון לילד סיכון מוגבר להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/5adfdb_06e431b129154e1fbfbe5d5a7db5e567.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81YWRmZGJfMDZlNDMxYjEyOTE1NGUxZmJmYmU1ZDVhN2RiNWU1NjcueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Im1pZ2RhbC1tYWtlZmV0LXNhdmluZy1wbGFuLWZvci1jaGlsZHJlbi1oaWdoLXJpc2stdHJhY2stMzExMjIueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMDc3MiwianRpIjoiMmI4YjBhMzUtYTc1MC00NWM4LTg5ZGUtNWYwOGFmY2MzYjE5IiwiaWF0IjoxNzk3NTk0NzcyLCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.ksxG30ugWodlDp7-b4QLQ2slnO6pAloiKUeoFwKkzMc",
+     "href": "https://download-files.wixmp.com/ugd/5adfdb_06e431b129154e1fbfbe5d5a7db5e567.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81YWRmZGJfMDZlNDMxYjEyOTE1NGUxZmJmYmU1ZDVhN2RiNWU1NjcueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Im1pZ2RhbC1tYWtlZmV0LXNhdmluZy1wbGFuLWZvci1jaGlsZHJlbi1oaWdoLXJpc2stdHJhY2stMzExMjIueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMTgwOCwianRpIjoiNTRjMDdhNTktMzk2Zi00ZjRiLWExYTQtOGRhYzFkZjNiYmJjIiwiaWF0IjoxNzk3NzY1ODA4LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.wWQ0tZ0ioZq2f6nShGz5rbGYRUbi6LDBn03E_Yv8y0M",
+     "year": null,
+     "iframe": false,
+     "doc": true,
+     "internal": false
+    },
+    {
+     "text": "מגדל חיסכון לילד סיכון מוגבר להורדה להורדה להורדה",
+     "href": "https://download-files.wixmp.com/ugd/5adfdb_0e94df8b75db45329636abd53db9f3ab.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81YWRmZGJfMGU5NGRmOGI3NWRiNDUzMjk2MzZhYmQ1M2RiOWYzYWIueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Im1pZ2RhbC1tYWtlZmV0LXNhdmluZy1wbGFuLWZvci1jaGlsZHJlbi1oaWdoLXJpc2stdHJhY2tfeWllbGQ0MjMueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMTgxMywianRpIjoiNmZiYTU4ZWQtODE0MS00NmU3LWI2NWItYmUxY2FhYjIzMzVjIiwiaWF0IjoxNzk3NzY1ODEzLCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.aHk8M22GHtMGXicQ1JGNNr8AONaS-Kmj-1N3mMXMlDY",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -420,7 +404,15 @@
     },
     {
      "text": "מגדל חיסכון לילד סיכון בינוני להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/5adfdb_12cbe14bf86c4edcbfd70158149413e0.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81YWRmZGJfMTJjYmUxNGJmODZjNGVkY2JmZDcwMTU4MTQ5NDEzZTAueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Im1pZ2RhbC1tYWtlZmV0LXNhdmluZy1wbGFuLWZvci1jaGlsZHJlbi1tZWRpdW0tcmlzay10cmFjay0zMTEueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMDc3MiwianRpIjoiNDYxNWZiZjktMjg5Ni00MjExLTlkODgtYjIxNTgzYzFlYmQwIiwiaWF0IjoxNzk3NTk0NzcyLCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.kZIdDMA1swVfhPvQs4wV_tqLPNo2evyXz-AfxKI97Sg",
+     "href": "https://download-files.wixmp.com/ugd/5adfdb_12cbe14bf86c4edcbfd70158149413e0.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81YWRmZGJfMTJjYmUxNGJmODZjNGVkY2JmZDcwMTU4MTQ5NDEzZTAueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Im1pZ2RhbC1tYWtlZmV0LXNhdmluZy1wbGFuLWZvci1jaGlsZHJlbi1tZWRpdW0tcmlzay10cmFjay0zMTEueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMTgwOCwianRpIjoiMjZkOTJhN2YtMjA5OS00NGNmLWE0OTYtNGZjMWExYzM3NThlIiwiaWF0IjoxNzk3NzY1ODA4LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.dzoUhjjZvQmxpFe1qpc_fXQv_e12Plu7qwJU0aQNgPc",
+     "year": null,
+     "iframe": false,
+     "doc": true,
+     "internal": false
+    },
+    {
+     "text": "מגדל חיסכון לילד סיכון בינוני להורדה להורדה להורדה",
+     "href": "https://download-files.wixmp.com/ugd/5adfdb_24e76c22c8b24493a74259e76f4bbac3.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81YWRmZGJfMjRlNzZjMjJjOGIyNDQ5M2E3NDI1OWU3NmY0YmJhYzMueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Im1pZ2RhbC1tYWtlZmV0LXNhdmluZy1wbGFuLWZvci1jaGlsZHJlbi1tZWRpdW0tcmlzay10cmFja195aWVsZDQyMy54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3ODAxODEyLCJqdGkiOiIwMzJhYjRiZS0yNTA5LTQwMTYtOTAxYy1hNzNlZjAzMjFjOWYiLCJpYXQiOjE3OTc3NjU4MTIsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.BzCwKScIDTtQ-3bOfcWtjqqwcQdFakl84zdCTLdtg-w",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -428,7 +420,15 @@
     },
     {
      "text": "מגדל חיסכון לילד הלכתי להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/5adfdb_98e4a419e78442ccb96a8e28db092ae9.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81YWRmZGJfOThlNGE0MTllNzg0NDJjY2I5NmE4ZTI4ZGIwOTJhZTkueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Im1pZ2RhbC1tYWtlZmV0LXNhdmluZy1wbGFuLWZvci1jaGlsZHJlbi1rb3NoZXItdHJhY2stMzExMjIyLnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc2MzA3NzAsImp0aSI6IjQzY2FkZmQ2LTNiNDMtNGE0ZC04MGY4LWMzM2RmN2ZiMDJmZiIsImlhdCI6MTc5NzU5NDc3MCwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.O2cShHPxrNciKasuH5Url01xkLZ-n0om_kBQ3R5BsWk",
+     "href": "https://download-files.wixmp.com/ugd/5adfdb_98e4a419e78442ccb96a8e28db092ae9.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81YWRmZGJfOThlNGE0MTllNzg0NDJjY2I5NmE4ZTI4ZGIwOTJhZTkueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Im1pZ2RhbC1tYWtlZmV0LXNhdmluZy1wbGFuLWZvci1jaGlsZHJlbi1rb3NoZXItdHJhY2stMzExMjIyLnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDE4MDYsImp0aSI6IjEzZjU3YmQ4LWJmZGItNDQ4ZS04OGRlLTI1ZTVmOTIyZWQxYyIsImlhdCI6MTc5Nzc2NTgwNiwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.WHiHD6Y1_-jSyqYBi6-Z0hbsoFDLAlIEatTTPcT2ssU",
+     "year": null,
+     "iframe": false,
+     "doc": true,
+     "internal": false
+    },
+    {
+     "text": "מגדל חיסכון לילד הלכתי להורדה להורדה להורדה",
+     "href": "https://download-files.wixmp.com/ugd/5adfdb_36742cfb9765497aaa7af9355571af72.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81YWRmZGJfMzY3NDJjZmI5NzY1NDk3YWFhN2FmOTM1NTU3MWFmNzIueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Im1pZ2RhbC1tYWtlZmV0LXNhdmluZy1wbGFuLWZvci1jaGlsZHJlbi1rb3NoZXItdHJhY2tfeWllbGQ0MjMueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMTgxMSwianRpIjoiM2UxYjVmMmEtNTRkZC00YTM2LWE0YTktYjdiODJmNzUwYTc4IiwiaWF0IjoxNzk3NzY1ODExLCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.C74omyJuJKt7qo7OfIq513N8Vrb2TP1B-T-xfQknkZw",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -436,7 +436,15 @@
     },
     {
      "text": "מגדל השתלמות- מסלול מניות להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_330fe6bebe2e4b9ba0cf4018eba4cda8.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfMzMwZmU2YmViZTJlNGI5YmEwY2Y0MDE4ZWJhNGNkYTgueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nODY5X1lpZWxkMzI2Lnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc2MzA3NDksImp0aSI6IjUxYjY0NjBhLTA1N2ItNDE1My04ZmEwLTAxYzQ2ODJlM2RiYSIsImlhdCI6MTc5NzU5NDc0OSwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.0lmBHF__VhsI7xMgA9_2yGkrgQz42yj4da7f3NamTls",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_330fe6bebe2e4b9ba0cf4018eba4cda8.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfMzMwZmU2YmViZTJlNGI5YmEwY2Y0MDE4ZWJhNGNkYTgueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nODY5X1lpZWxkMzI2Lnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDE3ODYsImp0aSI6ImY3NTQzMjU0LTcwMmItNDNmMC1hZDdjLTBmMDMzNjJhODlkNCIsImlhdCI6MTc5Nzc2NTc4NiwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.9Wa4KCOahxjcOvZmcxkCWqctJVqRiIPgKgUriXosZWI",
+     "year": null,
+     "iframe": false,
+     "doc": true,
+     "internal": false
+    },
+    {
+     "text": "מגדל השתלמות- מסלול מניות להורדה להורדה להורדה",
+     "href": "https://download-files.wixmp.com/ugd/ebf348_34fd5af979664cb5b99eac909b7b11bd.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC9lYmYzNDhfMzRmZDVhZjk3OTY2NGNiNWI5OWVhYzkwOWI3YjExYmQueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nODY5X1lpZWxkMjI2Lnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDE3OTAsImp0aSI6IjllNWYyZWE1LTZiYzYtNDI0Yi1iZGU3LTA2YWRmMjYyNmNjMyIsImlhdCI6MTc5Nzc2NTc5MCwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.ldKeqbWL75fxK7iBI52GHZ0flxhv5zFZdp0OLlZwiIA",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -444,7 +452,7 @@
     },
     {
      "text": "מגדל השתלמות- מסלול כספי (שקלי) להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_88b098d5809249549dfb1de4bc42dd63.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfODhiMDk4ZDU4MDkyNDk1NDlkZmIxZGU0YmM0MmRkNjMueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nODY0X1lpZWxkMzI2Lnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc2MzA3NTAsImp0aSI6IjExNTBhYWZkLTA0NTgtNGU2Ni04Y2I2LWJiYTAxOTdjMDRjYyIsImlhdCI6MTc5NzU5NDc1MCwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.ylQtKV6qvIarN1rh5WCZKZGU1-SdGRtZJD9o34xQE6o",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_88b098d5809249549dfb1de4bc42dd63.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfODhiMDk4ZDU4MDkyNDk1NDlkZmIxZGU0YmM0MmRkNjMueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nODY0X1lpZWxkMzI2Lnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDE3ODcsImp0aSI6IjNlZTlhYzA5LTJiYjYtNGQ3OC05NTcyLWM3OTJlNzFiMGEzMCIsImlhdCI6MTc5Nzc2NTc4NywiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.hT_Ofrv-TZbpCrLFXRU2nfgwJZtA3paNRiu4Ky0Lm5U",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -452,7 +460,7 @@
     },
     {
      "text": "מגדל השתלמות- מסלול כספי (שקלי) להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/ebf348_f77408f3c2d6479fa9c3a0df80d0cf17.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC9lYmYzNDhfZjc3NDA4ZjNjMmQ2NDc5ZmE5YzNhMGRmODBkMGNmMTcueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nODY0X1lpZWxkMTI2Lnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc2MzA3NTksImp0aSI6IjNjMjVjYjkyLWQ1MzUtNDk4MS1hNDI4LWFlZmVlMzY4ODUwMSIsImlhdCI6MTc5NzU5NDc1OSwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.AGFSZz8mHqtOecznG_sXo938AKulwg96Wh38W1jgUXM",
+     "href": "https://download-files.wixmp.com/ugd/ebf348_d75cf9ce11dc4c80aba2539a19898015.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC9lYmYzNDhfZDc1Y2Y5Y2UxMWRjNGM4MGFiYTI1MzlhMTk4OTgwMTUueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nODY0X1lpZWxkMjI2Lnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDE3OTEsImp0aSI6IjY4ZjhkZjI4LTUzNDgtNDFjMi05NzFlLTU1ZGIwODRmYzk1NCIsImlhdCI6MTc5Nzc2NTc5MSwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.Aw77uVE-EhNU70xxLMA_-9PCtpFRv8rY8YRADTEwnws",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -460,7 +468,7 @@
     },
     {
      "text": "מגדל השתלמות- מסלול כללי להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_b3be53a2af574f44a6ca170bb0f945fc.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfYjNiZTUzYTJhZjU3NGY0NGE2Y2ExNzBiYjBmOTQ1ZmMueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nNTc5X1lpZWxkMzI2Lnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc2MzA3NDgsImp0aSI6IjdkOWE0NWNhLWUyZWEtNDMxYi04ZjNkLTNiNzdhNGNlNGY0YSIsImlhdCI6MTc5NzU5NDc0OCwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.8nvmiEDUVE7QxjhH3ZGR_Uj52QRPfWCPyQ1-5Ref1cQ",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_b3be53a2af574f44a6ca170bb0f945fc.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfYjNiZTUzYTJhZjU3NGY0NGE2Y2ExNzBiYjBmOTQ1ZmMueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nNTc5X1lpZWxkMzI2Lnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDE3ODUsImp0aSI6ImM2ZDAwNTZhLTEwODItNDM0OS1iM2RhLWM1Y2YzYjk0NzVkMiIsImlhdCI6MTc5Nzc2NTc4NSwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.p21u71JbgSqMY9nqcuoMtsJwjawpCS_DUGsAwi7qVoE",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -468,7 +476,7 @@
     },
     {
      "text": "מגדל השתלמות- מסלול כללי להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/ebf348_53b6a75b273349469c86f03edabad580.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC9lYmYzNDhfNTNiNmE3NWIyNzMzNDk0NjljODZmMDNlZGFiYWQ1ODAueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nNTc5X1lpZWxkMTI2Lnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc2MzA3NTksImp0aSI6Ijk2MTFiZWVmLWNjOWMtNDYwYi1iYjU0LTY1NGVmZTFjNTdmNiIsImlhdCI6MTc5NzU5NDc1OSwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.v6IXXPTLZVfxtU89EU-CATlYwJ69KQLOuRuKggERCtw",
+     "href": "https://download-files.wixmp.com/ugd/ebf348_8007bd71d7414a448f6a3947d259880a.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC9lYmYzNDhfODAwN2JkNzFkNzQxNGE0NDhmNmEzOTQ3ZDI1OTg4MGEueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nNTc5X1lpZWxkMjI2Lnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDE3ODksImp0aSI6IjMxY2M4ZWE5LWI3NWYtNGMyNi1iMmUzLWRkZTRhODY0MTY0MyIsImlhdCI6MTc5Nzc2NTc4OSwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.Q38kBjphHXbp3a8mfdIIllqrUJzNfQGjOw-l69AZYK0",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -476,7 +484,15 @@
     },
     {
      "text": "מגדל השתלמות- מסלול הלכה להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_18308a1f97ea434588477a1c9be6a415.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfMTgzMDhhMWY5N2VhNDM0NTg4NDc3YTFjOWJlNmE0MTUueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nMjA0OF9ZaWVsZDMyNi54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3NjMwNzUyLCJqdGkiOiJiNWMzZTM1ZS0zYmM3LTQ5YzEtODNkZC1kODgzOTM2NGI5YzQiLCJpYXQiOjE3OTc1OTQ3NTIsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.SQxX1zqOLd071KjRmq7p_vxD3cAJADaUscbKBEFQibY",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_18308a1f97ea434588477a1c9be6a415.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfMTgzMDhhMWY5N2VhNDM0NTg4NDc3YTFjOWJlNmE0MTUueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nMjA0OF9ZaWVsZDMyNi54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3ODAxNzg4LCJqdGkiOiJjNTllY2ViZi1hOGEwLTRjMzYtODAyYy03NGRmMzM0YmZjYWMiLCJpYXQiOjE3OTc3NjU3ODgsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.JBQ7FulwQjwh1JH3y4ADDQ9nilSPMzHKPFFc0g4onaA",
+     "year": null,
+     "iframe": false,
+     "doc": true,
+     "internal": false
+    },
+    {
+     "text": "מגדל השתלמות- מסלול הלכה להורדה להורדה להורדה",
+     "href": "https://download-files.wixmp.com/ugd/ebf348_7c9a4b6088454e5cb910deaebb656ae0.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC9lYmYzNDhfN2M5YTRiNjA4ODQ1NGU1Y2I5MTBkZWFlYmI2NTZhZTAueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nMjA0OF9ZaWVsZDIyNi54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3ODAxNzkzLCJqdGkiOiJkMzc3MTE1ZC1jMWU1LTQxMGEtYTViYS01MDFmNGUzYzBhZDgiLCJpYXQiOjE3OTc3NjU3OTMsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.shvXZDyfMmj_UEPA3PJILiaGfwZSupra9jQT2QuaJzY",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -484,7 +500,15 @@
     },
     {
      "text": "מגדל השתלמות- מסלול אשראי ואג\"ח להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_a6385b1abaaf4827b2400fbe096393cd.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfYTYzODViMWFiYWFmNDgyN2IyNDAwZmJlMDk2MzkzY2QueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nMTk5X1lpZWxkMzI2Lnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc2MzA3NTEsImp0aSI6IjcyM2VmOWI1LTI5ZTItNGMyMy1iZjljLWEwZDU2ZGUwMDIzYyIsImlhdCI6MTc5NzU5NDc1MSwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.Vnw_ExGeyDbfn_1uJcVU8R6UEk0nnBZJukVFt--t-5g",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_a6385b1abaaf4827b2400fbe096393cd.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfYTYzODViMWFiYWFmNDgyN2IyNDAwZmJlMDk2MzkzY2QueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nMTk5X1lpZWxkMzI2Lnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDE3ODgsImp0aSI6ImI3NDI0ZmQ5LTEzMjYtNGY3My04N2FiLTJlNGJkODZjYjRlNyIsImlhdCI6MTc5Nzc2NTc4OCwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.w6Tkl-RBhic92xw_5JPUd3AYgwZYIIkH5hc3wIR7UWw",
+     "year": null,
+     "iframe": false,
+     "doc": true,
+     "internal": false
+    },
+    {
+     "text": "מגדל השתלמות- מסלול אשראי ואג\"ח להורדה להורדה להורדה",
+     "href": "https://download-files.wixmp.com/ugd/ebf348_56e97e990416419cb951cd5b244372ec.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC9lYmYzNDhfNTZlOTdlOTkwNDE2NDE5Y2I5NTFjZDViMjQ0MzcyZWMueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nMTk5X1lpZWxkMjI2Lnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDE3OTIsImp0aSI6IjM3MDg0NjNjLTIyZDQtNGE4MC1hNmJjLTkyMjEwMDhjOTk2NCIsImlhdCI6MTc5Nzc2NTc5MiwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.4upVnicIL6kPSYD1lkvTJAjB9nG31jsfxESuFOL7Jco",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -492,15 +516,15 @@
     },
     {
      "text": "מגדל השתלמות- מסלול אג\"ח ממשלות להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_07cf33eeddde4e4d9848dfdec01d7619.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfMDdjZjMzZWVkZGRlNGU0ZDk4NDhkZmRlYzAxZDc2MTkueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nODY1X1lpZWxkMzI2Lnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc2MzA3NTAsImp0aSI6ImFkYzVmNGZjLTU4M2QtNDliNC05OWJkLWEwMmE4MjdmZTE1NiIsImlhdCI6MTc5NzU5NDc1MCwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.8hw1WyxTzcNCFrUgu0iww62_JDTR2Z6VCG0Orc-tLh4",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_07cf33eeddde4e4d9848dfdec01d7619.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfMDdjZjMzZWVkZGRlNGU0ZDk4NDhkZmRlYzAxZDc2MTkueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nODY1X1lpZWxkMzI2Lnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDE3ODYsImp0aSI6ImYzZWI4NmUyLTc4NGYtNDdkMC1hMmYyLWJjYTRiMjcyMGFiNCIsImlhdCI6MTc5Nzc2NTc4NiwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.M0BJH7ZbV9PzZke2SqY9eyXgcfbCnnEgwrM5wUJEQSc",
      "year": null,
      "iframe": false,
      "doc": true,
      "internal": false
     },
     {
-     "text": "מגדל גמל להשקעה- מסלול הלכה להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/ebf348_b0e06663f7ad4072907799c797eb7a6f.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC9lYmYzNDhfYjBlMDY2NjNmN2FkNDA3MjkwNzc5OWM3OTdlYjdhNmYueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nNzkzN19ZaWVsZDEyNi54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3NjMwNzYwLCJqdGkiOiJlNWMyODIyZS1hODNhLTQ5YWEtYmMxMy00OWJmNzQ1MjQyNTkiLCJpYXQiOjE3OTc1OTQ3NjAsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.dVXZAtDZWlHKpJq3ObXUmYJGrJramx7mMq45gz8SAKw",
+     "text": "מגדל השתלמות- מסלול אג\"ח ממשלות להורדה להורדה להורדה",
+     "href": "https://download-files.wixmp.com/ugd/ebf348_12e92eab810747029ba509b3febccd6b.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC9lYmYzNDhfMTJlOTJlYWI4MTA3NDcwMjliYTUwOWIzZmViY2NkNmIueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nODY1X1lpZWxkMjI2Lnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDE3OTEsImp0aSI6ImEyNmYzYjdmLTZmZTYtNDc1NC1iODc0LThiZWVmZGJjYjAwNiIsImlhdCI6MTc5Nzc2NTc5MSwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.DCE7_ycehYcowrKAKlSQGCodV8JgI5uOqLf_mAcXwks",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -508,24 +532,32 @@
     },
     {
      "text": "מגדל גמל להשקעה- מסלול אשראי ואג\"ח להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_e1ada9f248394604b7505b2b4d008a42.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZTFhZGE5ZjI0ODM5NDYwNGI3NTA1YjJiNGQwMDhhNDIueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nMTQ5NDRfWWllbGQ0MjUueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMDc2MywianRpIjoiNDlkNjY2ZTEtMTU5NS00YTI4LTgwNTgtMGVmY2ZkNTgwNDRlIiwiaWF0IjoxNzk3NTk0NzYzLCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.NSwBQpKqoCjRhQVTAgdAeHC7elH70mLNCv8x06tSHAE",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_e1ada9f248394604b7505b2b4d008a42.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZTFhZGE5ZjI0ODM5NDYwNGI3NTA1YjJiNGQwMDhhNDIueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUxMjIzNzc0NF9nMTQ5NDRfWWllbGQ0MjUueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMTgwMCwianRpIjoiZTRiM2U4MzAtMDFjMC00MTNlLTljYzMtODM2NWRkZWI0OWEzIiwiaWF0IjoxNzk3NzY1ODAwLCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.xwdSIY3jsUvSMFMuZe0Dubze0Cb528ejZGD_5fVvlQA",
      "year": null,
      "iframe": false,
      "doc": true,
      "internal": false
     },
     {
-     "text": "מגדל גמל להשקעה אג\"ח עד 10% מניות להורדה להורדה להורדה migdal-gemel-investment-fund-bonds-track-up-to-10-share-311222.xlsx",
+     "text": "מגדל גמל להשקעה אג\"ח עד 10% מניות להורדה להורדה להורדה migdal-gemel-investment-fund-bonds-track-up-to-10-share_yield423.xlsx",
      "href": "https://www.migdal.co.il/regulations/makefet-yield-components",
      "year": null,
      "iframe": false,
      "doc": true,
      "internal": true,
-     "local": "/home/runner/work/_temp/policy_dl/3749102075_migdal-gemel-investment-fund-bonds-track-up-to-10-share-311222.xlsx"
+     "local": "/home/runner/work/_temp/policy_dl/4668508168_migdal-gemel-investment-fund-bonds-track-up-to-10-share_yield423.xlsx"
     },
     {
      "text": "מגדל גמל להשקעה אג\"ח עד 10% מניות להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/5adfdb_6a23088ab2c3401d8e6fb22082f634e1.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81YWRmZGJfNmEyMzA4OGFiMmMzNDAxZDhlNmZiMjIwODJmNjM0ZTEueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Im1pZ2RhbC1nZW1lbC1pbnZlc3RtZW50LWZ1bmQtYm9uZHMtdHJhY2stdXAtdG8tMTAtc2hhcmUtMzExMjIyLnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc2MzA3NzQsImp0aSI6IjZjYjY4NmZlLTU0MWEtNGNjNS1iZWNlLTkwNmJiZGFlNTAwZiIsImlhdCI6MTc5NzU5NDc3NCwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.IJ62DjiqZksHrvPgDqm9wV6o15vW5t0285MoNg4P08k",
+     "href": "https://download-files.wixmp.com/ugd/5adfdb_6a23088ab2c3401d8e6fb22082f634e1.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81YWRmZGJfNmEyMzA4OGFiMmMzNDAxZDhlNmZiMjIwODJmNjM0ZTEueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Im1pZ2RhbC1nZW1lbC1pbnZlc3RtZW50LWZ1bmQtYm9uZHMtdHJhY2stdXAtdG8tMTAtc2hhcmUtMzExMjIyLnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDE4MTAsImp0aSI6IjAzNmU1ZDU0LTBkZDEtNDU2NC1hMWIzLTZlZjM1ODlkNTIwNSIsImlhdCI6MTc5Nzc2NTgxMCwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.KzkZQpb48R8IYqYO1fFu6Koxrevz_JeaJqz8pbbWk98",
+     "year": null,
+     "iframe": false,
+     "doc": true,
+     "internal": false
+    },
+    {
+     "text": "מגדל גמל להשקעה אג\"ח עד 10% מניות להורדה להורדה להורדה",
+     "href": "https://download-files.wixmp.com/ugd/5adfdb_55dcf0a872d5436ebca9e5c5e9e3cd26.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81YWRmZGJfNTVkY2YwYTg3MmQ1NDM2ZWJjYTllNWM1ZTllM2NkMjYueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Im1pZ2RhbC1nZW1lbC1pbnZlc3RtZW50LWZ1bmQtYm9uZHMtdHJhY2stdXAtdG8tMTAtc2hhcmVfeWllbGQ0MjMueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMTgxNCwianRpIjoiN2JmZDJiMzctOTk2ZC00NWQyLWFhY2UtMDc3ZDgwYTk2OWEzIiwiaWF0IjoxNzk3NzY1ODE0LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.oGCkwTUKTD_gg0oN-rcnelZxb7JJhPY3hJF4xPlfKRs",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -533,7 +565,15 @@
     },
     {
      "text": "מגדל גמל להשקעה - מחקה מדד S&P500 להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/5adfdb_5c3e703bc20e4bd2a66c6f095f518f44.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81YWRmZGJfNWMzZTcwM2JjMjBlNGJkMmE2NmM2ZjA5NWY1MThmNDQueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Im1pZ2RhbC1nZW1lbC1pbnZlc3RtZW50LWZ1bmQtdHJhY2tpbmctaW5kZXgtc3AtNTAwLTMxMTIyMi54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3NjMwNzczLCJqdGkiOiJlZjkyZDFjMy1hZGQxLTQ5ZGQtODdkYi1lNDMzZWEyNzM5ZjUiLCJpYXQiOjE3OTc1OTQ3NzMsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.RENv7TM12-BCKLgGnlwU4bTTP2kgC_S9VkEggTvh54U",
+     "href": "https://download-files.wixmp.com/ugd/5adfdb_5c3e703bc20e4bd2a66c6f095f518f44.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81YWRmZGJfNWMzZTcwM2JjMjBlNGJkMmE2NmM2ZjA5NWY1MThmNDQueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Im1pZ2RhbC1nZW1lbC1pbnZlc3RtZW50LWZ1bmQtdHJhY2tpbmctaW5kZXgtc3AtNTAwLTMxMTIyMi54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3ODAxODA5LCJqdGkiOiJhODU4YjE0OS03NTZlLTQ5ZmUtYWYzZC1iNjdkMTMzMjFjMTUiLCJpYXQiOjE3OTc3NjU4MDksImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.X6P_1dQd7GWMGOj_y_RJQVRgykYY-c3ikndCa3wIUis",
+     "year": null,
+     "iframe": false,
+     "doc": true,
+     "internal": false
+    },
+    {
+     "text": "מגדל גמל להשקעה - מחקה מדד S&P500 להורדה להורדה להורדה",
+     "href": "https://download-files.wixmp.com/ugd/5adfdb_67de131ffc1241f9b7319fdf7f5cc63b.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81YWRmZGJfNjdkZTEzMWZmYzEyNDFmOWI3MzE5ZmRmN2Y1Y2M2M2IueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6Im1pZ2RhbC1nZW1lbC1pbnZlc3RtZW50LWZ1bmQtdHJhY2tpbmctaW5kZXgtc3AtNTAwX3lpZWxkNDIzLnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDE4MTMsImp0aSI6IjA0ODAyZmE5LWFiYTgtNDQyYS05OWRjLTcxNDA3OWU1YTczNiIsImlhdCI6MTc5Nzc2NTgxMywiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.e2qKouCswti4BqYZqaY9V719rXlzjBa5DTq202rmyXU",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -605,11 +645,27 @@
     },
     {
      "text": "בית השקעות מגדל שוקי הון",
+     "href": "https://www.msh.co.il",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": false
+    },
+    {
+     "text": "בית השקעות מגדל שוקי הון",
      "href": "https://www.msh.co.il/",
      "year": null,
      "iframe": false,
      "doc": false,
      "internal": false
+    },
+    {
+     "text": "ביטוח מנהלים לשכירים",
+     "href": "https://www.migdal.co.il/product-lobby/personal-pension-complementary",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
     },
     {
      "text": "איחוד חשבונות קרנות פנסיה",
@@ -4102,7 +4158,7 @@
     },
     {
      "text": "מגדל-מסלול השקעה לפי הכשר הלכתי להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_4bf844a739534aab91e34e97147e6f14.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfNGJmODQ0YTczOTUzNGFhYjkxZTM0ZTk3MTQ3ZTZmMTQueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iMTg1X1lpZWxkNDI1Lnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc2MzA5MjcsImp0aSI6IjAxNjAzZGU2LTE1OTAtNDVkMy1iMDQ2LTI3Y2IwNDAxYTIwOSIsImlhdCI6MTc5NzU5NDkyNywiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.yqdY5lC2a3Nsf62RE4qGZTqAaSbecnY2PBBjsvOWtss",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_4bf844a739534aab91e34e97147e6f14.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfNGJmODQ0YTczOTUzNGFhYjkxZTM0ZTk3MTQ3ZTZmMTQueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iMTg1X1lpZWxkNDI1Lnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDE5NjUsImp0aSI6IjQ4YTg4OGEzLTE3OWUtNDI5Ni04OTExLWVjOWU2Y2UyZDcyNSIsImlhdCI6MTc5Nzc2NTk2NSwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.KCIlaAvlh9iCU1VSZfDygqn8QkZA0Yw9VGggSuOdgOs",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -4110,7 +4166,7 @@
     },
     {
      "text": "מגדל-מנייתי להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_ff17708c5a114542a606de5f1fdf9dda.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZmYxNzcwOGM1YTExNDU0MmE2MDZkZTVmMWZkZjlkZGEueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iNzZfWWllbGQzMjYueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMDkyNiwianRpIjoiZmE2ODBkZTQtYjc4Mi00YTZiLWI0NGQtMzRlYzA5NDc1NzE2IiwiaWF0IjoxNzk3NTk0OTI2LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.BQ7SWacnXBkD8N3_MPblHKx4Uhd8TXY4KOzBbDuTKFw",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_ff17708c5a114542a606de5f1fdf9dda.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZmYxNzcwOGM1YTExNDU0MmE2MDZkZTVmMWZkZjlkZGEueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iNzZfWWllbGQzMjYueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMTk2NSwianRpIjoiZjg4MDZhOTktZjAxNi00ZTI5LTgwYmItZGI2NWQ2NjdlMGNiIiwiaWF0IjoxNzk3NzY1OTY1LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.TRLItHneKBySfSXGfYaiIcpxxH0Vss7_s-pcxQMHbdI",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -4118,7 +4174,7 @@
     },
     {
      "text": "מגדל- מנוהל ע\"י מגדל שוקי הון- מסלול מחקה מדד S&P 500 להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_fa9dcb22a04a481cb627a9bf94f0d3ce.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZmE5ZGNiMjJhMDRhNDgxY2I2MjdhOWJmOTRmMGQzY2UueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iMTUwNjJfWWllbGQ0MjUueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMDkyOSwianRpIjoiZDk1ZWVkYTctNzkyYy00ZGExLWJkOWItYzM0OWUwODM3Y2M4IiwiaWF0IjoxNzk3NTk0OTI5LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.PVPaixAo_D6_wJ6mJfa0fETJyxCRJBjzHBwbwF3_0mI",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_fa9dcb22a04a481cb627a9bf94f0d3ce.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZmE5ZGNiMjJhMDRhNDgxY2I2MjdhOWJmOTRmMGQzY2UueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iMTUwNjJfWWllbGQ0MjUueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMTk2OCwianRpIjoiMjI4NmRhNjAtNmYzMy00N2FiLWE4NjktNWQ3Yzk0ZjlhMjM5IiwiaWF0IjoxNzk3NzY1OTY4LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.MHDAOh9wp6xOcI0uGsYEO6awa2Yqv7KVpK9UVRozNp0",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -4126,7 +4182,7 @@
     },
     {
      "text": "מגדל- אג\"ח ממשלת ישראל להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_7be5d0c1699646f9a5973f3159997269.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfN2JlNWQwYzE2OTk2NDZmOWE1OTczZjMxNTk5OTcyNjkueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iNjhfWWllbGQzMjYueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMDkyNSwianRpIjoiMzdmNTkxYWEtZmQyOS00OTY4LTk3ZDMtYzgxMmNlN2U3MTlhIiwiaWF0IjoxNzk3NTk0OTI1LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.KAsXbFRWWA94rsjFA7dUryiZVSydcRoTZ8f35U9H9Tc",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_7be5d0c1699646f9a5973f3159997269.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfN2JlNWQwYzE2OTk2NDZmOWE1OTczZjMxNTk5OTcyNjkueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iNjhfWWllbGQzMjYueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMTk2NCwianRpIjoiOWEwNjAzNzktZDgyMi00MjMwLWI5MTMtZWRjZjM5NzIwMDk1IiwiaWF0IjoxNzk3NzY1OTY0LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.7B8_n1Wwf6l4UCxGloDMW-1LgcuSdXoJaW9BxclfqnU",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -4134,7 +4190,7 @@
     },
     {
      "text": "מגדל משתתף קרן י החדשה להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_f0e2454569a048bd8bae58f3815a7f58.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZjBlMjQ1NDU2OWEwNDhiZDhiYWU1OGYzODE1YTdmNTgueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iMTcwMTNfWWllbGQzMjYueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMDkyNCwianRpIjoiMTMzNTc0MTUtYzM5ZC00NTM2LWFiNzQtMmZmNjcwNTMzMTM0IiwiaWF0IjoxNzk3NTk0OTI0LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.0P5ZiccucooppBgvIATr7Is2Tj2xN75gaEHdDJj4Dn8",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_f0e2454569a048bd8bae58f3815a7f58.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZjBlMjQ1NDU2OWEwNDhiZDhiYWU1OGYzODE1YTdmNTgueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iMTcwMTNfWWllbGQzMjYueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMTk2MywianRpIjoiOGFiODZkMDEtNzhmYy00NjE0LTllYjgtMzQwYmVlMmVhMWMyIiwiaWF0IjoxNzk3NzY1OTYzLCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.DvYZzVG36kFx9bJCQzYvkcTKoVbotbjEeAbeXL3aLpE",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -4142,7 +4198,7 @@
     },
     {
      "text": "מגדל משתתף ברווחים - קרן י להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_25310fb340dd40fc89e184ca1c593acc.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfMjUzMTBmYjM0MGRkNDBmYzg5ZTE4NGNhMWM1OTNhY2MueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iMTcwMTJfWWllbGQzMjYueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMDkyNCwianRpIjoiMTcwMGMwYmQtMTFmZC00N2JmLTk5ZjYtYWU1NTFjMzNjNTJmIiwiaWF0IjoxNzk3NTk0OTI0LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.MKf5PybBQm6N6y7j819KnuYLn_ETqzwLiAhuDeIeAts",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_25310fb340dd40fc89e184ca1c593acc.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfMjUzMTBmYjM0MGRkNDBmYzg5ZTE4NGNhMWM1OTNhY2MueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iMTcwMTJfWWllbGQzMjYueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMTk2MywianRpIjoiZGU5NGU2ZWMtNjg1OC00YTAxLTk5MDItOTFiM2M4ZWVmM2U1IiwiaWF0IjoxNzk3NzY1OTYzLCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.2ay1oO_lFEpWuDjgiFLN3OgWqOBC2sbnggmBTgJT6_8",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -4150,7 +4206,7 @@
     },
     {
      "text": "מגדל משתתף ברווחים - קרן ט להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_8046bef1af3e421d9ed9534f0fc363a7.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfODA0NmJlZjFhZjNlNDIxZDllZDk1MzRmMGZjMzYzYTcueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iMTcwMTFfWWllbGQzMjYueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMDkyMywianRpIjoiNDEwOWY1ZjUtMzc1Ny00YTg2LWI5YWMtOTAxMjEwZjE2ZjE1IiwiaWF0IjoxNzk3NTk0OTIzLCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.tiQBNK7P5D3k9TeusjAKyWUtJ5fkcBqaxfu9ePCEjXM",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_8046bef1af3e421d9ed9534f0fc363a7.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfODA0NmJlZjFhZjNlNDIxZDllZDk1MzRmMGZjMzYzYTcueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iMTcwMTFfWWllbGQzMjYueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMTk2MiwianRpIjoiMzk5MWVlZTctYTE2NC00M2I3LTk3OTAtNWMxODRlOGQ3OTY0IiwiaWF0IjoxNzk3NzY1OTYyLCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.r6aQVV9TFP5hqys_K35Ps9b7yttOAaqQb2u5GxWKSys",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -4158,7 +4214,7 @@
     },
     {
      "text": "מגדל משתתף ברווחים - קרן ח להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_dc844d2d040e4020a8e23840cb10277f.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZGM4NDRkMmQwNDBlNDAyMGE4ZTIzODQwY2IxMDI3N2YueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iMTcwMTBfWWllbGQzMjYueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMDkyMiwianRpIjoiZGY1NTRiM2QtY2I5YS00MGE3LWIzMTMtZDVkMGYxN2IxYjg5IiwiaWF0IjoxNzk3NTk0OTIyLCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.-7xhRRd76dLaMxfZ3k7xR8sRZsj47qph_P4n9FxeWu8",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_dc844d2d040e4020a8e23840cb10277f.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZGM4NDRkMmQwNDBlNDAyMGE4ZTIzODQwY2IxMDI3N2YueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iMTcwMTBfWWllbGQzMjYueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMTk2MSwianRpIjoiOGQ4NjZiN2UtZmJlYS00MmQyLTliZjctMDc3ZmI5ZTIzNTNkIiwiaWF0IjoxNzk3NzY1OTYxLCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.UxZJ1D9bJaDKhpVCFUzZAyfYtOwE9Jr6PhupQrjy-YI",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -4166,7 +4222,7 @@
     },
     {
      "text": "מגדל מסלול שקלי טווח קצר להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_2579794806ea46808267edc1783ea49c.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfMjU3OTc5NDgwNmVhNDY4MDgyNjdlZGMxNzgzZWE0OWMueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iMTk1NV9ZaWVsZDQyNS54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3NjMwOTI5LCJqdGkiOiIxMGVjZDU1NC05NjYxLTQwYTYtOTA2OS0yMjkxZmZiN2NlMjciLCJpYXQiOjE3OTc1OTQ5MjksImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.Ikkw8QorENPxQ34O5VMDlNW74ZowenhMnNRIAWr84aM",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_2579794806ea46808267edc1783ea49c.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfMjU3OTc5NDgwNmVhNDY4MDgyNjdlZGMxNzgzZWE0OWMueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iMTk1NV9ZaWVsZDQyNS54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3ODAxOTY3LCJqdGkiOiJlNTA5ZDA1NS00NzM0LTRmNDQtOWIyZS1jNGNjYzY0OWJkZWYiLCJpYXQiOjE3OTc3NjU5NjcsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.UCl7FmEOBn26K2Vp5_ycQHCPTr1r3oTm_jfXl2D0JiI",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -4174,7 +4230,7 @@
     },
     {
      "text": "מגדל מסלול עוקב מדדים - גמיש להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_c498c555d50543e1a840ec191931666d.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfYzQ5OGM1NTVkNTA1NDNlMWE4NDBlYzE5MTkzMTY2NmQueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iMTQyNDBfWWllbGQ0MjUueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMDkyOCwianRpIjoiN2EwOTNkNzktYTJkMS00ODg4LWJlZjItMGMzYTBlNzk2Nzg0IiwiaWF0IjoxNzk3NTk0OTI4LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.F3WNIIVS93bqobsn-sQN9eCP0zQgJCyvQXTOsbVyjHA",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_c498c555d50543e1a840ec191931666d.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfYzQ5OGM1NTVkNTA1NDNlMWE4NDBlYzE5MTkzMTY2NmQueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iMTQyNDBfWWllbGQ0MjUueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMTk2NywianRpIjoiZjQ1MTczODQtOGVhMS00YjVlLWE4MTMtOWFmZmQwZDk2OTRjIiwiaWF0IjoxNzk3NzY1OTY3LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.fYEpZ6Ui6C8tjn1xYTKhkwSyEmWzBdvKVNvZRc9yAO4",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -4182,7 +4238,7 @@
     },
     {
      "text": "מגדל מסלול לבני 60 ומעלה להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_7f2f9f03cf7140809a48a108f6de2d5e.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfN2YyZjlmMDNjZjcxNDA4MDlhNDhhMTA4ZjZkZTJkNWUueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iOTcyOV9ZaWVsZDQyNS54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3NjMwOTI3LCJqdGkiOiJkOWZjN2MwZS03MmUyLTRiOGQtYTU4NC1jYTIxMmZiNGZkNGIiLCJpYXQiOjE3OTc1OTQ5MjcsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.f-12K_gO_WP3Abtuvb14wKHppsVKwdF48PsGn8wDvnU",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_7f2f9f03cf7140809a48a108f6de2d5e.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfN2YyZjlmMDNjZjcxNDA4MDlhNDhhMTA4ZjZkZTJkNWUueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iOTcyOV9ZaWVsZDQyNS54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3ODAxOTY2LCJqdGkiOiIzYmQ0MGU0OC04OTc5LTRiNmUtODlkZC02M2MzNDM2ZDBhZTAiLCJpYXQiOjE3OTc3NjU5NjYsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.8eHPl26WOv3c6st7JTs2wT2E5jv5WrMyNy8bzQ7MdUQ",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -4195,11 +4251,11 @@
      "iframe": false,
      "doc": true,
      "internal": true,
-     "local": "/home/runner/work/_temp/policy_dl/7809618635_520004896_b9599_Yield425.xlsx"
+     "local": "/home/runner/work/_temp/policy_dl/5091753903_520004896_b9599_Yield425.xlsx"
     },
     {
      "text": "מגדל מסלול לבני 50 ומטה להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_7d03b5a33a554888bf716d43aeeac0dc.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfN2QwM2I1YTMzYTU1NDg4OGJmNzE2ZDQzYWVlYWMwZGMueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iOTU5OV9ZaWVsZDQyNS54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3NjMwOTMwLCJqdGkiOiIzZTc3ZjBiMy0zNTNkLTQ3MWUtYjQxMy04NTZhNmU4ZmE5Y2UiLCJpYXQiOjE3OTc1OTQ5MzAsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.D357lvGd1sG7yOVG01voALucEzOW8VRZSDm-Go6bl74",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_7d03b5a33a554888bf716d43aeeac0dc.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfN2QwM2I1YTMzYTU1NDg4OGJmNzE2ZDQzYWVlYWMwZGMueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iOTU5OV9ZaWVsZDQyNS54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3ODAxOTY5LCJqdGkiOiI3ZTI5NWE1Zi0wNzJiLTQxNDctOWMyNy0zMDhiMGJmZjE1ODciLCJpYXQiOjE3OTc3NjU5NjksImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.qKiN6hGQFMGi-k_nH0aeh2sOOLQILxbg3kP1__5zwWg",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -4503,7 +4559,7 @@
     },
     {
      "text": "520004896_b17010_Yield326.xlsx",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_dc844d2d040e4020a8e23840cb10277f.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZGM4NDRkMmQwNDBlNDAyMGE4ZTIzODQwY2IxMDI3N2YueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iMTcwMTBfWWllbGQzMjYueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMDg3MCwianRpIjoiNTg0MDE5MjQtZmIzYy00MzRmLTkyNzQtMzBiNDFmYTVjMmI1IiwiaWF0IjoxNzk3NTk0ODcwLCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.CQoF6GQTVSK17aYGwsQRqvyXljOasQK1GVk4fvGneRw",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_dc844d2d040e4020a8e23840cb10277f.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZGM4NDRkMmQwNDBlNDAyMGE4ZTIzODQwY2IxMDI3N2YueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IjUyMDAwNDg5Nl9iMTcwMTBfWWllbGQzMjYueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMTkwNiwianRpIjoiMzcwM2VlNWYtZGE5NC00ZDYyLWFkYzQtMjc4MTcwY2ViZTk4IiwiaWF0IjoxNzk3NzY1OTA2LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.NwkpSTHWXRFU94Z8vspQNIi05OoFLWLwGmvjg9a0cYs",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -4672,7 +4728,7 @@
    "items": [
     {
      "text": "הצהרה מראש על מדיניות השקעה צפויה -מגדל גמל להשקעה - לשנת 2026 (אוגוסט 2026) להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_0590038b88524b0c89ba33a90da60b6f.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfMDU5MDAzOGI4ODUyNGIwYzg5YmEzM2E5MGRhNjBiNmYueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkhhdHphcmF0IG1pZ2RhbCBHZW1lbCBMZWhhc2hrYWEgQVVHIDIwMjZfViAtIEFDQy54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3NjMxMDc2LCJqdGkiOiIxMTQ1NmQ1NC0yZWVmLTRjOTAtYjA2NC0xMDAxOWFhODQ3ODQiLCJpYXQiOjE3OTc1OTUwNzYsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.qPmmr5z0Yh7ClRtHEpumQmXL0e_cnMeu9F_SZYpNZVU",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_0590038b88524b0c89ba33a90da60b6f.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfMDU5MDAzOGI4ODUyNGIwYzg5YmEzM2E5MGRhNjBiNmYueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkhhdHphcmF0IG1pZ2RhbCBHZW1lbCBMZWhhc2hrYWEgQVVHIDIwMjZfViAtIEFDQy54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3ODAyMTI0LCJqdGkiOiI0NzY0MzAxNS01MWJkLTQ2ZWYtYjhkZi02MGU4ODhhNmI4YjAiLCJpYXQiOjE3OTc3NjYxMjQsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.ZaQl9OpReeU7c9vP2-GI-sFU-1sC0d4gaxWeryeBAQg",
      "year": "2026",
      "iframe": false,
      "doc": true,
@@ -4680,7 +4736,7 @@
     },
     {
      "text": "הצהרה מראש על מדיניות השקעה צפויה - מקפת - לשנת 2026 (ינואר 2026) להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_45531cec9a864d5aada46290ecdbfde4.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfNDU1MzFjZWM5YTg2NGQ1YWFkYTQ2MjkwZWNkYmZkZTQueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkhhdHphcmF0IE1pZ2RhbCBNYWtlZmV0IFBlbnNpb24gamFuIDIwMjZfUC54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3NjMxMDc5LCJqdGkiOiIzMjg1OWJlNS0yYWEzLTQ4MjAtYTJlOS1lYTIyNmZkNzNjYzAiLCJpYXQiOjE3OTc1OTUwNzksImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.Mxf9eTvqSM1hHdMjBRIOAdyGL7NmpviEBl8K2DfExXQ",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_45531cec9a864d5aada46290ecdbfde4.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfNDU1MzFjZWM5YTg2NGQ1YWFkYTQ2MjkwZWNkYmZkZTQueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkhhdHphcmF0IE1pZ2RhbCBNYWtlZmV0IFBlbnNpb24gamFuIDIwMjZfUC54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3ODAyMTI4LCJqdGkiOiJhOTRmZTJkYS0yYWViLTRmZDQtYjAyYS1lNjQ3NDllODZjZmIiLCJpYXQiOjE3OTc3NjYxMjgsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.SA7fwdDvahP0J3XHMavJB1KXzyLUKsZKFK2FX5cfgYc",
      "year": "2026",
      "iframe": false,
      "doc": true,
@@ -4688,7 +4744,7 @@
     },
     {
      "text": "הצהרה מראש על מדיניות השקעה צפויה - מקפת - לשנת 2026 (ינואר 2026) להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/ebf348_561c9883dc174aac8e0888d2bfa00e55.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC9lYmYzNDhfNTYxYzk4ODNkYzE3NGFhYzhlMDg4OGQyYmZhMDBlNTUueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkhhdHphcmF0IE1pZ2RhbCBNYWtlZmV0IFBlbnNpb24gTWFyIDIwMjZfUC54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3NjMxMDgwLCJqdGkiOiJjMmY2YzUwYi05NjQ4LTQ2MjUtOTFmZi0wNGI3OTYxYWZhYWMiLCJpYXQiOjE3OTc1OTUwODAsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.J32LSl70sTni-H490oH_I0vRQsZmKHO90cCt1gig9Os",
+     "href": "https://download-files.wixmp.com/ugd/ebf348_561c9883dc174aac8e0888d2bfa00e55.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC9lYmYzNDhfNTYxYzk4ODNkYzE3NGFhYzhlMDg4OGQyYmZhMDBlNTUueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkhhdHphcmF0IE1pZ2RhbCBNYWtlZmV0IFBlbnNpb24gTWFyIDIwMjZfUC54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3ODAyMTI5LCJqdGkiOiIyMjg5ZDUxZi03ZGRmLTQwODMtOGU5OS00ZjUyNWI2ZTgwNzAiLCJpYXQiOjE3OTc3NjYxMjksImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.cp4Ae62ryHKEyrTL6Ef5Nct0yGPlkpaAlob2z7KVJjE",
      "year": "2026",
      "iframe": false,
      "doc": true,
@@ -4696,7 +4752,7 @@
     },
     {
      "text": "הצהרה מראש על מדיניות השקעה צפויה - מקפת - לשנת 2026 (יולי 2026) להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/ebf348_d096631b9be5447aab4599fa915c73bc.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC9lYmYzNDhfZDA5NjYzMWI5YmU1NDQ3YWFiNDU5OWZhOTE1YzczYmMueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkhhdHphcmF0IE1pZ2RhbCBNYWtlZmV0IFBlbnNpb24gSlVMIDIwMjZfUCAtIEFDQy54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3NjMxMDc3LCJqdGkiOiJkZDc1ZWVmZS00NDQ0LTQxNDYtODYzOC1iZTRlY2JiMGJhNmYiLCJpYXQiOjE3OTc1OTUwNzcsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.MzneoGvhl7f6eJKvXyh6YzNbAUvTUHjJ2fDEslZajlI",
+     "href": "https://download-files.wixmp.com/ugd/ebf348_d096631b9be5447aab4599fa915c73bc.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC9lYmYzNDhfZDA5NjYzMWI5YmU1NDQ3YWFiNDU5OWZhOTE1YzczYmMueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkhhdHphcmF0IE1pZ2RhbCBNYWtlZmV0IFBlbnNpb24gSlVMIDIwMjZfUCAtIEFDQy54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3ODAyMTI2LCJqdGkiOiJmNGNhOTNjYy1hYzE0LTRkNWItYjM4Mi01ZDFhNzIwYjNmODgiLCJpYXQiOjE3OTc3NjYxMjYsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.c8uXEgrbygziNWuxn79wleWSSm78YOwbXFPSj1X6GUE",
      "year": "2026",
      "iframe": false,
      "doc": true,
@@ -4704,7 +4760,7 @@
     },
     {
      "text": "הצהרה מראש על מדיניות השקעה צפויה - מקפת - לשנת 2026 (אוגוסט 2026) להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_9750569da81a434ca9d8c5a213a9960c.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfOTc1MDU2OWRhODFhNDM0Y2E5ZDhjNWEyMTNhOTk2MGMueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkhhdHphcmF0IE1pZ2RhbCBNYWtlZmV0IFBlbnNpb24gQVVHIDIwMjZfViAtIEFDQy54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3NjMxMDc1LCJqdGkiOiJiNjJjMDNkNi0xOTY3LTQ5OTctOWUwMy1jNGQ1OTMyZThiNzUiLCJpYXQiOjE3OTc1OTUwNzUsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.y-NIeujJ22rCmuoHxV8B92x-K-CgLQOWCd1xjIZBjD0",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_9750569da81a434ca9d8c5a213a9960c.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfOTc1MDU2OWRhODFhNDM0Y2E5ZDhjNWEyMTNhOTk2MGMueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkhhdHphcmF0IE1pZ2RhbCBNYWtlZmV0IFBlbnNpb24gQVVHIDIwMjZfViAtIEFDQy54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3ODAyMTIzLCJqdGkiOiJmODc5YTA0Yi1lNzk4LTQwZmMtYTc4Zi03MDFkYzAzYTY3NGYiLCJpYXQiOjE3OTc3NjYxMjMsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.GxqkBglaFbg6pND7PU0K0sC8xayphdrdnn0MmImWLz4",
      "year": "2026",
      "iframe": false,
      "doc": true,
@@ -4712,7 +4768,7 @@
     },
     {
      "text": "הצהרה מראש על מדיניות השקעה צפויה - מקפת - לשנת 2026 (אוגוסט 2026) להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_9750569da81a434ca9d8c5a213a9960c.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfOTc1MDU2OWRhODFhNDM0Y2E5ZDhjNWEyMTNhOTk2MGMueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkhhdHphcmF0IE1pZ2RhbCBNYWtlZmV0IFBlbnNpb24gQVVHIDIwMjZfViAtIEFDQy54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3NjMxMDc5LCJqdGkiOiI3ODg5M2M2OC0zZThhLTQ5MGEtODZiOS04MzhmY2FmYjcwZjciLCJpYXQiOjE3OTc1OTUwNzksImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.vw9pn_2bHHyENzWWe4OIXNhVvN8qgOu8gYVQ0Jrd9K4",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_9750569da81a434ca9d8c5a213a9960c.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfOTc1MDU2OWRhODFhNDM0Y2E5ZDhjNWEyMTNhOTk2MGMueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkhhdHphcmF0IE1pZ2RhbCBNYWtlZmV0IFBlbnNpb24gQVVHIDIwMjZfViAtIEFDQy54bHN4IiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3ODAyMTI3LCJqdGkiOiJiOGY2ZGQwNi1lMmMxLTRmZGYtYTkwNS02MGExNmRhNTcwNTIiLCJpYXQiOjE3OTc3NjYxMjcsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.BZgGkTtAOZbHgWFGzs5hPj9nGIIKW8Now-SheSQnAY0",
      "year": "2026",
      "iframe": false,
      "doc": true,
@@ -4720,7 +4776,7 @@
     },
     {
      "text": "הצהרה מראש על מדיניות השקעה צפויה - מגדל תגמולים - לשנת 2026 (אוגוסט 2026) להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_9a9b356fb1384e13933c580b5a135c29.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfOWE5YjM1NmZiMTM4NGUxMzkzM2M1ODBiNWExMzVjMjkueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkhhdHphcmF0IE1pZ2RhbCBUYWdtdWxpbSBBVUcgMjAyNl9WIC0gQUNDLnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc2MzEwNzcsImp0aSI6IjUwY2FmMzNiLTY1N2YtNDhlZS1iMjdkLWJmMDRmMGQyMjVhNyIsImlhdCI6MTc5NzU5NTA3NywiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.A-xuA1zeCeb8Bq0VZ8rLT5ymQQ47zpbsk8x2Cr3LloY",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_9a9b356fb1384e13933c580b5a135c29.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfOWE5YjM1NmZiMTM4NGUxMzkzM2M1ODBiNWExMzVjMjkueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkhhdHphcmF0IE1pZ2RhbCBUYWdtdWxpbSBBVUcgMjAyNl9WIC0gQUNDLnhsc3giLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDIxMjUsImp0aSI6ImI3ZGUyNWZmLTRhZmQtNDE3Yy04OGY3LTA1NjJmNDJjODc3NCIsImlhdCI6MTc5Nzc2NjEyNSwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.MPIGvnAFi8WTwmYTU-SJPf71-o62eWFspcGfXaWOjew",
      "year": "2026",
      "iframe": false,
      "doc": true,
@@ -4728,7 +4784,7 @@
     },
     {
      "text": "הצהרה מראש על מדיניות השקעה צפויה - מגדל השתלמות - לשנת 2026 (יולי 2026) להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/ebf348_dcc6cb4e1e554249b4dab1623d2fc9ec.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC9lYmYzNDhfZGNjNmNiNGUxZTU1NDI0OWI0ZGFiMTYyM2QyZmM5ZWMueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkhhdHphcmF0IE1pZ2RhbCBIaXNodGFsbXV0IEpVTCAyMDI2X1AgLSBBQ0MueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMTA3OCwianRpIjoiOTQyMDhmMDQtOTQ5Yy00ZmVjLTliNTAtZWExMDI1ZWMwN2ZhIiwiaWF0IjoxNzk3NTk1MDc4LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.DYFnJf956YpgGF2-UarhJOKFcsFJolTyaN57WxwbXj0",
+     "href": "https://download-files.wixmp.com/ugd/ebf348_dcc6cb4e1e554249b4dab1623d2fc9ec.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC9lYmYzNDhfZGNjNmNiNGUxZTU1NDI0OWI0ZGFiMTYyM2QyZmM5ZWMueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkhhdHphcmF0IE1pZ2RhbCBIaXNodGFsbXV0IEpVTCAyMDI2X1AgLSBBQ0MueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMjEyNywianRpIjoiMTA3YWI1MTctMDIyMS00OThjLTg2NjktNTgwNjc4NDhhNzFlIiwiaWF0IjoxNzk3NzY2MTI3LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.u4tBOYL7qFoIp9PsTL8Kde-qBJEj7AkDbzG75VEEK0k",
      "year": "2026",
      "iframe": false,
      "doc": true,
@@ -4736,7 +4792,7 @@
     },
     {
      "text": "הצהרה מראש על מדיניות השקעה צפויה - מגדל השתלמות - לשנת 2026 (אוגוסט 2026) להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_8328e117254642f6a747d82e4611c4da.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfODMyOGUxMTcyNTQ2NDJmNmE3NDdkODJlNDYxMWM0ZGEueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkhhdHphcmF0IE1pZ2RhbCBIaXNodGFsbXV0IEFVRyAyMDI2X1YgLSBBQ0MueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMTA3NSwianRpIjoiYTJhN2RhZGEtNGE0YS00M2VlLWIxZWQtMzExNzIxNjJlNzlmIiwiaWF0IjoxNzk3NTk1MDc1LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.zBXJ541xAiUMC6zuIOh8QtR8ofIoanSOpdXfSytWHdg",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_8328e117254642f6a747d82e4611c4da.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfODMyOGUxMTcyNTQ2NDJmNmE3NDdkODJlNDYxMWM0ZGEueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkhhdHphcmF0IE1pZ2RhbCBIaXNodGFsbXV0IEFVRyAyMDI2X1YgLSBBQ0MueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMjEyMywianRpIjoiZGJkNWE1MDQtNTNhNC00MTY5LTg1YWItMThiNWM4NGUzN2MxIiwiaWF0IjoxNzk3NzY2MTIzLCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.yx9vVEPUDkP-f9Ic7YZqaLX3zxEGBArUtLS-t-JhWN0",
      "year": "2026",
      "iframe": false,
      "doc": true,
@@ -4744,7 +4800,7 @@
     },
     {
      "text": "הצהרה מראש על מדיניות השקעה צפויה - יוזמה - לשנת 2026 (ינואר 2026) להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_68cc7eba35f4472f9db9deb3f56096e9.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfNjhjYzdlYmEzNWY0NDcyZjlkYjlkZWIzZjU2MDk2ZTkueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkhhdHphcmF0IFlvem1hIEphbiAyMDI2X1AueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMTA4MSwianRpIjoiM2MyMDY0OWItM2ViOC00N2E5LWJmYjEtNGE4NDFlZjcwZGNjIiwiaWF0IjoxNzk3NTk1MDgxLCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.KfAu9q2Q-hG2cUmPBYIyDu2T1M-TymCTNaT1hvlvXb0",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_68cc7eba35f4472f9db9deb3f56096e9.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfNjhjYzdlYmEzNWY0NDcyZjlkYjlkZWIzZjU2MDk2ZTkueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkhhdHphcmF0IFlvem1hIEphbiAyMDI2X1AueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMjEyOSwianRpIjoiOWI3Y2Y0ZjgtNjVmNi00N2VlLWFlN2QtYzQ2MTQxZGFmYjdkIiwiaWF0IjoxNzk3NzY2MTI5LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.UamIT76gl0bWzva7RMA2MjQusdOs6SFPNRd-dgsZw6Y",
      "year": "2026",
      "iframe": false,
      "doc": true,
@@ -4960,7 +5016,7 @@
     },
     {
      "text": "Hatzarat Migdal Hishtalmut AUG 2026_V - ACC.xlsx",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_8328e117254642f6a747d82e4611c4da.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfODMyOGUxMTcyNTQ2NDJmNmE3NDdkODJlNDYxMWM0ZGEueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkhhdHphcmF0IE1pZ2RhbCBIaXNodGFsbXV0IEFVRyAyMDI2X1YgLSBBQ0MueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMTAyMSwianRpIjoiOTNjNGM4YTUtZDM1Yy00NmM0LWIzNmItNjE1MmNmZWU5ZGViIiwiaWF0IjoxNzk3NTk1MDIxLCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.N9goJY21A4HIIwwHcRNnLy4QGQtA6YBRgBTdtaR15B0",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_8328e117254642f6a747d82e4611c4da.xlsx?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfODMyOGUxMTcyNTQ2NDJmNmE3NDdkODJlNDYxMWM0ZGEueGxzeCJ9XV0sImRpcyI6eyJmaWxlbmFtZSI6IkhhdHphcmF0IE1pZ2RhbCBIaXNodGFsbXV0IEFVRyAyMDI2X1YgLSBBQ0MueGxzeCIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMjA2OCwianRpIjoiZjczYWY0YTktNWMyYS00YzE0LTkxMjYtNjA5Yjc0OTExYTRhIiwiaWF0IjoxNzk3NzY2MDY4LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.SsEl5N1s-339lLnxbkS1k686kxxs4WV_HLFCmFTEHGI",
      "year": "2026",
      "iframe": false,
      "doc": true,
@@ -5576,7 +5632,7 @@
     },
     {
      "text": "הצהרה מראש על מדיניות השקעה צפויה לשנת 2020 (ינואר 2020) מיום 30.01.2020 להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/5adfdb_b0be41a52d0f495591552cf82c807574.xls?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81YWRmZGJfYjBiZTQxYTUyZDBmNDk1NTkxNTUyY2Y4MmM4MDc1NzQueGxzIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiaW52ZXN0bWVudF9wb2xpY3lfbWFrZWZldDAxMjAyMC54bHMiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc2MzEwODIsImp0aSI6ImRiOWU3NmI5LWU1OTQtNDlkYi1iNzMzLTJhNTk3OTNkODg3ZSIsImlhdCI6MTc5NzU5NTA4MiwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.91sSBjuTY5Rd4fL48N2nfhXfH4M4Fix7aI3zDyGc0ig",
+     "href": "https://download-files.wixmp.com/ugd/5adfdb_b0be41a52d0f495591552cf82c807574.xls?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81YWRmZGJfYjBiZTQxYTUyZDBmNDk1NTkxNTUyY2Y4MmM4MDc1NzQueGxzIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiaW52ZXN0bWVudF9wb2xpY3lfbWFrZWZldDAxMjAyMC54bHMiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDIxMzAsImp0aSI6ImNmMmI3ODQ1LTMwNWYtNGFmOS1hNTczLTBmMjc5M2E0NTkzMyIsImlhdCI6MTc5Nzc2NjEzMCwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.y7BtB93zybJhaegnYE4E8phheunidF-lZZRJHkeae0w",
      "year": "2020",
      "iframe": false,
      "doc": true,
@@ -5589,11 +5645,11 @@
      "iframe": false,
      "doc": true,
      "internal": true,
-     "local": "/home/runner/work/_temp/policy_dl/1013943168_hatzhara_makefet.xls"
+     "local": "/home/runner/work/_temp/policy_dl/5017398815_hatzhara_makefet.xls"
     },
     {
      "text": "הצהרה מראש על מדיניות השקעה צפויה לשנת 2020 (אפריל 2020) מיום 13.04.2020 להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/5adfdb_a965ef6d1c834483a03eb6127a9a35e0.xls?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81YWRmZGJfYTk2NWVmNmQxYzgzNDQ4M2EwM2ViNjEyN2E5YTM1ZTAueGxzIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiaGF0emhhcmFfbWFrZWZldC54bHMiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc2MzEwODIsImp0aSI6IjNjZDQ4OWM4LTcyNjEtNGEzZi04ODhhLTVkNGIyYTQ5NmI1OSIsImlhdCI6MTc5NzU5NTA4MiwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.i7fbzBvWjFVofk2-QeQMkPh87dQrdogQSo5YQ9KCBNA",
+     "href": "https://download-files.wixmp.com/ugd/5adfdb_a965ef6d1c834483a03eb6127a9a35e0.xls?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81YWRmZGJfYTk2NWVmNmQxYzgzNDQ4M2EwM2ViNjEyN2E5YTM1ZTAueGxzIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiaGF0emhhcmFfbWFrZWZldC54bHMiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDIxMzEsImp0aSI6Ijg2MGIwOWM0LWZhYjQtNDFiNi1hYmRjLTQ3NmQ1ODA4MDA2MCIsImlhdCI6MTc5Nzc2NjEzMSwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.eIMETw97MlwKi41LBUZJsaB9tqcLnqYgl_7-OWOEH_M",
      "year": "2020",
      "iframe": false,
      "doc": true,
@@ -6271,7 +6327,7 @@
    "product": "פנסיה+גמל+ביטוח",
    "status": 200,
    "method": "requests",
-   "text_hash": "5b62142e89c7a12397398820b89500caaab2e58f",
+   "text_hash": "11da7ffa9c21cede29c08484dc5db6e4843b79f8",
    "text_head": "קרן השתלמות top of page Close פתח תפריט ניווט כניסה למגדל שלי - Close חסכון אישי והשקעות חסכון פנסיוני ביטוחים תביעות שירותים פעולות אני רוצה לקבל הצעה אונליין ביטוח רכב חסכון פנסיוני ביטח דירה ביטוח נסיעות לחו\"ל התנתקות עברית Close עברית English Close Menu Close חיסכון אישי והשקעות ​ ​ חיסכון פנסיוני ​ ​ ביטוחים ​ ​ תביעות ​ ​ שירותים ​ ​ פעולות ​ ​ Menu Close כניסה לפורטלים מעסיקים ועסקים מפתחים- בנקאות פתוחה סוכנים מגדל CONNECT קשרי משקיעים מעסיקים ועסקים מפתחים- בנקאות פתוחה סוכנים מגדל CONNECT קשרי משקיעים Menu Close עברית English עברית English עברית Menu Close מעסיקים ועסקים מפתחים- בנקא",
    "items": [
     {
@@ -6331,6 +6387,14 @@
      "internal": true
     },
     {
+     "text": "מעסיקים - כל הסיבות לפתיחת קרן השתלמות לעובדים שלכם",
+     "href": "https://www.migdal.co.il/articles/beneficial-also-for-employers",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
      "text": "מעניין, ספרו לי עוד",
      "href": "https://my.migdal.co.il/pensionary-savings/advanced-study-funds/taxation-advanced-study-funds",
      "year": null,
@@ -6363,6 +6427,14 @@
      "internal": true
     },
     {
+     "text": "דאגו לעצמכם לתקופת הפנסיה - הכול על קרן השתלמות לעצמאים",
+     "href": "https://www.migdal.co.il/articles/self-employed",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
      "text": "בית השקעות מגדל שוקי הון",
      "href": "https://www.msh.co.il",
      "year": null,
@@ -6385,6 +6457,14 @@
      "iframe": false,
      "doc": false,
      "internal": true
+    },
+    {
+     "text": "5 מיתוסים פיננסיים על השקעה וחיסכון",
+     "href": "https://www.migdal.co.il/articles/five-miths-about-savigns-and-investments",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
     }
    ]
   },
@@ -6392,7 +6472,7 @@
    "product": "פנסיה+ביטוח",
    "status": 200,
    "method": "requests",
-   "text_hash": "5d10a4e0064bd0dcd1cc9947d7b52d41a0a1f20e",
+   "text_hash": "dac4c59bb645e543482b90edbe9580c791bad709",
    "text_head": "לובי השקעות | Migdal top of page Close פתח תפריט ניווט כניסה למגדל שלי - Close חסכון אישי והשקעות חסכון פנסיוני ביטוחים תביעות שירותים פעולות אני רוצה לקבל הצעה אונליין ביטוח רכב חסכון פנסיוני ביטח דירה ביטוח נסיעות לחו\"ל התנתקות עברית Close עברית English Close Menu Close חיסכון אישי והשקעות ​ ​ חיסכון פנסיוני ​ ​ ביטוחים ​ ​ תביעות ​ ​ שירותים ​ ​ פעולות ​ ​ Menu Close כניסה לפורטלים מעסיקים ועסקים מפתחים- בנקאות פתוחה סוכנים מגדל CONNECT קשרי משקיעים מעסיקים ועסקים מפתחים- בנקאות פתוחה סוכנים מגדל CONNECT קשרי משקיעים Menu Close עברית English עברית English עברית Menu Close מעסיקים ועסקים מפת",
    "items": [
     {
@@ -6446,6 +6526,14 @@
     {
      "text": "קופת גמל להשקעה",
      "href": "https://www.migdal.co.il/product-lobby/provident-fund-for-investment",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "מהפכת הבינה המלאכותית - איך תשפיע מהפכת הבינה המלאכותית על שוק ההשקעות?",
+     "href": "https://www.migdal.co.il/articles/generative-ai",
      "year": null,
      "iframe": false,
      "doc": false,
@@ -6513,12 +6601,20 @@
    "product": "פנסיה+ביטוח",
    "status": 200,
    "method": "requests",
-   "text_hash": "3d48a9f96527a8265771cb7410f152ad600e3bfd",
+   "text_hash": "f4e77ea061b473a185996d0ce63417a4cb615dff",
    "text_head": "קרנות פנסיה: פתיחת קרן פנסיה בתהליך אונליין קצר - מגדל top of page Close פתח תפריט ניווט כניסה למגדל שלי - Close חסכון אישי והשקעות חסכון פנסיוני ביטוחים תביעות שירותים פעולות אני רוצה לקבל הצעה אונליין ביטוח רכב חסכון פנסיוני ביטח דירה ביטוח נסיעות לחו\"ל התנתקות עברית Close עברית English Close Menu Close חיסכון אישי והשקעות ​ ​ חיסכון פנסיוני ​ ​ ביטוחים ​ ​ תביעות ​ ​ שירותים ​ ​ פעולות ​ ​ Menu Close כניסה לפורטלים מעסיקים ועסקים מפתחים- בנקאות פתוחה סוכנים מגדל CONNECT קשרי משקיעים מעסיקים ועסקים מפתחים- בנקאות פתוחה סוכנים מגדל CONNECT קשרי משקיעים Menu Close עברית English עברית English ע",
    "items": [
     {
      "text": "קרן פנסיה משלימה",
      "href": "https://www.migdal.co.il/product-lobby/upplementary-pension-fund",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "קרן פנסיה לעצמאים",
+     "href": "https://www.migdal.co.il/articles/advantages-for-self-employed",
      "year": null,
      "iframe": false,
      "doc": false,
@@ -6581,6 +6677,22 @@
      "internal": true
     },
     {
+     "text": "פנסיה לעצמאים וחיסכון פנסיוני לעצמאים",
+     "href": "https://www.migdal.co.il/articles/pension-and-savings",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "מקפת אישית או משלימה - איזו קרן פנסיה מתאימה לכם?",
+     "href": "https://www.migdal.co.il/articles/personal-vs-complementary",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
      "text": "מעניין, ספרו לי עוד",
      "href": "https://www.migdal.co.il/regulations/taxation-pension",
      "year": null,
@@ -6613,6 +6725,14 @@
      "internal": true
     },
     {
+     "text": "מגדל מקפת - אחת מקרנות הפנסיה הגדולות והמובילות בישראל",
+     "href": "https://www.migdal.co.il/articles/makefet",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
      "text": "לפרטים נוספים",
      "href": "https://my.migdal.co.il/life-insurance/supplementary-to-pension",
      "year": null,
@@ -6629,6 +6749,14 @@
      "internal": true
     },
     {
+     "text": "טיפים לבחירת קרן פנסיה",
+     "href": "https://www.migdal.co.il/articles/choosing-a-pension-fund-tips",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
      "text": "חישוב עלות שנתית צפויה בשל דמי ניהול והוצאות ישירות",
      "href": "https://my.migdal.co.il/pension-funds/support/operating-fees",
      "year": null,
@@ -6637,8 +6765,48 @@
      "internal": true
     },
     {
+     "text": "חיסכון פנסיוני - מה חשוב לך?",
+     "href": "https://www.migdal.co.il/articles/what-is-important-to-you",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "חוק פנסיה חובה לעצמאים - כל מה שחשוב לדעת",
+     "href": "https://www.migdal.co.il/articles/mandatory-pension-law",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "התקבלת לעבודה? אלו הן הזכויות הפנסיוניות שלך",
+     "href": "https://www.migdal.co.il/articles/employees-pension-rights",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
      "text": "המדריך המלא להתמצאות בדוחות התקופתיים",
      "href": "https://my.migdal.co.il/support/quarterly-report-guide",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "דאגו לעצמכם: פנסיה לעצמאים עם הכנסה לכל החיים",
+     "href": "https://www.migdal.co.il/articles/pension-for-self-employed",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "דאגו לעצמכם לתקופת הפנסיה - הכול על קרן השתלמות לעצמאים",
+     "href": "https://www.migdal.co.il/articles/self-employed",
      "year": null,
      "iframe": false,
      "doc": false,
@@ -6671,6 +6839,14 @@
     {
      "text": "איחוד חשבונות קרנות פנסיה",
      "href": "https://my.migdal.co.il/makefet/pension-funds-consolidation?_gl=1*8jbvub*_gcl_au*OTIzNDY2MTE0LjE3NTA5MTgwNTQ.*_ga*MjAzMTMwMTg2Ni4xNzUwOTE4MDUw*_ga_PK7X7KDXKV*czE3NTA5MTgwNTEkbzEkZzEkdDE3NTA5MjE2MTckajEyJGwwJGgw",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "5 טיפים מנצחים למצטרפים חדשים לקרן פנסיה",
+     "href": "https://www.migdal.co.il/articles/tips-for-beginners-1",
      "year": null,
      "iframe": false,
      "doc": false,
@@ -7277,7 +7453,7 @@
    "product": "פנסיה+גמל+ביטוח",
    "status": 200,
    "method": "requests",
-   "text_hash": "792b5a79076ff3f7063aa5a70468aaf098889883",
+   "text_hash": "19edd1fb748d79e8070f4669671764d30d150fee",
    "text_head": "קופת גמל לעצמאיים של מגדל top of page Close פתח תפריט ניווט כניסה למגדל שלי - Close חסכון אישי והשקעות חסכון פנסיוני ביטוחים תביעות שירותים פעולות אני רוצה לקבל הצעה אונליין ביטוח רכב חסכון פנסיוני ביטח דירה ביטוח נסיעות לחו\"ל התנתקות עברית Close עברית English Close Menu Close חיסכון אישי והשקעות ​ ​ חיסכון פנסיוני ​ ​ ביטוחים ​ ​ תביעות ​ ​ שירותים ​ ​ פעולות ​ ​ Menu Close כניסה לפורטלים מעסיקים ועסקים מפתחים- בנקאות פתוחה סוכנים מגדל CONNECT קשרי משקיעים מעסיקים ועסקים מפתחים- בנקאות פתוחה סוכנים מגדל CONNECT קשרי משקיעים Menu Close עברית English עברית English עברית Menu Close מעסיקים ועסקי",
    "items": [
     {
@@ -7377,6 +7553,14 @@
      "internal": true
     },
     {
+     "text": "טיפים לבחירת קרן פנסיה",
+     "href": "https://www.migdal.co.il/articles/choosing-a-pension-fund-tips",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
      "text": "חישוב תשואות מסלולי השקעה",
      "href": "https://my.migdal.co.il/pensionary-savings/life-insurance/investment-tracks-yields",
      "year": null,
@@ -7387,6 +7571,14 @@
     {
      "text": "חישוב עלות שנתית צפויה בשל דמי ניהול והוצאות ישירות",
      "href": "https://my.migdal.co.il/pension-funds/support/operating-fees",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "התקבלת לעבודה? אלו הן הזכויות הפנסיוניות שלך",
+     "href": "https://www.migdal.co.il/articles/employees-pension-rights",
      "year": null,
      "iframe": false,
      "doc": false,
@@ -7419,6 +7611,14 @@
     {
      "text": "איחוד חשבונות קרנות פנסיה",
      "href": "https://my.migdal.co.il/makefet/pension-funds-consolidation?_gl=1*8jbvub*_gcl_au*OTIzNDY2MTE0LjE3NTA5MTgwNTQ.*_ga*MjAzMTMwMTg2Ni4xNzUwOTE4MDUw*_ga_PK7X7KDXKV*czE3NTA5MTgwNTEkbzEkZzEkdDE3NTA5MjE2MTckajEyJGwwJGgw",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "5 טיפים מנצחים למצטרפים חדשים לקרן פנסיה",
+     "href": "https://www.migdal.co.il/articles/tips-for-beginners-1",
      "year": null,
      "iframe": false,
      "doc": false,
@@ -8522,7 +8722,7 @@
    "product": "פנסיה+גמל+ביטוח",
    "status": 200,
    "method": "requests",
-   "text_hash": "e79cac27d8b368807f3b5afab22b39d7ef7b1fe2",
+   "text_hash": "8a811d9f6f0afe24837b7407db8b911b20670d9f",
    "text_head": "מדריך להעברת כספים בין קופות גמל - מגדל top of page Close פתח תפריט ניווט כניסה למגדל שלי - Close חסכון אישי והשקעות חסכון פנסיוני ביטוחים תביעות שירותים פעולות אני רוצה לקבל הצעה אונליין ביטוח רכב חסכון פנסיוני ביטח דירה ביטוח נסיעות לחו\"ל התנתקות עברית Close עברית English Close Menu Close חיסכון אישי והשקעות ​ ​ חיסכון פנסיוני ​ ​ ביטוחים ​ ​ תביעות ​ ​ שירותים ​ ​ פעולות ​ ​ Menu Close כניסה לפורטלים מעסיקים ועסקים מפתחים- בנקאות פתוחה סוכנים מגדל CONNECT קשרי משקיעים מעסיקים ועסקים מפתחים- בנקאות פתוחה סוכנים מגדל CONNECT קשרי משקיעים Menu Close עברית English עברית English עברית Menu Close",
    "items": [
     {
@@ -8765,11 +8965,11 @@
      "iframe": false,
      "doc": true,
      "internal": true,
-     "local": "/home/runner/work/_temp/policy_dl/8562020525_Migdal Combined Traded.pdf"
+     "local": "/home/runner/work/_temp/policy_dl/5584918530_Migdal Combined Traded.pdf"
     },
     {
      "text": "מגדל משולב סחיר להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_e2763585bf564cc688e41dcd062c2958.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZTI3NjM1ODViZjU2NGNjNjg4ZTQxZGNkMDYyYzI5NTgucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIENvbWJpbmVkIFRyYWRlZC5wZGYiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc2MzEyNTUsImp0aSI6ImU4YzA0MjY5LWFmNWUtNGJkNi05NGU2LWU1NDhlY2JmZTVhMyIsImlhdCI6MTc5NzU5NTI1NSwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.cARHG6IA_Gs0upaiGd_iB2aof9nl1PkKe4Uf0mnDcv8",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_e2763585bf564cc688e41dcd062c2958.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZTI3NjM1ODViZjU2NGNjNjg4ZTQxZGNkMDYyYzI5NTgucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIENvbWJpbmVkIFRyYWRlZC5wZGYiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDIzMTgsImp0aSI6ImI0ZDgyMWE2LWZiMDktNGI2MC04MDEzLWY2NGQ2NGEwNzk5MSIsImlhdCI6MTc5Nzc2NjMxOCwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.c6ISMjQV7jT4ILdks98-Z3sEfiUle3RiGPFgmUgT2xk",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -8777,7 +8977,7 @@
     },
     {
      "text": "מגדל מסלול עוקב מדדים - גמיש להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_4474399caacc4b2da08d9a7f2108639b.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfNDQ3NDM5OWNhYWNjNGIyZGEwOGQ5YTdmMjEwODYzOWIucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIEZsZXhpYmxlIFRyYWNraW5nIEluZGljZXMucGRmIiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3NjMxMjU0LCJqdGkiOiIwYzY5NTdjYy04YzI2LTQzMGYtOTUyYy1kYmUyZDYyMDEyNGEiLCJpYXQiOjE3OTc1OTUyNTQsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.TGqcolu6eA_yWHAr3Yt5yFy53uDb3Vfo7Zfenatc_uU",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_4474399caacc4b2da08d9a7f2108639b.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfNDQ3NDM5OWNhYWNjNGIyZGEwOGQ5YTdmMjEwODYzOWIucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIEZsZXhpYmxlIFRyYWNraW5nIEluZGljZXMucGRmIiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3ODAyMzE3LCJqdGkiOiJmZWMyNGYzYi1jZmE0LTQwYmEtYjlmNS01OGFhNjg3ODI4MzMiLCJpYXQiOjE3OTc3NjYzMTcsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.6bI3SOKM11NGZOlDYnSuP9jyGzq75Dw8izMa6PbsjjU",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -8785,7 +8985,7 @@
     },
     {
      "text": "מגדל מסלול עוקב מדדי אג\"ח להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_f7283d9932fe46d285208322bdd7cf48.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZjcyODNkOTkzMmZlNDZkMjg1MjA4MzIyYmRkN2NmNDgucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIEJvbmQgSW5kaWNlcyBUcmFja2luZy5wZGYiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc2MzEyNTEsImp0aSI6Ijg2NTIwZWI2LTQ2NzItNGZhNi05Y2E5LTZlZjU1YjNkMGEwZiIsImlhdCI6MTc5NzU5NTI1MSwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.q6oOJnEQs-i-UYch53mqq4v8NgUqEEGmFr3h4ykZi0Q",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_f7283d9932fe46d285208322bdd7cf48.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZjcyODNkOTkzMmZlNDZkMjg1MjA4MzIyYmRkN2NmNDgucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIEJvbmQgSW5kaWNlcyBUcmFja2luZy5wZGYiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDIzMTQsImp0aSI6IjMxMjI4MjUwLWUyNTMtNGY1Ny1hNDI0LWNjNzc3MjAzNDRjZSIsImlhdCI6MTc5Nzc2NjMxNCwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.D-j-1704Qz0YOsgeBEDmactU4Kdqh8nce6VoUF7C9rU",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -8793,7 +8993,7 @@
     },
     {
      "text": "מגדל מסלול מניות סחיר להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_9178e723187d4e3182f5d2cd85fde3b8.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfOTE3OGU3MjMxODdkNGUzMTgyZjVkMmNkODVmZGUzYjgucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIE1hcmtldGFibGUgRXF1aXRpZXMucGRmIiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3NjMxMjUyLCJqdGkiOiJhMTBmZWMxOS0yM2JiLTQ3MzAtOTRkYy1lZTc2MGM0NTg1M2EiLCJpYXQiOjE3OTc1OTUyNTIsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.QGV07LlrCJ-MiYmpubB77_ASDXWqxr19sDwDXoKTOhE",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_9178e723187d4e3182f5d2cd85fde3b8.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfOTE3OGU3MjMxODdkNGUzMTgyZjVkMmNkODVmZGUzYjgucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIE1hcmtldGFibGUgRXF1aXRpZXMucGRmIiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3ODAyMzE1LCJqdGkiOiI0YWE4ZDFjNS03MDU3LTRjNGEtYTYyYS02OWJlMjdkN2NmODUiLCJpYXQiOjE3OTc3NjYzMTUsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.yQLDDC4vcCq7KbN5T5VTHY7XYIWyU1lEm1nFry8XK-g",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -8801,7 +9001,7 @@
     },
     {
      "text": "מגדל מנוהל ע\"י מגדל שוקי הון - מסלול עוקב מדדי מניות להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_6705b234bf3c4297bd55267fe9b9d449.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfNjcwNWIyMzRiZjNjNDI5N2JkNTUyNjdmZTliOWQ0NDkucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIE1hbmFnZWQgYnkgTWlnZGFsIENhcGl0YWwgTWFya2V0cyAtIFRyYWNraW5nIEVxdWl0eSBJbmRpY2VzLnBkZiIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMTI1NCwianRpIjoiNTIxYWYzOGYtZmFhOC00YmJlLTlkODAtNmRjOTBhZGViNDIxIiwiaWF0IjoxNzk3NTk1MjU0LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.8DsXZ-3zZIxodP_p7E_L8KFkWnBKgHxw7hOLWM_Fymk",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_6705b234bf3c4297bd55267fe9b9d449.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfNjcwNWIyMzRiZjNjNDI5N2JkNTUyNjdmZTliOWQ0NDkucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIE1hbmFnZWQgYnkgTWlnZGFsIENhcGl0YWwgTWFya2V0cyAtIFRyYWNraW5nIEVxdWl0eSBJbmRpY2VzLnBkZiIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMjMxNywianRpIjoiM2Q4ZDg5MTctZGMyMi00ZGNlLWE0ZmQtOTZiNDc4NWM3YzEyIiwiaWF0IjoxNzk3NzY2MzE3LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.pXvZL6APrw06hwJG45fhZF0LkpNujkHvh2baunf4mAU",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -8809,7 +9009,7 @@
     },
     {
      "text": "מגדל מנוהל ע\"י מגדל שוקי הון - מסלול עוקב מדד s&p 500 להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_fea3f7abff1242138d95ded1acc9d2a9.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZmVhM2Y3YWJmZjEyNDIxMzhkOTVkZWQxYWNjOWQyYTkucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIE1hbmFnZWQgYnkgTWlnZGFsIENhcGl0YWwgTWFya2V0cyAtIFRyYWNraW5nIEluZGV4IFNQNTAwLnBkZiIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMTI1MywianRpIjoiMWZhNjdmMzktYzJiMi00MTVhLWI2ZjMtOTdlYjZlZDQwODgwIiwiaWF0IjoxNzk3NTk1MjUzLCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.blIdSq6mCrlLakZXtWW4pV1uVxMuEn91J7Nc0Snyffw",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_fea3f7abff1242138d95ded1acc9d2a9.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZmVhM2Y3YWJmZjEyNDIxMzhkOTVkZWQxYWNjOWQyYTkucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIE1hbmFnZWQgYnkgTWlnZGFsIENhcGl0YWwgTWFya2V0cyAtIFRyYWNraW5nIEluZGV4IFNQNTAwLnBkZiIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMjMxNiwianRpIjoiNjM4MzQyZDItYTVjMy00MWQ0LWExZWUtOWFiY2QyZDAwZDY0IiwiaWF0IjoxNzk3NzY2MzE2LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.2mXFeTmiPgZAv-s17eg4b4NBXdvnQ1lRGUVLTkHEbFc",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -9009,7 +9209,7 @@
     },
     {
      "text": "Migdal Bond Indices Tracking.pdf",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_f7283d9932fe46d285208322bdd7cf48.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZjcyODNkOTkzMmZlNDZkMjg1MjA4MzIyYmRkN2NmNDgucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIEJvbmQgSW5kaWNlcyBUcmFja2luZy5wZGYiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc2MzEyMDAsImp0aSI6IjNmNTllNjNhLWQ4ZmMtNGE2YS1iMTk4LTdmNGZlOTdmMzc5YiIsImlhdCI6MTc5NzU5NTIwMCwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.gPyescJYy3VwrsISPQ906wsAFE8OWu8bK65c1LcOFcE",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_f7283d9932fe46d285208322bdd7cf48.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZjcyODNkOTkzMmZlNDZkMjg1MjA4MzIyYmRkN2NmNDgucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIEJvbmQgSW5kaWNlcyBUcmFja2luZy5wZGYiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDIyNjEsImp0aSI6IjVkOGYyYTRkLTlhYmUtNGJhYS1hZTg2LTVhNmUwYzljOWVmMSIsImlhdCI6MTc5Nzc2NjI2MSwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.WMlE2MuYAydPe40mcUUdJJa0B381L4LMBAKRQ8sof1I",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -9199,11 +9399,11 @@
      "iframe": false,
      "doc": true,
      "internal": true,
-     "local": "/home/runner/work/_temp/policy_dl/4886607984_Migdal Combined Traded.pdf"
+     "local": "/home/runner/work/_temp/policy_dl/4974177_Migdal Combined Traded.pdf"
     },
     {
      "text": "מגדל משולב סחיר להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_e2763585bf564cc688e41dcd062c2958.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZTI3NjM1ODViZjU2NGNjNjg4ZTQxZGNkMDYyYzI5NTgucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIENvbWJpbmVkIFRyYWRlZC5wZGYiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc2MzE1MTYsImp0aSI6IjJmZjhmYjEwLTNjODAtNDU5NC1iOTYwLTA3ZGI2ODRmOTE2NSIsImlhdCI6MTc5NzU5NTUxNiwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ._1uMUHU1rIxSa62R5zLJlLjO6apuxe_XZtYkE1AIX5I",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_e2763585bf564cc688e41dcd062c2958.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZTI3NjM1ODViZjU2NGNjNjg4ZTQxZGNkMDYyYzI5NTgucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIENvbWJpbmVkIFRyYWRlZC5wZGYiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDI1ODYsImp0aSI6IjVmNzBjOGUyLTU0YmItNGFjNi05YTQ0LTkxNjZiZDBkOTE5ZCIsImlhdCI6MTc5Nzc2NjU4NiwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.y22FsqUSC1dL6_BKrURmMIYHS42NCd9RAacEuLj_VBM",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -9211,7 +9411,7 @@
     },
     {
      "text": "מגדל מסלול עוקב מדדים - גמיש להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_4474399caacc4b2da08d9a7f2108639b.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfNDQ3NDM5OWNhYWNjNGIyZGEwOGQ5YTdmMjEwODYzOWIucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIEZsZXhpYmxlIFRyYWNraW5nIEluZGljZXMucGRmIiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3NjMxNTE1LCJqdGkiOiI0NTE2NzdmNy02OGMwLTQ5ZjEtOTUyYS0zZThlMDBkNzZhNTciLCJpYXQiOjE3OTc1OTU1MTUsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.SRLtbpIZjSKSxKLw8y6k_8kWzNrcNpreE0Zw1eWB5-0",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_4474399caacc4b2da08d9a7f2108639b.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfNDQ3NDM5OWNhYWNjNGIyZGEwOGQ5YTdmMjEwODYzOWIucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIEZsZXhpYmxlIFRyYWNraW5nIEluZGljZXMucGRmIiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3ODAyNTg2LCJqdGkiOiIxYjc4NTgzMy01YTU4LTQ5NWQtOGNmYi1iZWRjZDQ1NTlhMjQiLCJpYXQiOjE3OTc3NjY1ODYsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.ZHLoUi8eNB9LkXC7kFLrwZWQCpJzErJsSPhoRM47AyY",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -9219,7 +9419,7 @@
     },
     {
      "text": "מגדל מסלול עוקב מדדי אג\"ח להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_f7283d9932fe46d285208322bdd7cf48.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZjcyODNkOTkzMmZlNDZkMjg1MjA4MzIyYmRkN2NmNDgucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIEJvbmQgSW5kaWNlcyBUcmFja2luZy5wZGYiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc2MzE1MTIsImp0aSI6IjViNmVkMzk5LTAyYWMtNDU4Mi1iODRiLTgwM2YxOTE3ZDIxMiIsImlhdCI6MTc5NzU5NTUxMiwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.gihVjlEaK8L92YSAby02ghlhTyNUahFtSljTDg046uQ",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_f7283d9932fe46d285208322bdd7cf48.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZjcyODNkOTkzMmZlNDZkMjg1MjA4MzIyYmRkN2NmNDgucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIEJvbmQgSW5kaWNlcyBUcmFja2luZy5wZGYiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDI1ODMsImp0aSI6IjUwYmQ3OTBkLTUzMjktNDE1Yi1iMjI4LWYxZTZkMjRiZjQ0NSIsImlhdCI6MTc5Nzc2NjU4MywiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.-inatVK-pat1TxWOLB2VJ9JsrTDIZ-sMlGHwnlMhwf8",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -9227,7 +9427,7 @@
     },
     {
      "text": "מגדל מסלול מניות סחיר להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_9178e723187d4e3182f5d2cd85fde3b8.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfOTE3OGU3MjMxODdkNGUzMTgyZjVkMmNkODVmZGUzYjgucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIE1hcmtldGFibGUgRXF1aXRpZXMucGRmIiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3NjMxNTEzLCJqdGkiOiJjNGZmNWQyMy1hZjAyLTRlNmUtODdjYS03YTU4N2ExNDI5OTciLCJpYXQiOjE3OTc1OTU1MTMsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.jeh1OdEhT98SKv5PdRhdEDNZRvDTFyA8HatVfvKktKk",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_9178e723187d4e3182f5d2cd85fde3b8.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfOTE3OGU3MjMxODdkNGUzMTgyZjVkMmNkODVmZGUzYjgucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIE1hcmtldGFibGUgRXF1aXRpZXMucGRmIiwidHlwZSI6ImF0dGFjaG1lbnQifSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXSwiZXhwIjoxNzk3ODAyNTg0LCJqdGkiOiI2ZTBmMThiYy0zMDUwLTRkOGEtYWNlNi1jZjg3Y2VlOGMzNjEiLCJpYXQiOjE3OTc3NjY1ODQsImlzcyI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIiLCJzdWIiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIn0.OT3buuI1vsZo4OTTNT3pL4NiwSaiE2vyXt4M6XufdXc",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -9235,7 +9435,7 @@
     },
     {
      "text": "מגדל מנוהל ע\"י מגדל שוקי הון - מסלול עוקב מדדי מניות להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_6705b234bf3c4297bd55267fe9b9d449.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfNjcwNWIyMzRiZjNjNDI5N2JkNTUyNjdmZTliOWQ0NDkucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIE1hbmFnZWQgYnkgTWlnZGFsIENhcGl0YWwgTWFya2V0cyAtIFRyYWNraW5nIEVxdWl0eSBJbmRpY2VzLnBkZiIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMTUxNCwianRpIjoiNTgxNjdlZjAtZjU2My00Mzg2LTk2MTgtYmVjYTJlYzQwYTEwIiwiaWF0IjoxNzk3NTk1NTE0LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.cVcyJLhpsaxNqcuvyCwPMrzJipqtaHNT5oA9x0Bhk3M",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_6705b234bf3c4297bd55267fe9b9d449.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfNjcwNWIyMzRiZjNjNDI5N2JkNTUyNjdmZTliOWQ0NDkucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIE1hbmFnZWQgYnkgTWlnZGFsIENhcGl0YWwgTWFya2V0cyAtIFRyYWNraW5nIEVxdWl0eSBJbmRpY2VzLnBkZiIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMjU4NSwianRpIjoiODYwMTA4MzctZTY3MC00YmJmLWJmNmQtM2FjNGRkY2ZiODQyIiwiaWF0IjoxNzk3NzY2NTg1LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.wgOrpz1HXDk7E4-9uh0LXhQgH87e_BImaG-RQrOtack",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -9243,7 +9443,7 @@
     },
     {
      "text": "מגדל מנוהל ע\"י מגדל שוקי הון - מסלול עוקב מדד s&p 500 להורדה להורדה להורדה",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_fea3f7abff1242138d95ded1acc9d2a9.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZmVhM2Y3YWJmZjEyNDIxMzhkOTVkZWQxYWNjOWQyYTkucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIE1hbmFnZWQgYnkgTWlnZGFsIENhcGl0YWwgTWFya2V0cyAtIFRyYWNraW5nIEluZGV4IFNQNTAwLnBkZiIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzYzMTUxNCwianRpIjoiNmMzOGU3MjMtZTNiNC00YWQzLTk4YjctNDA1M2I5OWJkMmNlIiwiaWF0IjoxNzk3NTk1NTE0LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.lO_q3vh2xpQ7chO95mWePKXPH4c6goAdlCLqDvO-9nI",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_fea3f7abff1242138d95ded1acc9d2a9.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZmVhM2Y3YWJmZjEyNDIxMzhkOTVkZWQxYWNjOWQyYTkucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIE1hbmFnZWQgYnkgTWlnZGFsIENhcGl0YWwgTWFya2V0cyAtIFRyYWNraW5nIEluZGV4IFNQNTAwLnBkZiIsInR5cGUiOiJhdHRhY2htZW50In0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl0sImV4cCI6MTc5NzgwMjU4NCwianRpIjoiNzVlMzliNmQtZjFjMi00ZTBkLWIwYzktYWMzN2JjNjNkY2RiIiwiaWF0IjoxNzk3NzY2NTg0LCJpc3MiOiJ1cm46YXBwOmU2NjYzMGU3MTRmMDQ5MGFhZWExZjE0OWIzYjY5ZTMyIiwic3ViIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiJ9.0BOBscHz1uuQRmjNTSF5-JNJkpYsmRXfpXDBJP-hRZg",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -9443,7 +9643,7 @@
     },
     {
      "text": "Migdal Bond Indices Tracking.pdf",
-     "href": "https://download-files.wixmp.com/ugd/571a7f_f7283d9932fe46d285208322bdd7cf48.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZjcyODNkOTkzMmZlNDZkMjg1MjA4MzIyYmRkN2NmNDgucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIEJvbmQgSW5kaWNlcyBUcmFja2luZy5wZGYiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc2MzE0NjEsImp0aSI6IjhiOTlhODQyLTZmODEtNGE4Yi1iNjM0LTY1ZTQ0NWIyZWNkMSIsImlhdCI6MTc5NzU5NTQ2MSwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.JdnWbO-_crCUrAlwxPYUcb7dCiwBbsBddzjT1dQXABk",
+     "href": "https://download-files.wixmp.com/ugd/571a7f_f7283d9932fe46d285208322bdd7cf48.pdf?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvYmoiOltbeyJwYXRoIjoiL3VnZC81NzFhN2ZfZjcyODNkOTkzMmZlNDZkMjg1MjA4MzIyYmRkN2NmNDgucGRmIn1dXSwiZGlzIjp7ImZpbGVuYW1lIjoiTWlnZGFsIEJvbmQgSW5kaWNlcyBUcmFja2luZy5wZGYiLCJ0eXBlIjoiYXR0YWNobWVudCJ9LCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdLCJleHAiOjE3OTc4MDI1MzAsImp0aSI6ImFhZDMyZjk2LTgzYjEtNDljMC05NWYxLTljMzI2NGE5NTZkZCIsImlhdCI6MTc5Nzc2NjUzMCwiaXNzIjoidXJuOmFwcDplNjY2MzBlNzE0ZjA0OTBhYWVhMWYxNDliM2I2OWUzMiIsInN1YiI6InVybjphcHA6ZTY2NjMwZTcxNGYwNDkwYWFlYTFmMTQ5YjNiNjllMzIifQ.KUQpiEixjdS1_PIrixSWPK9yxmcvxnLJfSOdCIGwnd4",
      "year": null,
      "iframe": false,
      "doc": true,
