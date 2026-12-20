@@ -5,6 +5,7 @@
 רשימת שורות (dict לכל שורה) - מקביל לטבלה המקוננת ב-PQ.
 """
 import logging
+import re
 from pathlib import Path
 
 from .canon import TARGET_SHEETS, canon
@@ -112,6 +113,31 @@ def _norm_sheet(data: list[list], legal_id: str) -> tuple[str, list[dict]]:
     return "מידע", out_rows  # גם 0 שורות = "מידע" (גיליון ריק לגיטימי)
 
 
+# יחידות השתתפות בשותפויות נדל"ן ותשתיות ("השקעה עמיתים 20 Times Square", חוות סולאריות) מדווחות
+# בגיליון המניות הלא סחירות, אבל אינן מניות: עוברות לקרנות השקעה (השקעות פרטיות). יחידות השתתפות
+# בחברה (Vast Data, DriveNets - ענף תוכנה / תעשיה) נשארות מניות לא סחירות, כמו מניה בחברה פרטית.
+# חברה שסופרת אותן כמניות בדיווח הרשמי (הראל) - נלמד ב-fund_type_convention
+LP_UNITS_FROM, LP_UNITS_TO = "לא סחיר מניות מבכ ויהש", "קרנות השקעה"
+_LP_REAL_ESTATE = re.compile(r"real estate|נדל\"?ן|בנייה|בניה", re.IGNORECASE)
+
+
+def is_lp_units(row: dict) -> bool:
+    kind = str(row.get("מאפיין עיקרי") or "").strip()
+    if not kind.startswith("יחידות השתתפות"):
+        return False
+    return kind == "יחידות השתתפות תשתיות" or bool(_LP_REAL_ESTATE.search(str(row.get("ענף מסחר") or "")))
+
+
+def _split_lp_units(rec: dict) -> list[dict]:
+    if rec["Category"] != LP_UNITS_FROM or rec["מידע"] != "מידע":
+        return [rec]
+    lp = [r for r in rec["Clean"] if is_lp_units(r)]
+    if not lp:
+        return [rec]
+    rest = [r for r in rec["Clean"] if not is_lp_units(r)]
+    return [dict(rec, Clean=rest), dict(rec, Category=LP_UNITS_TO, Clean=lp)]
+
+
 def build_source(files: list[ReportFile]) -> list[dict]:
     """Open + Combine: לכל קובץ, לכל גיליון ברשימה הלבנה - רשומה אחת.
     Combined[i] = {"Category", "LegalId", "CompanyType", "מידע", "Clean": [rows...]}."""
@@ -138,8 +164,8 @@ def build_source(files: list[ReportFile]) -> list[dict]:
                 logger.error("כשל בנרמול %s / %s: %r", f.path, name, e)
                 status, rows = "שגיאה", [{"מפתח": f"{legal_id}_שגיאה", "סטטוס": "שגיאה",
                                           "סיבה": f"שגיאה: {e!r}"}]
-            combined.append({
+            combined.extend(_split_lp_units({
                 "Category": canon(name), "LegalId": legal_id, "מידע": status, "Clean": rows,
                 "ReportMonth": f.report_month, "CompanyType": f.company_type,
-            })
+            }))
     return combined
