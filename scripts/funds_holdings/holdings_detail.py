@@ -224,15 +224,19 @@ def _fund_index(row: dict, name, fund_map, isin_set, ref_by_num, ref_by_isin,
                               row.get("מדינה לפי חשיפה כלכלית"))
 
 
-def _derivative_exposure(source: list[dict]) -> tuple[dict[int, tuple[float, bool, str]], dict[int, str]]:
-    """(id(שורה) -> (חשיפה כשבר מנכסי המסלול, האם מניות, רכיב), id(שורת חוזה) -> שם המדד לתצוגה)."""
+def _derivative_exposure(source: list[dict]) -> tuple[dict[int, tuple[float, bool, str]], dict[int, str], dict[int, str]]:
+    """(id(שורה) -> (חשיפה כשבר מנכסי המסלול, האם מניות, רכיב), id(שורת חוזה) -> שם המדד לתצוגה,
+    id(שורת חוזה) -> שורש החוזה שזוהה)."""
     totals = total_assets_by_key(source)
     out: dict[int, tuple[float, bool, str]] = {}
     fut_names: dict[int, str] = {}
+    fut_roots: dict[int, str] = {}
     fut: list[dict] = []
     _futures_exposure(source, totals, fut)
     for d in fut:
         out[id(d["row"])] = (d["ratio"], bool(d["equity"]), "futures")
+        if d.get("root"):
+            fut_roots[id(d["row"])] = d["root"]
         nm = contract_display_name(d.get("root"), d.get("month"))
         if nm:
             fut_names[id(d["row"])] = nm
@@ -245,7 +249,7 @@ def _derivative_exposure(source: list[dict]) -> tuple[dict[int, tuple[float, boo
         _options_exposure(source, totals, cat, opt)
         for d in opt:
             out[id(d["row"])] = (d["ratio"], True, "options")
-    return out, fut_names
+    return out, fut_names, fut_roots
 
 
 def _index_meta(idx: str, label: str) -> dict:
@@ -271,7 +275,7 @@ def build_holdings_detail(source: list[dict], isin_swap: list[dict], funds_ref: 
     used_idx: dict[str, set[str]] = defaultdict(set)
     ref_by_num = {str(r["מספר קרן"]): r for r in funds_ref if r.get("מספר קרן")}
     ref_by_isin = {str(r["ISIN"]).upper(): r for r in funds_ref if r.get("ISIN")}
-    deriv, fut_names = _derivative_exposure(source)
+    deriv, fut_names, fut_roots = _derivative_exposure(source)
     period = report_month_by_key(source)
 
     cats_by_key: dict[str, list[str]] = defaultdict(list)
@@ -321,7 +325,8 @@ def build_holdings_detail(source: list[dict], isin_swap: list[dict], funds_ref: 
             else:
                 # שורה מנייתית בלי חשיפה (מניה ב-0%, אופציה שפוקעת ביום הדוח) - שייכת למדד שלה
                 # בחשיפה 0, לא לשאר הנכסים
-                found = equity_row_index(cat, row)
+                # חוזה עתידי בחשיפה 0 (רגל "התחייבות" של זוג ממומן) - למדד של החוזה, כמו הרגל השנייה
+                found = equity_row_index(cat, row, fut_root=fut_roots.get(id(row)))
                 if not found and cat in FUND_CATEGORIES and frac:
                     # קרן מניות ב-0% (החזקה זניחה שעוגלה) - למדד שלה, לא ל"קרנות סל"
                     found = _fund_index(row, name, fund_map, isin_set, ref_by_num, ref_by_isin, official_names, isin_fractions)
