@@ -345,6 +345,22 @@ def build_holdings_detail(source: list[dict], isin_swap: list[dict], funds_ref: 
                 if reported and reported != fut_name:
                     info = " · ".join(p for p in (info, "בדוח: " + reported) if p)
                 name = fut_name
+            # עסקת החלף על מניות - שם המדד במקום הטיקר ("SPTR INDEX" -> "S&P 500"); סל מותאם - "סל מניות - <מדינה>
+            # (<קוד>)"; מניה בודדת - הטיקר בלי "INDEX"/"Equity". הטיקר שבדוח נשמר בפרטים
+            elif comp == "swaps" and idx_list and name is not None:
+                reported = text_from(name).strip()
+                code = re.sub(r"\s+(INDEX|IND|EQUITY)$", "", reported, flags=re.IGNORECASE).strip()
+                top = idx_list[0][0]
+                label = trace_labels.get(top) or top
+                if top.startswith("stocks:"):
+                    shown = code
+                elif top.startswith("basket:"):
+                    shown = f"{label} ({code})" if code else label
+                else:
+                    shown = label
+                if shown and shown != reported:
+                    info = " · ".join(p for p in (info, "בדוח: " + reported) if p)
+                    name = shown
             fund_ref_row = None
             if cat in FUND_CATEGORIES:
                 # קרן מזוהה בהפניה של revach: השם המעודכן ומנהל הקרן במקום מה שהגוף דיווח
