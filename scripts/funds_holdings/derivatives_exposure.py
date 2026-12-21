@@ -371,7 +371,7 @@ def _futures_exposure(
         if is_equity:
             equity_sums[key] = equity_sums.get(key, 0.0) + line_ratio
         if detail is not None:
-            detail.append({"key": key, "root": fr.root, "row": row, "ratio": line_ratio,
+            detail.append({"key": key, "root": fr.root, "month": fr.month, "row": row, "ratio": line_ratio,
                            "row_pct": row_pct, "equity": is_equity})
     capped = {
         key: val if abs(val) <= SANITY_CAP else row_pct_sums.get(key, 0.0)
