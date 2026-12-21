@@ -428,10 +428,12 @@ def _option_index(ticker: str | None, row: dict) -> tuple[str, str]:
     return _country_label(row.get(COUNTRY_COL))
 
 
-def equity_row_index(category: str, row: dict, full_names: dict[str, str] | None = None) -> tuple[str, str] | None:
+def equity_row_index(category: str, row: dict, full_names: dict[str, str] | None = None,
+                     fut_root: str | None = None) -> tuple[str, str] | None:
     """המדד של שורה שנכס הבסיס שלה מניות, גם כשהחשיפה שלה 0 (ולכן לא נרשמה בפירוק):
     מניה עם % אפס, אופציה שפוקעת ביום הדוח (SPXW PUT 30/06/26), חוזה/סוואפ על מניות.
-    אותן פונקציות כמו בפירוק עצמו. None - שורה שאינה מנייתית."""
+    אותן פונקציות כמו בפירוק עצמו. fut_root: שורש החוזה שזוהה (futures_notional), אם יש.
+    None - שורה שאינה מנייתית."""
     if category in DIRECT_EQUITY_CATEGORIES:
         return misfiled_index_future(category, row) or _country_label(row.get(COUNTRY_COL))
     if category in OPTIONS_CATEGORIES:
@@ -442,7 +444,8 @@ def equity_row_index(category: str, row: dict, full_names: dict[str, str] | None
     if category == FUTURES_CATEGORY:
         if row.get(FUT_UNDERLYING_COL) != EQUITY_UNDERLYING:
             return None
-        return classify_index(str(row.get(NAME_COL) or ""))
+        # כמו בפירוק עצמו (_futures_index): קוד החוזה שבשם ("JPM ESZ6 12/2026 התחייבות" -> S&P 500)
+        return _futures_index({"root": fut_root, "row": row})
     if category == SWAP_CATEGORY_NAME:
         if not is_equity_swap(row):
             return None
@@ -471,7 +474,7 @@ _FUT_CODE = re.compile(r"\b([A-Z]{1,3})[FGHJKMNQUVXZ]\d{1,2}\b")
 def _futures_index(d: dict) -> tuple[str, str]:
     """מדד של חוזה עתידי: שורש החוזה שזוהה; בלעדיו - הקוד שבשם השורה (TPZ6 -> TOPIX, ESZ6 -> S&P 500,
     VGZ6 -> יורוסטוקס 50), כדי שחוזה על מדד לא יישאר "מדד" בשם השורה; אחרת - שם השורה."""
-    root = d["root"]
+    root = d.get("root")
     name = d["row"].get(NAME_COL)
     if root not in CONTRACT_SPECS:
         m = _FUT_CODE.search(str(name or "").upper())
