@@ -16,7 +16,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.05862,
+  "equity_total": 0.058621,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -289,6 +289,15 @@
     }
    },
    {
+    "id": "japan",
+    "label": "יפן",
+    "pct": 6e-05,
+    "il": false,
+    "sources": {
+     "funds_foreign": 6e-05
+    }
+   },
+   {
     "id": "defense:europe",
     "label": "ביטחוניות אירופה",
     "pct": 6e-05,
@@ -304,15 +313,6 @@
     "il": false,
     "sources": {
      "swaps": 6e-05
-    }
-   },
-   {
-    "id": "japan",
-    "label": "יפן",
-    "pct": 5.9e-05,
-    "il": false,
-    "sources": {
-     "funds_foreign": 5.9e-05
     }
    },
    {
@@ -844,7 +844,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.183798,
+  "equity_total": 0.183801,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -1112,10 +1112,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.000307,
+    "pct": 0.00031,
     "il": false,
     "sources": {
-     "funds_foreign": 0.000307
+     "funds_foreign": 0.00031
     }
    },
    {
@@ -1399,7 +1399,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.327484,
+  "equity_total": 0.32749,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -1666,10 +1666,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.000573,
+    "pct": 0.00058,
     "il": false,
     "sources": {
-     "funds_foreign": 0.000573
+     "funds_foreign": 0.00058
     }
    },
    {
@@ -1953,7 +1953,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.204269,
+  "equity_total": 0.204273,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -2228,10 +2228,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.000366,
+    "pct": 0.00037,
     "il": false,
     "sources": {
-     "funds_foreign": 0.000366
+     "funds_foreign": 0.00037
     }
    },
    {
@@ -2506,7 +2506,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.982501,
+  "equity_total": 0.982521,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -2809,10 +2809,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.00178,
+    "pct": 0.0018,
     "il": false,
     "sources": {
-     "funds_foreign": 0.00178
+     "funds_foreign": 0.0018
     }
    },
    {
@@ -3309,7 +3309,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.051897,
+  "equity_total": 0.051898,
   "indices": [
    {
     "id": "sp500",
@@ -3591,6 +3591,15 @@
     }
    },
    {
+    "id": "japan",
+    "label": "יפן",
+    "pct": 6e-05,
+    "il": false,
+    "sources": {
+     "funds_foreign": 6e-05
+    }
+   },
+   {
     "id": "stocks:טייוואן",
     "label": "מניות טייוואן",
     "pct": 6e-05,
@@ -3615,15 +3624,6 @@
     "il": false,
     "sources": {
      "funds_foreign": 6e-05
-    }
-   },
-   {
-    "id": "japan",
-    "label": "יפן",
-    "pct": 5.9e-05,
-    "il": false,
-    "sources": {
-     "funds_foreign": 5.9e-05
     }
    },
    {
@@ -3845,7 +3845,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.978988,
+  "equity_total": 0.979008,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -4148,10 +4148,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.00176,
+    "pct": 0.00178,
     "il": false,
     "sources": {
-     "funds_foreign": 0.00176
+     "funds_foreign": 0.00178
     }
    },
    {
@@ -4446,7 +4446,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.99752,
+  "equity_total": 0.99754,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -4749,10 +4749,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.00181,
+    "pct": 0.00183,
     "il": false,
     "sources": {
-     "funds_foreign": 0.00181
+     "funds_foreign": 0.00183
     }
    },
    {
@@ -7833,7 +7833,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.047128,
+  "equity_total": 0.047129,
   "indices": [
    {
     "id": "sp500",
@@ -8080,10 +8080,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 9.9e-05,
+    "pct": 0.0001,
     "il": false,
     "sources": {
-     "funds_foreign": 9.9e-05
+     "funds_foreign": 0.0001
     }
    },
    {
@@ -8287,7 +8287,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.431664,
+  "equity_total": 0.431673,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -8553,10 +8553,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.000791,
+    "pct": 0.0008,
     "il": false,
     "sources": {
-     "funds_foreign": 0.000791
+     "funds_foreign": 0.0008
     }
    },
    {
@@ -8823,7 +8823,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.786986,
+  "equity_total": 0.787002,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -9125,10 +9125,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.001404,
+    "pct": 0.00142,
     "il": false,
     "sources": {
-     "funds_foreign": 0.001404
+     "funds_foreign": 0.00142
     }
    },
    {
@@ -9515,7 +9515,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.533194,
+  "equity_total": 0.533204,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -9792,10 +9792,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.00091,
+    "pct": 0.00092,
     "il": false,
     "sources": {
-     "funds_foreign": 0.00091
+     "funds_foreign": 0.00092
     }
    },
    {
@@ -10393,7 +10393,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.518691,
+  "equity_total": 0.518701,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -10670,10 +10670,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.0009,
+    "pct": 0.00091,
     "il": false,
     "sources": {
-     "funds_foreign": 0.0009
+     "funds_foreign": 0.00091
     }
    },
    {
@@ -11017,7 +11017,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.449279,
+  "equity_total": 0.449288,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -11284,10 +11284,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.000761,
+    "pct": 0.00077,
     "il": false,
     "sources": {
-     "funds_foreign": 0.000761
+     "funds_foreign": 0.00077
     }
    },
    {
@@ -11553,7 +11553,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.461217,
+  "equity_total": 0.461226,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -11820,10 +11820,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.000791,
+    "pct": 0.0008,
     "il": false,
     "sources": {
-     "funds_foreign": 0.000791
+     "funds_foreign": 0.0008
     }
    },
    {
@@ -12089,7 +12089,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.536608,
+  "equity_total": 0.536619,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -12357,10 +12357,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.00091,
+    "pct": 0.00092,
     "il": false,
     "sources": {
-     "funds_foreign": 0.00091
+     "funds_foreign": 0.00092
     }
    },
    {
@@ -12644,7 +12644,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.530945,
+  "equity_total": 0.530956,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -12921,10 +12921,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.00093,
+    "pct": 0.00094,
     "il": false,
     "sources": {
-     "funds_foreign": 0.00093
+     "funds_foreign": 0.00094
     }
    },
    {
@@ -13219,7 +13219,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.449766,
+  "equity_total": 0.449775,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -13495,10 +13495,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.000781,
+    "pct": 0.00079,
     "il": false,
     "sources": {
-     "funds_foreign": 0.000781
+     "funds_foreign": 0.00079
     }
    },
    {
@@ -13785,7 +13785,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.526978,
+  "equity_total": 0.526989,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -14053,10 +14053,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.000939,
+    "pct": 0.00095,
     "il": false,
     "sources": {
-     "funds_foreign": 0.000939
+     "funds_foreign": 0.00095
     }
    },
    {
@@ -14340,7 +14340,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.046116,
+  "equity_total": 0.046117,
   "indices": [
    {
     "id": "sp500",
@@ -14604,6 +14604,15 @@
     }
    },
    {
+    "id": "japan",
+    "label": "יפן",
+    "pct": 6e-05,
+    "il": false,
+    "sources": {
+     "funds_foreign": 6e-05
+    }
+   },
+   {
     "id": "financials:il",
     "label": "פיננסים ישראל",
     "pct": 6e-05,
@@ -14619,15 +14628,6 @@
     "il": false,
     "sources": {
      "funds_foreign": 6e-05
-    }
-   },
-   {
-    "id": "japan",
-    "label": "יפן",
-    "pct": 5.9e-05,
-    "il": false,
-    "sources": {
-     "funds_foreign": 5.9e-05
     }
    },
    {
@@ -14876,7 +14876,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.98474,
+  "equity_total": 0.98476,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -15179,10 +15179,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.00178,
+    "pct": 0.0018,
     "il": false,
     "sources": {
-     "funds_foreign": 0.00178
+     "funds_foreign": 0.0018
     }
    },
    {
@@ -15457,7 +15457,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.193075,
+  "equity_total": 0.193079,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -15723,10 +15723,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.000346,
+    "pct": 0.00035,
     "il": false,
     "sources": {
-     "funds_foreign": 0.000346
+     "funds_foreign": 0.00035
     }
    },
    {
@@ -16323,7 +16323,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.577565,
+  "equity_total": 0.577576,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -16591,10 +16591,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.001028,
+    "pct": 0.00104,
     "il": false,
     "sources": {
-     "funds_foreign": 0.001028
+     "funds_foreign": 0.00104
     }
    },
    {
@@ -16878,7 +16878,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.507196,
+  "equity_total": 0.507206,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -17146,10 +17146,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.00091,
+    "pct": 0.00092,
     "il": false,
     "sources": {
-     "funds_foreign": 0.00091
+     "funds_foreign": 0.00092
     }
    },
    {
@@ -17433,7 +17433,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.31829,
+  "equity_total": 0.318296,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -17700,10 +17700,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.000544,
+    "pct": 0.00055,
     "il": false,
     "sources": {
-     "funds_foreign": 0.000544
+     "funds_foreign": 0.00055
     }
    },
    {
@@ -17987,7 +17987,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.730191,
+  "equity_total": 0.730206,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -18290,10 +18290,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.001315,
+    "pct": 0.00133,
     "il": false,
     "sources": {
-     "funds_foreign": 0.001315
+     "funds_foreign": 0.00133
     }
    },
    {
@@ -18568,7 +18568,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.054659,
+  "equity_total": 0.05466,
   "indices": [
    {
     "id": "sp500",
@@ -18841,6 +18841,15 @@
     }
    },
    {
+    "id": "japan",
+    "label": "יפן",
+    "pct": 6e-05,
+    "il": false,
+    "sources": {
+     "funds_foreign": 6e-05
+    }
+   },
+   {
     "id": "stocks:טייוואן",
     "label": "מניות טייוואן",
     "pct": 6e-05,
@@ -18874,15 +18883,6 @@
     "il": false,
     "sources": {
      "funds_foreign": 6e-05
-    }
-   },
-   {
-    "id": "japan",
-    "label": "יפן",
-    "pct": 5.9e-05,
-    "il": false,
-    "sources": {
-     "funds_foreign": 5.9e-05
     }
    },
    {
@@ -19144,7 +19144,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.578342,
+  "equity_total": 0.578353,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -19421,10 +19421,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.001038,
+    "pct": 0.00105,
     "il": false,
     "sources": {
-     "funds_foreign": 0.001038
+     "funds_foreign": 0.00105
     }
    },
    {
@@ -19699,7 +19699,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.503515,
+  "equity_total": 0.503526,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -19967,10 +19967,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.00091,
+    "pct": 0.00092,
     "il": false,
     "sources": {
-     "funds_foreign": 0.00091
+     "funds_foreign": 0.00092
     }
    },
    {
@@ -20254,7 +20254,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.335881,
+  "equity_total": 0.335886,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -20550,10 +20550,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.000405,
+    "pct": 0.00041,
     "il": false,
     "sources": {
-     "funds_foreign": 0.000405
+     "funds_foreign": 0.00041
     }
    },
    {
@@ -20810,7 +20810,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.579782,
+  "equity_total": 0.579794,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -21087,10 +21087,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.001038,
+    "pct": 0.00105,
     "il": false,
     "sources": {
-     "funds_foreign": 0.001038
+     "funds_foreign": 0.00105
     }
    },
    {
@@ -21365,7 +21365,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.510897,
+  "equity_total": 0.510908,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -21633,10 +21633,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.00091,
+    "pct": 0.00092,
     "il": false,
     "sources": {
-     "funds_foreign": 0.00091
+     "funds_foreign": 0.00092
     }
    },
    {
@@ -21920,7 +21920,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.312627,
+  "equity_total": 0.312633,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -22197,10 +22197,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.000544,
+    "pct": 0.00055,
     "il": false,
     "sources": {
-     "funds_foreign": 0.000544
+     "funds_foreign": 0.00055
     }
    },
    {
@@ -22475,7 +22475,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.505514,
+  "equity_total": 0.505538,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -22705,10 +22705,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.002027,
+    "pct": 0.00205,
     "il": false,
     "sources": {
-     "funds_foreign": 0.002027
+     "funds_foreign": 0.00205
     }
    },
    {
@@ -23029,7 +23029,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.506852,
+  "equity_total": 0.506873,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -23251,10 +23251,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.001819,
+    "pct": 0.00184,
     "il": false,
     "sources": {
-     "funds_foreign": 0.001819
+     "funds_foreign": 0.00184
     }
    },
    {
@@ -23583,7 +23583,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.324877,
+  "equity_total": 0.32489,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -23813,10 +23813,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.001137,
+    "pct": 0.00115,
     "il": false,
     "sources": {
-     "funds_foreign": 0.001137
+     "funds_foreign": 0.00115
     }
    },
    {
@@ -24136,7 +24136,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.32541,
+  "equity_total": 0.325424,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -24367,10 +24367,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.001137,
+    "pct": 0.00115,
     "il": false,
     "sources": {
-     "funds_foreign": 0.001137
+     "funds_foreign": 0.00115
     }
    },
    {
@@ -25904,7 +25904,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.059213,
+  "equity_total": 0.059214,
   "indices": [
    {
     "id": "sp500",
@@ -26160,10 +26160,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.000129,
+    "pct": 0.00013,
     "il": false,
     "sources": {
-     "funds_foreign": 0.000129
+     "funds_foreign": 0.00013
     }
    },
    {
@@ -26456,7 +26456,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.046124,
+  "equity_total": 0.046125,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -26701,6 +26701,15 @@
     }
    },
    {
+    "id": "japan",
+    "label": "יפן",
+    "pct": 3e-05,
+    "il": false,
+    "sources": {
+     "funds_foreign": 3e-05
+    }
+   },
+   {
     "id": "stocks:טייוואן",
     "label": "מניות טייוואן",
     "pct": 3e-05,
@@ -26721,15 +26730,6 @@
    {
     "id": "china",
     "label": "סין",
-    "pct": 3e-05,
-    "il": false,
-    "sources": {
-     "funds_foreign": 3e-05
-    }
-   },
-   {
-    "id": "japan",
-    "label": "יפן",
     "pct": 3e-05,
     "il": false,
     "sources": {
@@ -26954,7 +26954,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 1.00805,
+  "equity_total": 1.008093,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -27203,10 +27203,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.003707,
+    "pct": 0.00375,
     "il": false,
     "sources": {
-     "funds_foreign": 0.003707
+     "funds_foreign": 0.00375
     }
    },
    {
@@ -27535,7 +27535,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.591181,
+  "equity_total": 0.591205,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -27767,10 +27767,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.002086,
+    "pct": 0.00211,
     "il": false,
     "sources": {
-     "funds_foreign": 0.002086
+     "funds_foreign": 0.00211
     }
    },
    {
@@ -28090,7 +28090,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.523395,
+  "equity_total": 0.523417,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -28322,10 +28322,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.001829,
+    "pct": 0.00185,
     "il": false,
     "sources": {
-     "funds_foreign": 0.001829
+     "funds_foreign": 0.00185
     }
    },
    {
@@ -28645,7 +28645,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.331829,
+  "equity_total": 0.331842,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -28876,10 +28876,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.001147,
+    "pct": 0.00116,
     "il": false,
     "sources": {
-     "funds_foreign": 0.001147
+     "funds_foreign": 0.00116
     }
    },
    {
@@ -29199,7 +29199,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.309725,
+  "equity_total": 0.309738,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -29430,10 +29430,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.001078,
+    "pct": 0.00109,
     "il": false,
     "sources": {
-     "funds_foreign": 0.001078
+     "funds_foreign": 0.00109
     }
    },
    {
@@ -29753,7 +29753,7 @@
   "tshua_kahalacha": "",
   "rav_dvir": "",
   "report_month": "202609",
-  "equity_total": 0.539802,
+  "equity_total": 0.539824,
   "indices": [
    {
     "id": "stocks:ישראל",
@@ -29985,10 +29985,10 @@
    {
     "id": "japan",
     "label": "יפן",
-    "pct": 0.001898,
+    "pct": 0.00192,
     "il": false,
     "sources": {
-     "funds_foreign": 0.001898
+     "funds_foreign": 0.00192
     }
    },
    {
