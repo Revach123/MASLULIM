@@ -18,7 +18,7 @@ from .excel_io import text_from, to_ratio
 from .funds import FUND_CATEGORIES, PLACEHOLDERS, _build_fund_map, _build_isin_set, _classify
 from .foreign_etf_reference import _classify_by_report_name
 from .index_exposure import (
-    DIRECT_EQUITY_CATEGORIES, equity_row_index, foreign_fund_index, il_fund_equity, il_fund_indices, index_geo, is_local, misfiled_stock,
+    DIRECT_EQUITY_CATEGORIES, equity_row_index, misfiled_index_future, foreign_fund_index, il_fund_equity, il_fund_indices, index_geo, is_local, misfiled_stock,
     report_month_by_key,
 )
 from .sheet_source import PCT_COL
@@ -290,8 +290,10 @@ def build_holdings_detail(source: list[dict], isin_swap: list[dict], funds_ref: 
                 continue  # שורת מילוי ריקה ("ריק במקור", מסגרת אשראי 0)
 
             eq, comp, frac = 0.0, "", 0.0
+            misfiled_fut = misfiled_index_future(cat, row)
             if cat in DIRECT_EQUITY_CATEGORIES:
-                eq, comp = (pct or 0.0), "direct"
+                # חוזה עתידי שדווח בגיליון המניות - מוצג בחוזים העתידיים של המדד שלו
+                eq, comp = (pct or 0.0), ("futures" if misfiled_fut else "direct")
             elif cat in FUND_CATEGORIES:
                 frac, comp = _fund_equity_fraction(row, fund_map, isin_set, ref_by_num, ref_by_isin, isin_fractions,
                                                    fund_exposure, tase_stocks)
@@ -329,6 +331,8 @@ def build_holdings_detail(source: list[dict], isin_swap: list[dict], funds_ref: 
                 cats.append(cat)
             issuer = row.get("שם מנפיק") or row.get("שם שותף כללי קרן השקעות")
             info = _info(row)
+            if misfiled_fut:
+                info = "חוזה עתידי (דווח בגיליון המניות)"
             fund_ref_row = None
             if cat in FUND_CATEGORIES:
                 # קרן מזוהה בהפניה של revach: השם המעודכן ומנהל הקרן במקום מה שהגוף דיווח

@@ -374,6 +374,21 @@ def foreign_fund_index(frac: dict, reported_name, full_name, country) -> tuple[s
     return idx, label
 
 
+# חוזה עתידי על ת"א 35 שהגוף דיווח בגיליון המניות (מיטב: "F NOV 26 TL1", "F MAY 26 T35" - מנפיק
+# הבורסה, שווי 0). TL1 = ת"א 35, כמו באופציות שלהם ("C 3400 JAN 26 TL1").
+_MISFILED_TA35_FUTURE = re.compile(
+    r"^F\s+(?:JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)\s+\d{2}\s+(?:TL1|T35|TA35)$", re.IGNORECASE)
+
+
+def misfiled_index_future(category: str, row: dict) -> tuple[str, str] | None:
+    """(מדד, שם) לחוזה עתידי על מדד שדווח בגיליון מניות - נספר כחוזה, לא כמניה ישירה."""
+    if category not in DIRECT_EQUITY_CATEGORIES:
+        return None
+    if _MISFILED_TA35_FUTURE.match(str(row.get(NAME_COL) or "").strip()):
+        return classify_index("TA35")
+    return None
+
+
 def misfiled_stock(row: dict, tase_stocks: set[str] | None) -> bool:
     """שורה בגיליון קרנות שהנייר שלה מניה בת"א (KAMADA IL0010941198) - נספרת כמניה ישירה."""
     return bool(tase_stocks) and str(row.get(SEC_NUM_COL) or "").strip().upper() in tase_stocks
@@ -418,7 +433,7 @@ def equity_row_index(category: str, row: dict, full_names: dict[str, str] | None
     מניה עם % אפס, אופציה שפוקעת ביום הדוח (SPXW PUT 30/06/26), חוזה/סוואפ על מניות.
     אותן פונקציות כמו בפירוק עצמו. None - שורה שאינה מנייתית."""
     if category in DIRECT_EQUITY_CATEGORIES:
-        return _country_label(row.get(COUNTRY_COL))
+        return misfiled_index_future(category, row) or _country_label(row.get(COUNTRY_COL))
     if category in OPTIONS_CATEGORIES:
         if not is_equity_option(row):
             return None
@@ -484,8 +499,9 @@ def build_index_exposure(source: list[dict], funds: list[dict], funds_ref: list[
         for row in rec["Clean"]:
             key, pct = row.get("מפתח"), to_ratio(row.get(PCT_COL))
             if key and pct:
-                idx, label = _country_label(row.get(COUNTRY_COL))
-                acc.add(key, idx, label, pct, "direct", row)
+                fut = misfiled_index_future(rec["Category"], row)
+                idx, label = fut or _country_label(row.get(COUNTRY_COL))
+                acc.add(key, idx, label, pct, "futures" if fut else "direct", row)
 
     # 2. קרנות IL/נסחרת בסיווג מניות - לפי "נכס בסיס"
     ref_by_num = {str(r["מספר קרן"]): r for r in funds_ref if r.get("מספר קרן")}
