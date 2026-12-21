@@ -248,6 +248,37 @@ def is_liability_leg(row: dict, price: float | None, units: float | None) -> boo
     return price is not None and price == 100.0 and units is not None and abs(units) >= 1e5
 
 
+# שם המדד של החוזה לתצוגה בדף המסלול - במקום השם המקוצר שהגוף דיווח ("F-12/26 EUROSTO" -> "Euro Stoxx 50")
+CONTRACT_NAMES = {
+    "ES": "S&P 500", "ME": "S&P 500", "HWA": "S&P 500 (מיקרו)", "SLB": "S&P 500 ESG",
+    "NQ": "נאסד\"ק 100", "HWB": "נאסד\"ק 100 (מיקרו)", "M2K": "ראסל 2000 (מיקרו)", "RTY": "ראסל 2000", "RTS": "ראסל 2000",
+    "MYM": "דאו ג'ונס (מיקרו)", "DM": "דאו ג'ונס", "NX": "ניקיי 225 (דולרי)", "FAW": "S&P MidCap 400", "FA": "S&P MidCap 400",
+    "IXT": "S&P טכנולוגיה", "XAS": "S&P תקשורת", "XAY": "S&P צריכה מחזורית", "SWO": "מוליכים למחצה (SOX)",
+    "NK": "ניקיי 225", "NO": "ניקיי 225 (מיני)", "NI": "ניקיי 225", "TP": "TOPIX", "TMI": "TOPIX (מיני)",
+    "VG": "יורו סטוקס 50", "GX": "DAX", "DFW": "DAX (מיני)", "MZS": "DAX (מיקרו)", "CF": "CAC 40",
+    "SXO": "STOXX Europe 600", "CA": "יורו סטוקס בנקים", "UL": "STOXX Europe 600 טכנולוגיה", "SM": "SMI שווייץ",
+    "RBE": "MSCI שווקים מתעוררים", "MUR": "MSCI סין", "FPO": "MSCI טייוואן", "JJY": "MSCI קוריאה",
+    "ZWP": "MSCI World", "RVP": "MSCI World", "ZTL": "MSCI ACWI", "HRL": "MSCI World ESG", "WMW": "MSCI ACWI",
+    "Z": "FTSE 100", "MES": "MSCI שווקים מתעוררים", "G": "אג\"ח ממשלת בריטניה (Long Gilt)",
+    "XP": "ASX 200 אוסטרליה", "PT": "S&P/TSX 60 קנדה", "KS": "KOSPI 200 קוריאה", "HI": "האנג סנג", "HU": "האנג סנג (מיני)",
+    "JGS": "Nifty 50 הודו", "TA125": "ת\"א 125", "TA35": "ת\"א 35", "TA90": "ת\"א 90", "TABANKS": "ת\"א בנקים",
+    "TU": "אג\"ח ארה\"ב 2 שנים", "FV": "אג\"ח ארה\"ב 5 שנים", "TY": "אג\"ח ארה\"ב 10 שנים", "UXY": "אג\"ח ארה\"ב 10 שנים (Ultra)",
+    # בלי מפרט (לא מזוהים לנוציונל) - השם ברור מהדוח ("F12/26 MICRO RU", "MICRO EURO STOX")
+    "HWR": "ראסל 2000 (מיקרו)", "MZT": "יורו סטוקס 50 (מיקרו)",
+    "US": "אג\"ח ארה\"ב 30 שנים", "WN": "אג\"ח ארה\"ב 30 שנים (Ultra)", "CL": "נפט WTI",
+}
+_MONTH_CODES = "FGHJKMNQUVXZ"
+
+
+def contract_display_name(root: str | None, month: str | None) -> str | None:
+    """"יורו סטוקס 50 · 12/2026" - שם המדד וחודש הפקיעה (קוד חודש + ספרת שנה, "Z6")."""
+    nm = CONTRACT_NAMES.get(root or "")
+    if not nm:
+        return None
+    m = re.fullmatch(r"([FGHJKMNQUVXZ])(\d)", str(month or "").upper())
+    return f"{nm} · {_MONTH_CODES.index(m.group(1)) + 1:02d}/{2020 + int(m.group(2))}" if m else nm
+
+
 @dataclass
 class FuturesRow:
     legal_id: str

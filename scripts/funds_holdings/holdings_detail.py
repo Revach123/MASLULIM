@@ -17,6 +17,7 @@ from .derivatives_exposure import (
 from .excel_io import text_from, to_ratio
 from .funds import FUND_CATEGORIES, PLACEHOLDERS, _build_fund_map, _build_isin_set, _classify
 from .foreign_etf_reference import _classify_by_report_name
+from .futures_notional import contract_display_name
 from .index_exposure import (
     DIRECT_EQUITY_CATEGORIES, equity_row_index, misfiled_index_future, foreign_fund_index, il_fund_equity, il_fund_indices, index_geo, is_local, misfiled_stock,
     report_month_by_key,
@@ -223,14 +224,18 @@ def _fund_index(row: dict, name, fund_map, isin_set, ref_by_num, ref_by_isin,
                               row.get("מדינה לפי חשיפה כלכלית"))
 
 
-def _derivative_exposure(source: list[dict]) -> dict[int, tuple[float, bool, str]]:
-    """id(שורה) -> (חשיפה כשבר מנכסי המסלול, האם מניות, רכיב)."""
+def _derivative_exposure(source: list[dict]) -> tuple[dict[int, tuple[float, bool, str]], dict[int, str]]:
+    """(id(שורה) -> (חשיפה כשבר מנכסי המסלול, האם מניות, רכיב), id(שורת חוזה) -> שם המדד לתצוגה)."""
     totals = total_assets_by_key(source)
     out: dict[int, tuple[float, bool, str]] = {}
+    fut_names: dict[int, str] = {}
     fut: list[dict] = []
     _futures_exposure(source, totals, fut)
     for d in fut:
         out[id(d["row"])] = (d["ratio"], bool(d["equity"]), "futures")
+        nm = contract_display_name(d.get("root"), d.get("month"))
+        if nm:
+            fut_names[id(d["row"])] = nm
     sw: list[dict] = []
     _swap_exposure(source, totals, sw)
     for d in sw:
@@ -240,7 +245,7 @@ def _derivative_exposure(source: list[dict]) -> dict[int, tuple[float, bool, str
         _options_exposure(source, totals, cat, opt)
         for d in opt:
             out[id(d["row"])] = (d["ratio"], True, "options")
-    return out
+    return out, fut_names
 
 
 def _index_meta(idx: str, label: str) -> dict:
@@ -266,7 +271,7 @@ def build_holdings_detail(source: list[dict], isin_swap: list[dict], funds_ref: 
     used_idx: dict[str, set[str]] = defaultdict(set)
     ref_by_num = {str(r["מספר קרן"]): r for r in funds_ref if r.get("מספר קרן")}
     ref_by_isin = {str(r["ISIN"]).upper(): r for r in funds_ref if r.get("ISIN")}
-    deriv = _derivative_exposure(source)
+    deriv, fut_names = _derivative_exposure(source)
     period = report_month_by_key(source)
 
     cats_by_key: dict[str, list[str]] = defaultdict(list)
@@ -333,6 +338,13 @@ def build_holdings_detail(source: list[dict], isin_swap: list[dict], funds_ref: 
             info = _info(row)
             if misfiled_fut:
                 info = "חוזה עתידי (דווח בגיליון המניות)"
+            # חוזה עתידי - שם המדד וחודש הפקיעה במקום הקיצור שבדוח ("F-12/26 EUROSTO"); השם שבדוח נשמר בפרטים
+            fut_name = fut_names.get(id(row))
+            if fut_name and name is not None:
+                reported = text_from(name).strip()
+                if reported and reported != fut_name:
+                    info = " · ".join(p for p in (info, "בדוח: " + reported) if p)
+                name = fut_name
             fund_ref_row = None
             if cat in FUND_CATEGORIES:
                 # קרן מזוהה בהפניה של revach: השם המעודכן ומנהל הקרן במקום מה שהגוף דיווח
