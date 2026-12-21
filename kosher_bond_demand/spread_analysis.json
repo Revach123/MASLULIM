@@ -1,0 +1,484 @@
+{
+ "curve_fit_rmse_bps": {
+  "2024Q1_idx": 433.1,
+  "2024Q2_idx": 217.9,
+  "2024Q2_nom": 99.4,
+  "2024Q3_idx": 138.8,
+  "2024Q3_nom": 89.1,
+  "2024Q4_idx": 127.5,
+  "2024Q4_nom": 7.6,
+  "2025Q1_idx": 122.8,
+  "2025Q1_nom": 51.4,
+  "2025Q2_idx": 112.7,
+  "2025Q2_nom": 87.4,
+  "2025Q3_idx": 116.7,
+  "2025Q3_nom": 38.3,
+  "2025Q4_idx": 103.5,
+  "2025Q4_nom": 4.7,
+  "2026Q1_idx": 108.3,
+  "2026Q1_nom": 108.7,
+  "2026Q2_idx": 90.1,
+  "2026Q2_nom": 4.8,
+  "2026Q3_idx": 94.7,
+  "2026Q3_nom": 3.0
+ },
+ "bonds": 743,
+ "obs": 5395,
+ "quarters": [
+  "2024Q1",
+  "2024Q2",
+  "2024Q3",
+  "2024Q4",
+  "2025Q1",
+  "2025Q2",
+  "2025Q3",
+  "2025Q4",
+  "2026Q1",
+  "2026Q2",
+  "2026Q3"
+ ],
+ "spread_mean_bps_by_group": {
+  "0": 149.1,
+  "1": 137.0
+ },
+ "A_crosssection_last_quarter": {
+  "elig": {
+   "coef_bps": -21.3,
+   "se": 16.3,
+   "t": -1.31,
+   "p": 0.191
+  },
+  "ada": {
+   "coef_bps": -2.4,
+   "se": 14.7,
+   "t": -0.16,
+   "p": 0.871
+  },
+  "n_obs": 646
+ },
+ "A_crosssection_last_quarter_rated_only_no_sector": {
+  "elig": {
+   "coef_bps": -22.1,
+   "se": 22.6,
+   "t": -0.98,
+   "p": 0.326
+  },
+  "ada": {
+   "coef_bps": 15.1,
+   "se": 12.9,
+   "t": 1.16,
+   "p": 0.244
+  },
+  "n_obs": 545
+ },
+ "A_crosssection_pooled_all_quarters": {
+  "elig": {
+   "coef_bps": 2.9,
+   "se": 10.5,
+   "t": 0.27,
+   "p": 0.784
+  },
+  "ada": {
+   "coef_bps": -12.2,
+   "se": 9.1,
+   "t": -1.34,
+   "p": 0.18
+  },
+  "n_obs": 5395
+ },
+ "A_crosssection_pooled_all_quarters_rated_only_no_sector": {
+  "elig": {
+   "coef_bps": 13.8,
+   "se": 13.6,
+   "t": 1.01,
+   "p": 0.312
+  },
+  "ada": {
+   "coef_bps": 5.5,
+   "se": 8.9,
+   "t": 0.61,
+   "p": 0.539
+  },
+  "n_obs": 4653
+ },
+ "B_group_bonds": {
+  "always": 454,
+  "never": 106,
+  "not_yet": 20,
+  "treated": 163
+ },
+ "B_did_post__main_ytm_FE_quarter_link_durbin": {
+  "post": {
+   "coef_bps": -15.3,
+   "se": 14.0,
+   "t": -1.09,
+   "p": 0.275
+  },
+  "n_obs": 2016
+ },
+ "B_event_study__main_ytm_FE_quarter_link_durbin__ref_k_minus1": {
+  "ev_m4_or_earlier": {
+   "coef_bps": 32.5,
+   "se": 30.0,
+   "t": 1.08,
+   "p": 0.279
+  },
+  "ev_m3": {
+   "coef_bps": 6.9,
+   "se": 9.7,
+   "t": 0.71,
+   "p": 0.475
+  },
+  "ev_m2": {
+   "coef_bps": 9.1,
+   "se": 7.9,
+   "t": 1.15,
+   "p": 0.25
+  },
+  "ev_k0": {
+   "coef_bps": 0.7,
+   "se": 10.8,
+   "t": 0.07,
+   "p": 0.946
+  },
+  "ev_k1": {
+   "coef_bps": -5.8,
+   "se": 10.5,
+   "t": -0.55,
+   "p": 0.583
+  },
+  "ev_k2_plus": {
+   "coef_bps": -18.7,
+   "se": 14.3,
+   "t": -1.3,
+   "p": 0.193
+  },
+  "n_obs": 2016
+ },
+ "B_did_post__alt_spread_over_gov_curve": {
+  "post": {
+   "coef_bps": -16.3,
+   "se": 20.7,
+   "t": -0.79,
+   "p": 0.43
+  },
+  "n_obs": 2016
+ },
+ "B_event_study__alt_spread_over_gov_curve__ref_k_minus1": {
+  "ev_m4_or_earlier": {
+   "coef_bps": 25.5,
+   "se": 27.9,
+   "t": 0.91,
+   "p": 0.36
+  },
+  "ev_m3": {
+   "coef_bps": 1.5,
+   "se": 22.0,
+   "t": 0.07,
+   "p": 0.946
+  },
+  "ev_m2": {
+   "coef_bps": 7.8,
+   "se": 9.1,
+   "t": 0.86,
+   "p": 0.389
+  },
+  "ev_k0": {
+   "coef_bps": -4.1,
+   "se": NaN,
+   "t": NaN,
+   "p": NaN
+  },
+  "ev_k1": {
+   "coef_bps": -10.5,
+   "se": 34.6,
+   "t": -0.3,
+   "p": 0.762
+  },
+  "ev_k2_plus": {
+   "coef_bps": -18.6,
+   "se": 51.3,
+   "t": -0.36,
+   "p": 0.717
+  },
+  "n_obs": 2016
+ },
+ "B_robust_rated_only": {
+  "post": {
+   "coef_bps": -5.3,
+   "se": 12.9,
+   "t": -0.41,
+   "p": 0.681
+  },
+  "n_obs": 1641
+ },
+ "B_robust_never_treated_controls_only": {
+  "post": {
+   "coef_bps": -21.2,
+   "se": 14.1,
+   "t": -1.5,
+   "p": 0.133
+  },
+  "n_obs": 1866
+ },
+ "B_robust_not_yet_treated_controls_only": {
+  "post": {
+   "coef_bps": 11.5,
+   "se": 14.5,
+   "t": 0.79,
+   "p": 0.429
+  },
+  "n_obs": 1298
+ },
+ "B_robust_with_always_eligible": {
+  "post": {
+   "coef_bps": -4.9,
+   "se": NaN,
+   "t": NaN,
+   "p": NaN
+  },
+  "n_obs": 5395
+ },
+ "B_placebo_approval_shifted_2q_earlier": {
+  "post": {
+   "coef_bps": -26.0,
+   "se": 22.4,
+   "t": -1.16,
+   "p": 0.245
+  },
+  "n_obs": 1360
+ },
+ "B_treated_cohorts_by_approval_quarter": {
+  "2024Q2": 2,
+  "2024Q3": 8,
+  "2024Q4": 8,
+  "2025Q1": 10,
+  "2025Q2": 43,
+  "2025Q3": 19,
+  "2025Q4": 13,
+  "2026Q1": 8,
+  "2026Q2": 46,
+  "2026Q3": 6
+ },
+ "C_dose_response__ytm_bps_durbin_FE__issuer_FE__share_any3_pp": {
+  "share_any3": {
+   "coef_bps": -3.5,
+   "se": 0.9,
+   "t": -3.96,
+   "p": 0.0
+  },
+  "n_obs": 646
+ },
+ "C_dose_response__ytm_bps_durbin_FE__share_winsor20": {
+  "share_w20": {
+   "coef_bps": -8.4,
+   "se": 2.4,
+   "t": -3.56,
+   "p": 0.0
+  },
+  "n_obs": 646
+ },
+ "C_dose_response__ytm_bps_durbin_FE__log1p_share": {
+  "log_share": {
+   "coef_bps": -34.8,
+   "se": 9.8,
+   "t": -3.56,
+   "p": 0.0
+  },
+  "n_obs": 646
+ },
+ "C_dose_response__ytm_bps_durbin_FE__ada_share": {
+  "share_ada": {
+   "coef_bps": -3.5,
+   "se": 0.9,
+   "t": -3.96,
+   "p": 0.0
+  },
+  "n_obs": 646
+ },
+ "C_dose_response__ytm_bps_durbin_FE__drop_top1pct": {
+  "share_any3": {
+   "coef_bps": -12.3,
+   "se": 7.0,
+   "t": -1.76,
+   "p": 0.078
+  },
+  "n_obs": 639
+ },
+ "C_dose_response__ytm_bps_durbin_FE__eligible_only": {
+  "share_any3": {
+   "coef_bps": -3.6,
+   "se": 0.9,
+   "t": -3.92,
+   "p": 0.0
+  },
+  "n_obs": 557
+ },
+ "C_dose_response__spread_over_gov_curve__issuer_FE__share_any3_pp": {
+  "share_any3": {
+   "coef_bps": -3.1,
+   "se": 1.3,
+   "t": -2.35,
+   "p": 0.019
+  },
+  "n_obs": 646
+ },
+ "C_dose_response__spread_over_gov_curve__share_winsor20": {
+  "share_w20": {
+   "coef_bps": -7.4,
+   "se": 3.7,
+   "t": -2.03,
+   "p": 0.042
+  },
+  "n_obs": 646
+ },
+ "C_dose_response__spread_over_gov_curve__log1p_share": {
+  "log_share": {
+   "coef_bps": -37.0,
+   "se": 17.0,
+   "t": -2.18,
+   "p": 0.029
+  },
+  "n_obs": 646
+ },
+ "C_dose_response__spread_over_gov_curve__ada_share": {
+  "share_ada": {
+   "coef_bps": -3.0,
+   "se": 1.3,
+   "t": -2.34,
+   "p": 0.019
+  },
+  "n_obs": 646
+ },
+ "C_dose_response__spread_over_gov_curve__drop_top1pct": {
+  "share_any3": {
+   "coef_bps": -18.9,
+   "se": 8.8,
+   "t": -2.15,
+   "p": 0.031
+  },
+  "n_obs": 639
+ },
+ "C_dose_response__spread_over_gov_curve__eligible_only": {
+  "share_any3": {
+   "coef_bps": -2.9,
+   "se": 1.4,
+   "t": -2.14,
+   "p": 0.033
+  },
+  "n_obs": 557
+ },
+ "C_dose_response__ytm_bps__ordinary_corporate_only": {
+  "share_any3": {
+   "coef_bps": -4.1,
+   "se": 1.2,
+   "t": -3.58,
+   "p": 0.0
+  },
+  "n_obs": 603
+ },
+ "C_dose_response__ytm_bps__ordinary_corporate_only_winsor20": {
+  "share_w20": {
+   "coef_bps": -9.0,
+   "se": 2.7,
+   "t": -3.33,
+   "p": 0.001
+  },
+  "n_obs": 603
+ },
+ "C_dose_response__spread__ordinary_corporate_only": {
+  "share_any3": {
+   "coef_bps": -3.4,
+   "se": 1.6,
+   "t": -2.14,
+   "p": 0.032
+  },
+  "n_obs": 603
+ },
+ "C_dose_response__spread__ordinary_corporate_only_winsor20": {
+  "share_w20": {
+   "coef_bps": -8.2,
+   "se": 4.3,
+   "t": -1.9,
+   "p": 0.057
+  },
+  "n_obs": 603
+ },
+ "C_ordinary_corporate_only_n_bonds_share_over_2pct": 21,
+ "C_ordinary_corporate_only_share_mean_pct": 0.4,
+ "C_dose_response__ytm_bps__ordinary_corporate_excl_banks_insurers": {
+  "share_any3": {
+   "coef_bps": -10.4,
+   "se": 10.1,
+   "t": -1.03,
+   "p": 0.304
+  },
+  "n_obs": 496
+ },
+ "C_dose_response__ytm_bps__ordinary_corporate_excl_banks_insurers_winsor20": {
+  "share_w20": {
+   "coef_bps": -10.4,
+   "se": 10.1,
+   "t": -1.03,
+   "p": 0.304
+  },
+  "n_obs": 496
+ },
+ "C_dose_response__spread__ordinary_corporate_excl_banks_insurers": {
+  "share_any3": {
+   "coef_bps": -3.5,
+   "se": 15.9,
+   "t": -0.22,
+   "p": 0.828
+  },
+  "n_obs": 496
+ },
+ "C_dose_response__spread__ordinary_corporate_excl_banks_insurers_winsor20": {
+  "share_w20": {
+   "coef_bps": -3.5,
+   "se": 15.9,
+   "t": -0.22,
+   "p": 0.828
+  },
+  "n_obs": 496
+ },
+ "C_ordinary_corporate_excl_banks_insurers_n_bonds_share_over_2pct": 0,
+ "C_ordinary_corporate_excl_banks_insurers_share_mean_pct": 0.07,
+ "C_share_distribution_pct": {
+  "count": 646.0,
+  "mean": 0.81,
+  "std": 4.36,
+  "min": 0.0,
+  "25%": 0.0,
+  "50%": 0.0,
+  "75%": 0.15,
+  "max": 50.17
+ },
+ "C_bonds_with_share_over_5pct": 14,
+ "bound_by_instrument_class": {
+  "מובנות/מסחרי": {
+   "bonds": 229,
+   "total_bn": 145.5,
+   "bound_bn": 33.6,
+   "bound_share_pct": 23.13
+  },
+  "קונצרני - בנקים וביטוח": {
+   "bonds": 168,
+   "total_bn": 129.8,
+   "bound_bn": 2.4,
+   "bound_share_pct": 1.85
+  },
+  "קונצרני - ענף לא ידוע (לא מוחזק במסלולים)": {
+   "bonds": 1355,
+   "total_bn": 24.1,
+   "bound_bn": 0.4,
+   "bound_share_pct": 1.81
+  },
+  "קונצרני - שאר הענפים": {
+   "bonds": 676,
+   "total_bn": 267.2,
+   "bound_bn": 0.2,
+   "bound_share_pct": 0.06
+  }
+ }
+}
