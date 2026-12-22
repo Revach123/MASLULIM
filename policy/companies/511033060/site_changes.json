@@ -1,11 +1,20 @@
 [
  {
-  "kind": "new_item",
+  "kind": "fetch_failed",
   "page": "https://www.harel-group.co.il/long-term-savings/study-funds/plans/regular-army/Pages/regular-army.aspx",
-  "text": "דוח חודשי נובמבר 2026",
-  "href": "https://media.harel-group.co.il/media/wgtdf0qc/קרן-חיסכון-לצבא-הקבע_202611-נכסים.xlsx",
+  "text": "403",
+  "href": "https://www.harel-group.co.il/long-term-savings/study-funds/plans/regular-army/Pages/regular-army.aspx",
   "legal_id": "511033060",
   "company": "קרן החסכון לצבא הקבע - חברה לניהול קופות גמל בע\"מ",
-  "detected": "2026-12-21T11:50:14+00:00"
+  "detected": "2026-12-22T11:25:31+00:00"
+ },
+ {
+  "kind": "fetch_failed",
+  "page": "https://www.harel-group.co.il",
+  "text": "403",
+  "href": "https://www.harel-group.co.il",
+  "legal_id": "511033060",
+  "company": "קרן החסכון לצבא הקבע - חברה לניהול קופות גמל בע\"מ",
+  "detected": "2026-12-22T11:25:31+00:00"
  }
 ]
