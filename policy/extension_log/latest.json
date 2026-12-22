@@ -1,7 +1,7 @@
 {
  "extension_version": "2.57.0",
  "started": "2026-12-22T14:30:10.524Z",
- "updated": "2026-12-22T20:54:29.542Z",
+ "updated": "2026-12-22T20:57:26.656Z",
  "final": false,
  "stopped": false,
  "rules_from_github": true,
@@ -24,7 +24,7 @@
   "_note_returns": "returns_rx: קבצי מרכיבי תשואה לאתרי kind=returns (מוגדרים ב-extension_sites.json מ-returns_extension בהגדרות האתר); נשמרים ב-policy/inbox/<id>/returns/"
  },
  "total_sites": 24,
- "done_sites": 2,
+ "done_sites": 3,
  "new_docs": 0,
  "skipped_complete": [],
  "active": [
@@ -33,7 +33,14 @@
    "page": "https://www.menoramivt.co.il/funds/gemel-14679",
    "page_no": 50,
    "pages": 112,
-   "step": "פותח אקורדיונים ואוסף קישורים"
+   "step": "לוחץ על כפתורי הורדה"
+  },
+  {
+   "name": "אלטשולר שחם גמל ופנסיה בע\"מ",
+   "page": "https://www.as-invest.co.il",
+   "page_no": 9,
+   "pages": 89,
+   "step": "טוען עמוד"
   }
  ],
  "sites": [
@@ -107,6 +114,14 @@
     "\"עתודות\" - קרן פנס: links=2 files=0 clicked=0 captured=0 selected=0"
    ],
    "new_files": []
+  },
+  {
+   "legal_id": "512245812",
+   "name": "מנורה מבטחים פנסיה וגמל בע\"מ",
+   "new_docs": 0,
+   "errors": [
+    "timeout 3000s: site מנורה מבטחים פנסיה וגמל בע\"מ"
+   ]
   }
  ]
 }
