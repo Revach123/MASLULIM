@@ -1,11 +1,29 @@
 [
  {
-  "kind": "new_item",
-  "page": "https://www.harel-group.co.il/long-term-savings/severance/severance-packages/Pages/personal-profile-820/personal-profile.aspx",
-  "text": "דוח חודשי נובמבר 2026",
-  "href": "https://media.harel-group.co.il/media/2cqd5zf1/הראל-פרופיל-אישי-למעסיק_202611-נכסים.xlsx",
+  "kind": "fetch_failed",
+  "page": "https://www.harel-group.co.il/about/harel-group/harel-pensia-gemel/gemel-pensia/investment-policy",
+  "text": "403",
+  "href": "https://www.harel-group.co.il/about/harel-group/harel-pensia-gemel/gemel-pensia/investment-policy",
   "legal_id": "512267592",
   "company": "הראל פנסיה וגמל בע\"מ",
-  "detected": "2026-12-21T11:59:22+00:00"
+  "detected": "2026-12-22T11:31:09+00:00"
+ },
+ {
+  "kind": "fetch_failed",
+  "page": "https://www.harel-group.co.il/long-term-savings/severance/severance-packages/Pages/personal-profile-820/personal-profile.aspx",
+  "text": "403",
+  "href": "https://www.harel-group.co.il/long-term-savings/severance/severance-packages/Pages/personal-profile-820/personal-profile.aspx",
+  "legal_id": "512267592",
+  "company": "הראל פנסיה וגמל בע\"מ",
+  "detected": "2026-12-22T11:31:09+00:00"
+ },
+ {
+  "kind": "fetch_failed",
+  "page": "https://www.harel-group.co.il",
+  "text": "403",
+  "href": "https://www.harel-group.co.il",
+  "legal_id": "512267592",
+  "company": "הראל פנסיה וגמל בע\"מ",
+  "detected": "2026-12-22T11:31:09+00:00"
  }
 ]
