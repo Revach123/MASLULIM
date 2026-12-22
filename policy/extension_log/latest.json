@@ -1,8 +1,8 @@
 {
  "extension_version": "2.57.0",
  "started": "2026-12-22T14:30:10.524Z",
- "updated": "2026-12-22T22:18:26.644Z",
- "final": false,
+ "updated": "2026-12-22T22:18:55.278Z",
+ "final": true,
  "stopped": false,
  "rules_from_github": true,
  "rules": {
@@ -24,7 +24,7 @@
   "_note_returns": "returns_rx: קבצי מרכיבי תשואה לאתרי kind=returns (מוגדרים ב-extension_sites.json מ-returns_extension בהגדרות האתר); נשמרים ב-policy/inbox/<id>/returns/"
  },
  "total_sites": 24,
- "done_sites": 23,
+ "done_sites": 24,
  "new_docs": 824,
  "skipped_complete": [],
  "active": [
@@ -34,13 +34,6 @@
    "page_no": 50,
    "pages": 112,
    "step": "לוחץ על כפתורי הורדה"
-  },
-  {
-   "name": "עוצ\"מ - אגודה שיתופית לניהול קופות גמל בע\"מ",
-   "page": "https://www.otzem-gemel.co.il",
-   "page_no": 1,
-   "pages": 1,
-   "step": "פותח אקורדיונים ואוסף קישורים"
   }
  ],
  "sites": [
@@ -23895,6 +23888,67 @@
     "   ? related_parties-united-december-2022(1).xlsx | דצמבר 2022 | דצמבר 2022",
     "   ? related_parties-united-december-2021.xlsx | דצמבר 2021 | דצמבר 2021",
     "   ? related_parties-united-december-2020.xlsx | דצמבר 2020 | דצמבר 2020"
+   ],
+   "new_files": []
+  },
+  {
+   "legal_id": "570009449",
+   "name": "עוצ\"מ - אגודה שיתופית לניהול קופות גמל בע\"מ",
+   "pages": [
+    {
+     "url": "https://www.otzem-gemel.co.il",
+     "cache": "none",
+     "links": 174,
+     "followed": [],
+     "files": 5,
+     "clicked": 0,
+     "captured": 0,
+     "selected": [],
+     "unselected_files": [
+      {
+       "file": "https://otzem-gemel.co.il/wp-content/uploads/2024/11/9_תשואותכללי-2013.pdf",
+       "text": "תשואות מסלול כללי 2013",
+       "ctx": ""
+      },
+      {
+       "file": "https://otzem-gemel.co.il/wp-content/uploads/2024/11/9_תשואותכללי-2013.pdf",
+       "text": "הורד",
+       "ctx": ""
+      },
+      {
+       "file": "https://otzem-gemel.co.il/wp-content/uploads/2024/11/9_תשואותאגח-2013.pdf",
+       "text": "תשואות מסלול אג”ח 2013",
+       "ctx": ""
+      },
+      {
+       "file": "https://otzem-gemel.co.il/wp-content/uploads/2024/11/9_תשואותאגח-2013.pdf",
+       "text": "הורד",
+       "ctx": ""
+      },
+      {
+       "file": "http://tag.tagmulimta.co.il/SiteData/8/file/Nehasim/שאלות ותשובות לעמיתים במצב חירום בתגמולים תל אביב.pdf",
+       "text": "שאלות ותשובות לעמיתים בשעת חירום",
+       "ctx": ""
+      }
+     ]
+    }
+   ],
+   "new_docs": 0,
+   "found": 5,
+   "selected": 0,
+   "had": 0,
+   "head_skip": 0,
+   "cache_none": 1,
+   "errors": [
+    "https://www.otzem-gemel.co.il: timeout 90s: pageCollectLinks -> light collect"
+   ],
+   "diag": [
+    "עוצ\"מ - אגודה שיתו: links=174 files=5 clicked=0 captured=0 selected=0",
+    "   ? 9_תשואותכללי-2013.pdf | תשואות מסלול כללי 2013 | ",
+    "   ? 9_תשואותכללי-2013.pdf | הורד | ",
+    "   ? 9_תשואותאגח-2013.pdf | תשואות מסלול אג”ח 2013 | ",
+    "   ? 9_תשואותאגח-2013.pdf | הורד | ",
+    "   ? שאלות ותשובות לעמיתים במצב חירום בתגמולים תל אביב.pdf | שאלות ותשובות לעמיתים בשעת חירום | "
    ],
    "new_files": []
   }
