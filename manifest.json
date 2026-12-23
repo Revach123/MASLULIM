@@ -11638,17 +11638,6 @@
       "quarter": 2,
       "path": "reports/2026Q2/520024985_gm_0226.xlsx"
     },
-    "3295685": {
-      "DocumentId": "3295685",
-      "LegalId": "513026484",
-      "ParentCorpName": "הפניקס פנסיה וגמל בע\"מ ",
-      "SystemName": "פנסיה",
-      "ReportPeriodDesc": "2026 רבעון 3",
-      "StatusDate": "2026-12-17T11:16:06+02:00",
-      "year": 2026,
-      "quarter": 3,
-      "path": "reports/2026Q3/513026484_pn_0326.xlsx"
-    },
     "3295693": {
       "DocumentId": "3295693",
       "LegalId": "513026484",
@@ -11681,6 +11670,17 @@
       "year": 2026,
       "quarter": 3,
       "path": "reports/2026Q3/520023185_in_0326.xlsx"
+    },
+    "3299443": {
+      "DocumentId": "3299443",
+      "LegalId": "513026484",
+      "ParentCorpName": "הפניקס פנסיה וגמל בע\"מ ",
+      "SystemName": "פנסיה",
+      "ReportPeriodDesc": "2026 רבעון 3",
+      "StatusDate": "2026-12-22T11:46:11+02:00",
+      "year": 2026,
+      "quarter": 3,
+      "path": "reports/2026Q3/513026484_pn_0326.xlsx"
     }
   },
   "backfill": {
