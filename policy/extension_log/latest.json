@@ -1,7 +1,7 @@
 {
  "extension_version": "2.57.0",
  "started": "2026-12-23T22:50:11.647Z",
- "updated": "2026-12-23T22:53:34.172Z",
+ "updated": "2026-12-23T22:54:31.952Z",
  "final": false,
  "stopped": false,
  "rules_from_github": true,
@@ -24,8 +24,8 @@
   "_note_returns": "returns_rx: קבצי מרכיבי תשואה לאתרי kind=returns (מוגדרים ב-extension_sites.json מ-returns_extension בהגדרות האתר); נשמרים ב-policy/inbox/<id>/returns/"
  },
  "total_sites": 21,
- "done_sites": 1,
- "new_docs": 0,
+ "done_sites": 2,
+ "new_docs": 43,
  "skipped_complete": [
   {
    "legal_id": "510930654",
@@ -46,15 +46,7 @@
    "last_ok": ""
   }
  ],
- "active": [
-  {
-   "name": "איי. די. איי. חברה לביטוח בע\"מ",
-   "page": "https://www.555.co.il/about/financial_reports/votes.html",
-   "page_no": 1,
-   "pages": 2,
-   "step": "מוריד קובץ 26/43"
-  }
- ],
+ "active": [],
  "sites": [
   {
    "legal_id": "513173393",
@@ -19306,6 +19298,179 @@
     "   ? קופת-גמל-סקירת-הנהלה-2013.pdf | סקירת הנהלה ליום 31.12.2013 | עברית - HE פתח חיפוש אזור אישי סוכנים מעסיקים מתפעלים Toggle"
    ],
    "new_files": []
+  },
+  {
+   "legal_id": "513910703",
+   "name": "איי. די. איי. חברה לביטוח בע\"מ",
+   "pages": [
+    {
+     "url": "https://www.555.co.il/about/financial_reports/votes.html",
+     "cache": "none",
+     "links": 205,
+     "followed": [],
+     "files": 43,
+     "clicked": 4,
+     "captured": 0,
+     "selected": [
+      "https://www.555.co.il/sites/default/files/Forms/Voting Policy 2026.pdf",
+      "https://www.555.co.il/sites/default/files/Forms/Mediniut_Hatzbaa_2025_New.pdf",
+      "https://www.555.co.il/sites/default/files/General/mediniut_hatzbaa_Mungash_2024.pdf",
+      "https://www.555.co.il/sites/default/files/General/mediniut_atzbaa_2023.pdf",
+      "https://www.555.co.il/sites/default/files/General/mediniut_atzbaa_Emda_2023.pdf",
+      "https://www.555.co.il/sites/default/files/General/2026-General-Meeting-Voting-Policy-Excel-file.xlsx",
+      "https://www.555.co.il/sites/default/files/Forms/assefot_01.01-31.12.25.xlsx",
+      "https://www.555.co.il/sites/default/files/Forms/assefot_2024_final.xlsx",
+      "https://www.555.co.il/sites/default/files/Forms/2023.xlsx",
+      "https://www.555.co.il/sites/default/files/General/asefot10.5.2023.pdf",
+      "https://www.555.co.il/sites/default/files/General/asefot28.12.2022.pdf",
+      "https://www.555.co.il/sites/default/files/Forms/asefot14.12.2022.pdf",
+      "https://www.555.co.il/sites/default/files/Forms/asefot28.09.2022.pdf",
+      "https://www.555.co.il/sites/default/files/General/asefot14.08.2022.pdf",
+      "https://www.555.co.il/sites/default/files/Forms/asefot14.04.2022_0.pdf",
+      "https://www.555.co.il/sites/default/files/Forms/asefot02.03.2022.pdf",
+      "https://www.555.co.il/sites/default/files/Forms/asefot03.01.2022.pdf",
+      "https://www.555.co.il/sites/default/files/Forms/asefot08.12.2021.pdf",
+      "https://www.555.co.il/sites/default/files/Forms/asefot13.10.2021.pdf",
+      "https://www.555.co.il/sites/default/files/Forms/asefot28.07.2021.pdf",
+      "https://www.555.co.il/sites/default/files/Forms/asefot02.06.2021.pdf",
+      "https://www.555.co.il/sites/default/files/business/asefot05.05.2021.pdf",
+      "https://www.555.co.il/sites/default/files/Forms/asefot15.03.2021.pdf",
+      "https://www.555.co.il/sites/default/files/Forms/asefot07.02.2021_0.pdf",
+      "https://www.555.co.il/sites/default/files/General/asefot24.01.2021.pdf",
+      "https://www.555.co.il/sites/default/files/General/asefot31.12.2020_0.pdf",
+      "https://www.555.co.il/sites/default/files/Forms/asefot_12.11.20.pdf",
+      "https://www.555.co.il/sites/default/files/General/assefot_30_07_2026_accessible.pdf",
+      "https://www.555.co.il/sites/default/files/General/IDI-Insurance-Notice-of-Special-Annual-Meeting-May-2026_Mungash.pdf",
+      "https://www.555.co.il/sites/default/files/General/איידיאיי ביטוח- מודעה לאסיפה כללית 8.1.2026(11945887.3).pdf",
+      "https://www.555.co.il/sites/default/files/Forms/asefot_22.6.2025.pdf",
+      "https://www.555.co.il/sites/default/files/General/asefot_7_4_2024.pdf",
+      "https://www.555.co.il/sites/default/files/General/asefot_17_12_2023.pdf",
+      "https://www.555.co.il/sites/default/files/General/asefot29.6.2023.pdf",
+      "https://www.555.co.il/sites/default/files/Forms/kinus_asefa30.03.23.pdf",
+      "https://www.555.co.il/sites/default/files/Forms/kinus_asefa3.4.23.pdf",
+      "https://www.555.co.il/sites/default/files/General/kinusasefa_2.2.2023.pdf",
+      "https://www.555.co.il/sites/default/files/Forms/kinus_asefa_26_1_23_0.pdf",
+      "https://www.555.co.il/sites/default/files/Forms/asefot2_10_2022.pdf",
+      "https://www.555.co.il/sites/default/files/Forms/kinusasefa1.5.2022.pdf",
+      "https://www.555.co.il/sites/default/files/General/kinusasefa17.12.20_0.pdf",
+      "https://www.555.co.il/sites/default/files/Forms/kinusasefot_4.5.20.pdf",
+      "https://www.555.co.il/sites/default/files/Forms/asefot11.3.20.pdf"
+     ],
+     "unselected_files": []
+    },
+    {
+     "url": "https://www.555.co.il/about/hashkaot.html",
+     "cache": "hit",
+     "links": 26,
+     "followed": [],
+     "files": 15,
+     "clicked": 0,
+     "captured": 0,
+     "selected": [
+      "https://www.555.co.il/sites/default/files/Forms/medidyut2026.xlsx",
+      "https://www.555.co.il/sites/default/files/Forms/medidyut2025.xlsx",
+      "https://www.555.co.il/sites/default/files/General/medinyut_7.2024.xlsx",
+      "https://www.555.co.il/sites/default/files/General/medinyut_new_2024.xlsx",
+      "https://www.555.co.il/sites/default/files/General/medidyut2023.xlsx",
+      "https://www.555.co.il/sites/default/files/Forms/medidyut2022_0.xlsx",
+      "https://www.555.co.il/sites/default/files/General/medidyut2021.xlsx",
+      "https://www.555.co.il/sites/default/files/Forms/medinyut2020.xlsx",
+      "https://www.555.co.il/sites/default/files/Forms/Corporate governance standards 2026.pdf"
+     ],
+     "unselected_files": [
+      {
+       "file": "https://www.555.co.il/sites/default/files/Forms/ESG 2026_announcement.pdf",
+       "text": "לצפייה",
+       "ctx": "2026 2025 2024 2023 2022 2021 2020 אמות מידה 2026 הצהרה מראש של גוף מוסדי על מדיניות ההשקעה שלו לצפי"
+      },
+      {
+       "file": "https://www.555.co.il/sites/default/files/Forms/invest_policy_ESG_2025.pdf",
+       "text": "לצפייה",
+       "ctx": "2026 2025 2024 2023 2022 2021 2020 אמות מידה 2026 הצהרה מראש של גוף מוסדי על מדיניות ההשקעה שלו לצפי"
+      },
+      {
+       "file": "https://www.555.co.il/sites/default/files/General/invest_policy_ESG_2024_New.pdf.pdf",
+       "text": "לצפייה",
+       "ctx": "2026 2025 2024 2023 2022 2021 2020 אמות מידה 2026 הצהרה מראש של גוף מוסדי על מדיניות ההשקעה שלו לצפי"
+      },
+      {
+       "file": "https://www.555.co.il/sites/default/files/General/invest_policy_ESG_2023.pdf",
+       "text": "לצפייה",
+       "ctx": "2026 2025 2024 2023 2022 2021 2020 אמות מידה 2026 הצהרה מראש של גוף מוסדי על מדיניות ההשקעה שלו לצפי"
+      },
+      {
+       "file": "https://www.555.co.il/sites/default/files/Forms/integrating_esg_principles_investment_policies.pdf",
+       "text": "לצפייה",
+       "ctx": "2026 2025 2024 2023 2022 2021 2020 אמות מידה 2026 הצהרה מראש של גוף מוסדי על מדיניות ההשקעה שלו לצפי"
+      },
+      {
+       "file": "https://www.555.co.il/sites/default/files/General/invest_policy_ESG_2024_New.pdf",
+       "text": "(html)",
+       "ctx": ""
+      }
+     ]
+    }
+   ],
+   "new_docs": 43,
+   "found": 58,
+   "selected": 52,
+   "had": 9,
+   "head_skip": 0,
+   "cache_none": 1,
+   "page_cache": 1,
+   "cache_hit": 1,
+   "old_skip": 9,
+   "mode": "map",
+   "errors": [],
+   "diag": [
+    "איי. די. איי. חברה: links=205 files=43 clicked=4 captured=0 selected=43",
+    "איי. די. איי. חברה: links=26 files=15 clicked=0 captured=0 selected=9"
+   ],
+   "new_files": [
+    "273216fa52f8_Voting_Policy_2026.pdf",
+    "3136a4e0caca_2026-General-Meeting-Voting-Policy-Excel-file.xlsx",
+    "b24409505efa_assefot_30_07_2026_accessible.pdf",
+    "b57b817df682_IDI-Insurance-Notice-of-Special-Annual-Meeting-May-2026_Mungash.pdf",
+    "ed3b94423b9e_איידיאיי_ביטוח-_מודעה_לאסיפה_כללית_8.1.2026_11945887.3_.pdf",
+    "50ba3a055853_Mediniut_Hatzbaa_2025_New.pdf",
+    "61d81c7fab2a_asefot_22.6.2025.pdf",
+    "699d12e20bc9_mediniut_hatzbaa_Mungash_2024.pdf",
+    "4b81f6c3497a_assefot_2024_final.xlsx",
+    "ff7f27bc5490_asefot_7_4_2024.pdf",
+    "27015890f154_mediniut_atzbaa_2023.pdf",
+    "ad68945e4af9_mediniut_atzbaa_Emda_2023.pdf",
+    "f00a1c1f87c2_2023.xlsx",
+    "5ec9db5e60e3_asefot10.5.2023.pdf",
+    "d9cb16f83387_asefot_17_12_2023.pdf",
+    "8063315e093c_asefot29.6.2023.pdf",
+    "7172e75d77a7_kinusasefa_2.2.2023.pdf",
+    "8ea0a3440f69_asefot28.12.2022.pdf",
+    "4cb974c2ad08_asefot14.12.2022.pdf",
+    "78fe0fce3f49_asefot28.09.2022.pdf",
+    "478b0ccb02dc_asefot14.08.2022.pdf",
+    "251d4678df75_asefot14.04.2022_0.pdf",
+    "1de035d40dcc_asefot02.03.2022.pdf",
+    "cf0fc7e87f2c_asefot03.01.2022.pdf",
+    "056a2399912e_asefot2_10_2022.pdf",
+    "87b456568095_kinusasefa1.5.2022.pdf",
+    "eac63b416b46_asefot08.12.2021.pdf",
+    "d7eb64cbd1a1_asefot13.10.2021.pdf",
+    "0242017ed182_asefot28.07.2021.pdf",
+    "212179fc85f9_asefot02.06.2021.pdf",
+    "004398962d1c_asefot05.05.2021.pdf",
+    "804b3cea55b2_asefot15.03.2021.pdf",
+    "add59695500f_asefot07.02.2021_0.pdf",
+    "1d9122d071b3_asefot24.01.2021.pdf",
+    "76fe72648379_asefot31.12.2020_0.pdf",
+    "90370ccbec46_assefot_01.01-31.12.25.xlsx",
+    "50ff60513a70_asefot_12.11.20.pdf",
+    "661324d05244_kinus_asefa30.03.23.pdf",
+    "6fc248ae81ff_kinus_asefa3.4.23.pdf",
+    "33a5dd135dc9_kinus_asefa_26_1_23_0.pdf",
+    "1bb4d9b9bfd9_kinusasefa17.12.20_0.pdf",
+    "580de5f3c027_kinusasefot_4.5.20.pdf",
+    "b611b86d2712_asefot11.3.20.pdf"
+   ]
   }
  ]
 }
