@@ -1,6 +1,6 @@
 {
  "legal_id": "520023185",
- "taken": "2026-12-23T13:03:01+00:00",
+ "taken": "2026-12-24T23:02:07+00:00",
  "pages": {
   "https://www.fnx.co.il/SPF/iframe-phoenix-general-pension-yield-components.aspx": {
    "product": "פנסיה",
@@ -1143,116 +1143,11 @@
   },
   "https://www.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx": {
    "product": "פנסיה",
-   "status": 200,
-   "method": "browser",
-   "text_hash": "a6f367f694f53abee5484f193e8b3c988d97564f",
-   "text_head": " מרכיבי התשואה ינואר - ספטמבר 2026 ינואר - יוני 2026 ינואר - מרץ 2026 ינואר - דצמבר 2025 ינואר - ספטמבר 2025 ינואר - יוני 2025 ינואר - מרץ 2025 ינואר - דצמבר 2024 ינואר - ספטמבר 2024 ינואר - יוני 2024 << | < הבא | 1 2 | הקודם > | >> נגישות ",
-   "items": [
-    {
-     "text": "מרכיבי התשואה ינואר - ספטמבר 2026 ינואר - יוני 2026 ינואר - מרץ 2026 ינואר - דצמבר 2025 ינואר - ספטמבר 2025 ינואר - יוני 2025 ינואר - מרץ 2025 ינואר - דצמבר 2024 ינואר - ספטמבר 2024 ינואר - יוני 2024 הורדה",
-     "href": "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx",
-     "year": "2026",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - ספטמבר 2026",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_26.xlsx",
-     "year": "2026",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - מרץ 2026",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-03_26.xlsx",
-     "year": "2026",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - יוני 2026",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_26.xlsx",
-     "year": "2026",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - ספטמבר 2025",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_25.xlsx",
-     "year": "2025",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - מרץ 2025",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-03_25.xlsx",
-     "year": "2025",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - יוני 2025",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_25.xlsx",
-     "year": "2025",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - דצמבר 2025",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-12_25.xlsx",
-     "year": "2025",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - ספטמבר 2024",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_24.xls",
-     "year": "2024",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - יוני 2024",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_24.xls",
-     "year": "2024",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - דצמבר 2024",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-12_24.xls",
-     "year": "2024",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "להורדת מודול נגישות חינם",
-     "href": "http://www.negishim.org/",
-     "year": null,
-     "iframe": false,
-     "doc": true,
-     "internal": false
-    },
-    {
-     "text": "<<",
-     "href": "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx?page=2",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    }
-   ]
+   "status": 403,
+   "method": "requests",
+   "text_hash": null,
+   "text_head": "",
+   "items": []
   },
   "https://www.fnx.co.il/SPF/iframe-basic-member-pension-fund-yield-components.aspx": {
    "product": "פנסיה",
@@ -2738,6 +2633,1220 @@
     }
    ]
   },
+  "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx?page=2": {
+   "product": "פנסיה",
+   "status": 200,
+   "method": "browser",
+   "text_hash": "1e6766421f6356d294c6f0c9cdb6b5ebbdc49df2",
+   "text_head": " מרכיבי התשואה ינואר - מרץ 2024 ינואר - דצמבר 2023 ינואר - ספטמבר 2023 ינואר - יוני 2023 << | < הבא | 1 2 | הקודם > | >> נגישות ",
+   "items": [
+    {
+     "text": "מרכיבי התשואה ינואר - מרץ 2024 ינואר - דצמבר 2023 ינואר - ספטמבר 2023 ינואר - יוני 2023 << | < הבא | 1 2 | הקודם > | >> הורדה",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx?page=2",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - מרץ 2024",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-03_24.xls",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - מרץ 2024",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-03_24.xls",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2023",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_23.xls",
+     "year": "2023",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2023",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_23.xls",
+     "year": "2023",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2023",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_23.xls",
+     "year": "2023",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2023",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_23.xls",
+     "year": "2023",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2023",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-12_23.xls",
+     "year": "2023",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2023",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-12_23.xls",
+     "year": "2023",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "להורדת מודול נגישות חינם",
+     "href": "http://www.negishim.org/",
+     "year": null,
+     "iframe": false,
+     "doc": true,
+     "internal": false
+    },
+    {
+     "text": ">>",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "1 2 1",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx?page=1",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    }
+   ]
+  },
+  "https://www.fnx.co.il/SPF/iframe-yield-components.aspx": {
+   "product": "גמל",
+   "status": 200,
+   "method": "browser",
+   "text_hash": "9df9981f5a6485f4ff7b2fe5dfa05636503a895e",
+   "text_head": " מרכיבי תשואה חודשית ינואר - דצמבר 2017 - הפניקס השתלמות ינואר - דצמבר 2017 - הפניקס מרכזית לפיצויים ינואר - דצמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ספטמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ספטמבר 2017 - הפניקס השתלמות ינואר - ספטמבר 2017 - הפניקס מרכזית לפיצויים ינואר - יוני 2017 - הפניקס תגמולים ופיצויים ינואר - יוני 2017 - הפניקס השתלמות ינואר - יוני 2017 - הפניקס מרכזית לפיצויים מאי 2017 - הפניקס תגמולים ופיצויים << | < הבא | 1 2 3 | הקודם > | >> מרכיבי תשואה רבעונית רבעון ראשון 2017 - הפניקס מרכזית לפיצויים רבעון ראשון 2017 - הפניקס השתלמות רבעון ראשון 2017 - הפניקס תגמולים רבעו",
+   "items": [
+    {
+     "text": "רבעון ראשון 2017 - הפניקס תגמולים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q1_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון ראשון 2017 - הפניקס מרכזית לפיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q1_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון ראשון 2017 - הפניקס השתלמות",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q1_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מרכיבי תשואה חודשית ינואר - דצמבר 2017 - הפניקס השתלמות ינואר - דצמבר 2017 - הפניקס מרכזית לפיצויים ינואר - דצמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ספטמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ס הורדה",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מאי 2017 - הפניקס תגמולים ופיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_5_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2017 - הפניקס תגמולים ופיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_01-09_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2017 - הפניקס מרכזית לפיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_01-09_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2017 - הפניקס השתלמות",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_01-09_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2017 - הפניקס תגמולים ופיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_6_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2017 - הפניקס מרכזית לפיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_6_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2017 - הפניקס השתלמות",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_6_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2017 - הפניקס תגמולים ופיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_12_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2017 - הפניקס מרכזית לפיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_12_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2017 - הפניקס השתלמות",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_12_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שני 2016 - הפניקס תגמולים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q2_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שלישי 2016 - הפניקס תגמולים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q3_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שלישי 2016 - הפניקס מרכזית לפיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q3_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שלישי 2016 - הפניקס השתלמות",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q3_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון רביעי 2016 - הפניקס תגמולים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q4_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון רביעי 2016 - הפניקס מרכזית לפיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q4_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון רביעי 2016 - הפניקס השתלמות",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q4_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "להורדת מודול נגישות חינם",
+     "href": "http://www.negishim.org/",
+     "year": null,
+     "iframe": false,
+     "doc": true,
+     "internal": false
+    },
+    {
+     "text": "<<",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=3",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "< הבא",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=2",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    }
+   ]
+  },
+  "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx?page=1": {
+   "product": "פנסיה",
+   "status": 200,
+   "method": "browser",
+   "text_hash": "a6f367f694f53abee5484f193e8b3c988d97564f",
+   "text_head": " מרכיבי התשואה ינואר - ספטמבר 2026 ינואר - יוני 2026 ינואר - מרץ 2026 ינואר - דצמבר 2025 ינואר - ספטמבר 2025 ינואר - יוני 2025 ינואר - מרץ 2025 ינואר - דצמבר 2024 ינואר - ספטמבר 2024 ינואר - יוני 2024 << | < הבא | 1 2 | הקודם > | >> נגישות ",
+   "items": [
+    {
+     "text": "מרכיבי התשואה הרבעונית הורדת טפסים למחשב הורדה הטפסים שנבחרו יורדו למחשב שלך כקובץ Zip הורדה",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx?page=1",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2026",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_26.xlsx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2026",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_26.xlsx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - מרץ 2026",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-03_26.xlsx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - מרץ 2026",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-03_26.xlsx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2026",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_26.xlsx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2026",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_26.xlsx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2025",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_25.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2025",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_25.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - מרץ 2025",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-03_25.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - מרץ 2025",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-03_25.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2025",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_25.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2025",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_25.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2025",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-12_25.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2025",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-12_25.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2024",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_24.xls",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2024",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_24.xls",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2024",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_24.xls",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2024",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_24.xls",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2024",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-12_24.xls",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2024",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-12_24.xls",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "להורדת מודול נגישות חינם",
+     "href": "http://www.negishim.org/",
+     "year": null,
+     "iframe": false,
+     "doc": true,
+     "internal": false
+    },
+    {
+     "text": "<<",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx?page=2",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    }
+   ]
+  },
+  "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx": {
+   "product": "פנסיה",
+   "status": 200,
+   "method": "browser",
+   "text_hash": "a6f367f694f53abee5484f193e8b3c988d97564f",
+   "text_head": " מרכיבי התשואה ינואר - ספטמבר 2026 ינואר - יוני 2026 ינואר - מרץ 2026 ינואר - דצמבר 2025 ינואר - ספטמבר 2025 ינואר - יוני 2025 ינואר - מרץ 2025 ינואר - דצמבר 2024 ינואר - ספטמבר 2024 ינואר - יוני 2024 << | < הבא | 1 2 | הקודם > | >> נגישות ",
+   "items": [
+    {
+     "text": "מרכיבי התשואה הרבעונית הורדת טפסים למחשב הורדה הטפסים שנבחרו יורדו למחשב שלך כקובץ Zip הורדה",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2026",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_26.xlsx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2026",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_26.xlsx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - מרץ 2026",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-03_26.xlsx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - מרץ 2026",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-03_26.xlsx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2026",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_26.xlsx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2026",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_26.xlsx",
+     "year": "2026",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2025",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_25.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2025",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_25.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - מרץ 2025",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-03_25.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - מרץ 2025",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-03_25.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2025",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_25.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2025",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_25.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2025",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-12_25.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2025",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-12_25.xlsx",
+     "year": "2025",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2024",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_24.xls",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2024",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_24.xls",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2024",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_24.xls",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2024",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_24.xls",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2024",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-12_24.xls",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2024",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-12_24.xls",
+     "year": "2024",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "להורדת מודול נגישות חינם",
+     "href": "http://www.negishim.org/",
+     "year": null,
+     "iframe": false,
+     "doc": true,
+     "internal": false
+    },
+    {
+     "text": "<<",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx?page=2",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    }
+   ]
+  },
+  "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=3": {
+   "product": "גמל",
+   "status": 200,
+   "method": "browser",
+   "text_hash": "41ee0af8f8ad060207fe2a53f27f5dc0f13d5851",
+   "text_head": " מרכיבי תשואה חודשית פברואר 2017 - הפניקס תגמולים ופיצויים ינואר 2017 - הפניקס מרכזית לפיצויים ינואר 2017 - הפניקס השתלמות ינואר 2017 - הפניקס תגמולים ופיצויים << | < הבא | 1 2 3 | הקודם > | >> מרכיבי תשואה רבעונית רבעון ראשון 2017 - הפניקס מרכזית לפיצויים רבעון ראשון 2017 - הפניקס השתלמות רבעון ראשון 2017 - הפניקס תגמולים רבעון רביעי 2016 - הפניקס תגמולים רבעון רביעי 2016 - הפניקס השתלמות רבעון רביעי 2016 - הפניקס מרכזית לפיצויים רבעון שלישי 2016 - הפניקס מרכזית לפיצויים רבעון שלישי 2016 - הפניקס השתלמות רבעון שלישי 2016 - הפניקס תגמולים רבעון שני 2016 - הפניקס תגמולים << | < הבא | 1 2 | הקוד",
+   "items": [
+    {
+     "text": "רבעון ראשון 2017 - הפניקס תגמולים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q1_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון ראשון 2017 - הפניקס תגמולים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q1_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון ראשון 2017 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q1_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון ראשון 2017 - הפניקס מרכזית לפיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q1_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון ראשון 2017 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q1_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון ראשון 2017 - הפניקס השתלמות",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q1_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "פברואר 2017 - הפניקס תגמולים ופיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_2_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "פברואר 2017 - הפניקס תגמולים ופיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_2_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מרכיבי תשואה חודשית פברואר 2017 - הפניקס תגמולים ופיצויים ינואר 2017 - הפניקס מרכזית לפיצויים ינואר 2017 - הפניקס השתלמות ינואר 2017 - הפניקס תגמולים ופיצויים << | < הבא | 1 2 3 | הקודם > | >> הורדת ט הורדה",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=3",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר 2017 - הפניקס תגמולים ופיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_1_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר 2017 - הפניקס תגמולים ופיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_1_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר 2017 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_1_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר 2017 - הפניקס מרכזית לפיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_1_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר 2017 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_1_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר 2017 - הפניקס השתלמות",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_1_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שני 2016 - הפניקס תגמולים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q2_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שני 2016 - הפניקס תגמולים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q2_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שלישי 2016 - הפניקס תגמולים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q3_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שלישי 2016 - הפניקס תגמולים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q3_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שלישי 2016 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q3_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שלישי 2016 - הפניקס מרכזית לפיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q3_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שלישי 2016 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q3_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שלישי 2016 - הפניקס השתלמות",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q3_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון רביעי 2016 - הפניקס תגמולים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q4_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון רביעי 2016 - הפניקס תגמולים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q4_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון רביעי 2016 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q4_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון רביעי 2016 - הפניקס מרכזית לפיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q4_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון רביעי 2016 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q4_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון רביעי 2016 - הפניקס השתלמות",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q4_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "להורדת מודול נגישות חינם",
+     "href": "http://www.negishim.org/",
+     "year": null,
+     "iframe": false,
+     "doc": true,
+     "internal": false
+    },
+    {
+     "text": ">>",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "< הבא",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=4",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "1 2 3 2",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=2",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "1 2 3 1",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=1",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    }
+   ]
+  },
+  "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=2": {
+   "product": "גמל",
+   "status": 200,
+   "method": "browser",
+   "text_hash": "243ac9ef873e57c89c519aea99557ec7967e99d6",
+   "text_head": " מרכיבי תשואה חודשית מאי 2017 - הפניקס השתלמות מאי 2017 - הפניקס מרכזית לפיצויים אפריל 2017 - הפניקס מרכזית לפיצויים אפריל 2017 - הפניקס השתלמות אפריל 2017 - הפניקס תגמולים ופיצויים מרץ 2017 - הפניקס מרכזית לפיצויים מרץ 2017 - הפניקס השתלמות מרץ 2017 - הפניקס תגמולים ופיצויים פברואר 2017 - הפניקס מרכזית לפיצויים פברואר 2017 - הפניקס השתלמות << | < הבא | 1 2 3 | הקודם > | >> מרכיבי תשואה רבעונית רבעון שני 2016 - הפניקס השתלמות רבעון שני 2016 - הפניקס מרכזית לפיצויים << | < הבא | 1 2 | הקודם > | >> נגישות ",
+   "items": [
+    {
+     "text": "פברואר 2017 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_2_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "פברואר 2017 - הפניקס מרכזית לפיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_2_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "פברואר 2017 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_2_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "פברואר 2017 - הפניקס השתלמות",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_2_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מרץ 2017 - הפניקס תגמולים ופיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_3_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מרץ 2017 - הפניקס תגמולים ופיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_3_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מרץ 2017 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_3_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מרץ 2017 - הפניקס מרכזית לפיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_3_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מרץ 2017 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_3_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מרץ 2017 - הפניקס השתלמות",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_3_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מאי 2017 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_5_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מאי 2017 - הפניקס מרכזית לפיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_5_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מאי 2017 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_5_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מאי 2017 - הפניקס השתלמות",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_5_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "אפריל 2017 - הפניקס תגמולים ופיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_4_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "אפריל 2017 - הפניקס תגמולים ופיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_4_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "אפריל 2017 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_4_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "אפריל 2017 - הפניקס מרכזית לפיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_4_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "אפריל 2017 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_4_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "אפריל 2017 - הפניקס השתלמות",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_4_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שני 2016 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q2_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שני 2016 - הפניקס מרכזית לפיצויים",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q2_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שני 2016 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q2_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שני 2016 - הפניקס השתלמות",
+     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q2_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מרכיבי תשואה רבעונית רבעון שני 2016 - הפניקס השתלמות רבעון שני 2016 - הפניקס מרכזית לפיצויים << | < הבא | 1 2 | הקודם > | >> הורדה",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=2",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "להורדת מודול נגישות חינם",
+     "href": "http://www.negishim.org/",
+     "year": null,
+     "iframe": false,
+     "doc": true,
+     "internal": false
+    },
+    {
+     "text": ">>",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "<<",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=3",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "1 2 3 1",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=1",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    }
+   ]
+  },
   "https://www.fnx.co.il/SPF/": {
    "product": null,
    "status": 200,
@@ -4029,71 +5138,6 @@
     }
    ]
   },
-  "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx?page=2": {
-   "product": "פנסיה",
-   "status": 200,
-   "method": "requests",
-   "text_hash": "edd588c66e891e3a4e0b9dc1061b6f36fb787a81",
-   "text_head": "iframe עמוד 2 - yield iframe-yield-components iframe-yield-components ייתכן שאתה מנסה לגשת לאתר זה מדפדפן מאובטח בשרת. הפוך קבצי Script לזמינים וטען מחדש דף זה. מרכיבי התשואה ינואר - מרץ 2024 ינואר - דצמבר 2023 ינואר - ספטמבר 2023 ינואר - יוני 2023 << | < הבא | 1 2 | הקודם > | >> הורדת טפסים למחשב הורדה הטפסים שנבחרו יורדו למחשב שלך כקובץ Zip מרכיבי התשואה הרבעונית הורדת טפסים למחשב הורדה הטפסים שנבחרו יורדו למחשב שלך כקובץ Zip",
-   "items": [
-    {
-     "text": "ינואר - מרץ 2024",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-03_24.xls",
-     "year": "2024",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - ספטמבר 2023",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_23.xls",
-     "year": "2023",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - יוני 2023",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_23.xls",
-     "year": "2023",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - דצמבר 2023",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-12_23.xls",
-     "year": "2023",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "מרכיבי התשואה הרבעונית הורדת טפסים למחשב הורדה הטפסים שנבחרו יורדו למחשב שלך כקובץ Zip הורדה",
-     "href": "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx?page=2",
-     "year": null,
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": ">>",
-     "href": "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "1 2 1",
-     "href": "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx?page=1",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    }
-   ]
-  },
   "https://www.fnx.co.il/SPF/iframe-quarterly-yield-components-ted-yud.aspx": {
    "product": null,
    "status": 403,
@@ -4101,207 +5145,6 @@
    "text_hash": null,
    "text_head": "",
    "items": []
-  },
-  "https://www.fnx.co.il/SPF/iframe-yield-components.aspx": {
-   "product": "גמל",
-   "status": 200,
-   "method": "browser",
-   "text_hash": "9df9981f5a6485f4ff7b2fe5dfa05636503a895e",
-   "text_head": " מרכיבי תשואה חודשית ינואר - דצמבר 2017 - הפניקס השתלמות ינואר - דצמבר 2017 - הפניקס מרכזית לפיצויים ינואר - דצמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ספטמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ספטמבר 2017 - הפניקס השתלמות ינואר - ספטמבר 2017 - הפניקס מרכזית לפיצויים ינואר - יוני 2017 - הפניקס תגמולים ופיצויים ינואר - יוני 2017 - הפניקס השתלמות ינואר - יוני 2017 - הפניקס מרכזית לפיצויים מאי 2017 - הפניקס תגמולים ופיצויים << | < הבא | 1 2 3 | הקודם > | >> מרכיבי תשואה רבעונית רבעון ראשון 2017 - הפניקס מרכזית לפיצויים רבעון ראשון 2017 - הפניקס השתלמות רבעון ראשון 2017 - הפניקס תגמולים רבעו",
-   "items": [
-    {
-     "text": "רבעון ראשון 2017 - הפניקס תגמולים",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q1_17.pdf",
-     "year": "2017",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "רבעון ראשון 2017 - הפניקס מרכזית לפיצויים",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q1_17.pdf",
-     "year": "2017",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "רבעון ראשון 2017 - הפניקס השתלמות",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q1_17.pdf",
-     "year": "2017",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "מרכיבי תשואה חודשית ינואר - דצמבר 2017 - הפניקס השתלמות ינואר - דצמבר 2017 - הפניקס מרכזית לפיצויים ינואר - דצמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ספטמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ס הורדה",
-     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx",
-     "year": "2017",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "מאי 2017 - הפניקס תגמולים ופיצויים",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_5_17.pdf",
-     "year": "2017",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - ספטמבר 2017 - הפניקס תגמולים ופיצויים",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_01-09_17.xls",
-     "year": "2017",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - ספטמבר 2017 - הפניקס מרכזית לפיצויים",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_01-09_17.xls",
-     "year": "2017",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - ספטמבר 2017 - הפניקס השתלמות",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_01-09_17.xls",
-     "year": "2017",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - יוני 2017 - הפניקס תגמולים ופיצויים",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_6_17.xls",
-     "year": "2017",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - יוני 2017 - הפניקס מרכזית לפיצויים",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_6_17.xls",
-     "year": "2017",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - יוני 2017 - הפניקס השתלמות",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_6_17.xls",
-     "year": "2017",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - דצמבר 2017 - הפניקס תגמולים ופיצויים",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_12_17.xls",
-     "year": "2017",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - דצמבר 2017 - הפניקס מרכזית לפיצויים",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_12_17.xls",
-     "year": "2017",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - דצמבר 2017 - הפניקס השתלמות",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_12_17.xls",
-     "year": "2017",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "רבעון שני 2016 - הפניקס תגמולים",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q2_16.pdf",
-     "year": "2016",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "רבעון שלישי 2016 - הפניקס תגמולים",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q3_16.pdf",
-     "year": "2016",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "רבעון שלישי 2016 - הפניקס מרכזית לפיצויים",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q3_16.pdf",
-     "year": "2016",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "רבעון שלישי 2016 - הפניקס השתלמות",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q3_16.pdf",
-     "year": "2016",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "רבעון רביעי 2016 - הפניקס תגמולים",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q4_16.pdf",
-     "year": "2016",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "רבעון רביעי 2016 - הפניקס מרכזית לפיצויים",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q4_16.pdf",
-     "year": "2016",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "רבעון רביעי 2016 - הפניקס השתלמות",
-     "href": "https://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q4_16.pdf",
-     "year": "2016",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "להורדת מודול נגישות חינם",
-     "href": "http://www.negishim.org/",
-     "year": null,
-     "iframe": false,
-     "doc": true,
-     "internal": false
-    },
-    {
-     "text": "<<",
-     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=3",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    },
-    {
-     "text": "< הבא",
-     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=2",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    }
-   ]
   },
   "https://www.fnx.co.il/SPF/iframe-namal-markivei-tsuua.aspx": {
    "product": null,
@@ -4311,239 +5154,12 @@
    "text_head": "",
    "items": []
   },
-  "https://cdn.glassix.com/clients/widget-in-iframe.html?apiKey=90741d7a-0786-4763-a958-90082e8cb8df&snippetId=aCrcNNrXAG0gjuBLE4Ee": {
-   "product": null,
-   "status": 200,
-   "method": "browser",
-   "text_hash": null,
-   "text_head": "",
-   "items": [
-    {
-     "text": "(iframe)",
-     "href": "https://static.glassix.com/widget/conversations/e7bdbbae-c1ff-4047-9468-beb6a0f4a3f3?conversational-flow-id=224efc21-7e9c-45cc-8fd8-1b5f2bd806b2&culture=he-IL&default-department-id=90741d7a-0786-4763-a958-90082e8cb8df&h=&has-had-conversations=false&host-origin=https%3A%2F%2Fcdn.glassix.com&host-page-title=Glassix%20Chat&is-embedded=true&loaderBg=%23111C3F&snippet-id=aCrcNNrXAG0gjuBLE4Ee&unique-identifier=4266d48a-aa9b-482d-b5d0-08739c2a87c3&w=&was-unique-identifier-provided=false",
-     "year": null,
-     "iframe": true,
-     "doc": false,
-     "internal": false
-    }
-   ]
-  },
-  "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx?page=1": {
-   "product": "פנסיה",
-   "status": 200,
-   "method": "requests",
-   "text_hash": "84d32e216f0ad060bf5d3596932d136421bc2e38",
-   "text_head": "iframe-yield-components - הפניקס iframe-yield-components iframe-yield-components ייתכן שאתה מנסה לגשת לאתר זה מדפדפן מאובטח בשרת. הפוך קבצי Script לזמינים וטען מחדש דף זה. מרכיבי התשואה ינואר - ספטמבר 2026 ינואר - יוני 2026 ינואר - מרץ 2026 ינואר - דצמבר 2025 ינואר - ספטמבר 2025 ינואר - יוני 2025 ינואר - מרץ 2025 ינואר - דצמבר 2024 ינואר - ספטמבר 2024 ינואר - יוני 2024 << | < הבא | 1 2 | הקודם > | >> הורדת טפסים למחשב הורדה הטפסים שנבחרו יורדו למחשב שלך כקובץ Zip מרכיבי התשואה הרבעונית הורדת טפסים למחשב הורדה הטפסים שנבחרו יורדו למחשב שלך כקובץ Zip",
-   "items": [
-    {
-     "text": "ינואר - ספטמבר 2026",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_26.xlsx",
-     "year": "2026",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - מרץ 2026",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-03_26.xlsx",
-     "year": "2026",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - יוני 2026",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_26.xlsx",
-     "year": "2026",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - ספטמבר 2025",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_25.xlsx",
-     "year": "2025",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - מרץ 2025",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-03_25.xlsx",
-     "year": "2025",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - יוני 2025",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_25.xlsx",
-     "year": "2025",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - דצמבר 2025",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-12_25.xlsx",
-     "year": "2025",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - ספטמבר 2024",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_24.xls",
-     "year": "2024",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - יוני 2024",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_24.xls",
-     "year": "2024",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - דצמבר 2024",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-12_24.xls",
-     "year": "2024",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "מרכיבי התשואה הרבעונית הורדת טפסים למחשב הורדה הטפסים שנבחרו יורדו למחשב שלך כקובץ Zip הורדה",
-     "href": "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx?page=1",
-     "year": null,
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "<<",
-     "href": "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx?page=2",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    }
-   ]
-  },
-  "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx": {
-   "product": "פנסיה",
-   "status": 200,
-   "method": "requests",
-   "text_hash": "84d32e216f0ad060bf5d3596932d136421bc2e38",
-   "text_head": "iframe-yield-components - הפניקס iframe-yield-components iframe-yield-components ייתכן שאתה מנסה לגשת לאתר זה מדפדפן מאובטח בשרת. הפוך קבצי Script לזמינים וטען מחדש דף זה. מרכיבי התשואה ינואר - ספטמבר 2026 ינואר - יוני 2026 ינואר - מרץ 2026 ינואר - דצמבר 2025 ינואר - ספטמבר 2025 ינואר - יוני 2025 ינואר - מרץ 2025 ינואר - דצמבר 2024 ינואר - ספטמבר 2024 ינואר - יוני 2024 << | < הבא | 1 2 | הקודם > | >> הורדת טפסים למחשב הורדה הטפסים שנבחרו יורדו למחשב שלך כקובץ Zip מרכיבי התשואה הרבעונית הורדת טפסים למחשב הורדה הטפסים שנבחרו יורדו למחשב שלך כקובץ Zip",
-   "items": [
-    {
-     "text": "ינואר - ספטמבר 2026",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_26.xlsx",
-     "year": "2026",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - מרץ 2026",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-03_26.xlsx",
-     "year": "2026",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - יוני 2026",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_26.xlsx",
-     "year": "2026",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - ספטמבר 2025",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_25.xlsx",
-     "year": "2025",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - מרץ 2025",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-03_25.xlsx",
-     "year": "2025",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - יוני 2025",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_25.xlsx",
-     "year": "2025",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - דצמבר 2025",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-12_25.xlsx",
-     "year": "2025",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - ספטמבר 2024",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-09_24.xls",
-     "year": "2024",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - יוני 2024",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-06_24.xls",
-     "year": "2024",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "ינואר - דצמבר 2024",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_makifa_01-12_24.xls",
-     "year": "2024",
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "מרכיבי התשואה הרבעונית הורדת טפסים למחשב הורדה הטפסים שנבחרו יורדו למחשב שלך כקובץ Zip הורדה",
-     "href": "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx",
-     "year": null,
-     "iframe": false,
-     "doc": true,
-     "internal": true
-    },
-    {
-     "text": "<<",
-     "href": "https://digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx?page=2",
-     "year": null,
-     "iframe": false,
-     "doc": false,
-     "internal": true
-    }
-   ]
-  },
-  "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=3": {
+  "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=1": {
    "product": "גמל",
    "status": 200,
    "method": "requests",
-   "text_hash": "8397fdcf6537b22d2d6e13b9d99dd362dcafcafd",
-   "text_head": "iframe עמוד 3 עמוד 3 - yield iframe-yield-components iframe-yield-components ייתכן שאתה מנסה לגשת לאתר זה מדפדפן מאובטח בשרת. הפוך קבצי Script לזמינים וטען מחדש דף זה. מרכיבי תשואה חודשית פברואר 2017 - הפניקס תגמולים ופיצויים ינואר 2017 - הפניקס מרכזית לפיצויים ינואר 2017 - הפניקס השתלמות ינואר 2017 - הפניקס תגמולים ופיצויים << | < הבא | 1 2 3 | הקודם > | >> הורדת טפסים למחשב הורדה הטפסים שנבחרו יורדו למחשב שלך כקובץ Zip מרכיבי תשואה רבעונית רבעון ראשון 2017 - הפניקס מרכזית לפיצויים רבעון ראשון 2017 - הפניקס השתלמות רבעון ראשון 2017 - הפניקס תגמולים רבעון רביעי 2016 - הפניקס תגמולים רבעון רביע",
+   "text_hash": "746dcaf5da79f2b74d553904dbea76f864d4bfb5",
+   "text_head": "iframe-yield-components - הפניקס iframe-yield-components iframe-yield-components ייתכן שאתה מנסה לגשת לאתר זה מדפדפן מאובטח בשרת. הפוך קבצי Script לזמינים וטען מחדש דף זה. מרכיבי תשואה חודשית ינואר - דצמבר 2017 - הפניקס השתלמות ינואר - דצמבר 2017 - הפניקס מרכזית לפיצויים ינואר - דצמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ספטמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ספטמבר 2017 - הפניקס השתלמות ינואר - ספטמבר 2017 - הפניקס מרכזית לפיצויים ינואר - יוני 2017 - הפניקס תגמולים ופיצויים ינואר - יוני 2017 - הפניקס השתלמות ינואר - יוני 2017 - הפניקס מרכזית לפיצויים מאי 2017 - הפניקס תגמולים ופיצויי",
    "items": [
     {
      "text": "רבעון ראשון 2017 - הפניקס תגמולים",
@@ -4570,40 +5186,474 @@
      "internal": true
     },
     {
-     "text": "פברואר 2017 - הפניקס תגמולים ופיצויים",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_2_17.pdf",
+     "text": "מרכיבי תשואה חודשית ינואר - דצמבר 2017 - הפניקס השתלמות ינואר - דצמבר 2017 - הפניקס מרכזית לפיצויים ינואר - דצמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ספטמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ס הורדה",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=1",
      "year": "2017",
      "iframe": false,
      "doc": true,
      "internal": true
     },
     {
-     "text": "מרכיבי תשואה חודשית פברואר 2017 - הפניקס תגמולים ופיצויים ינואר 2017 - הפניקס מרכזית לפיצויים ינואר 2017 - הפניקס השתלמות ינואר 2017 - הפניקס תגמולים ופיצויים << | < הבא | 1 2 3 | הקודם > | >> הורדת ט הורדה",
+     "text": "מאי 2017 - הפניקס תגמולים ופיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_5_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2017 - הפניקס תגמולים ופיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_01-09_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2017 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_01-09_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2017 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_01-09_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2017 - הפניקס תגמולים ופיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_6_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2017 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_6_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2017 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_6_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2017 - הפניקס תגמולים ופיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_12_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2017 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_12_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2017 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_12_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שני 2016 - הפניקס תגמולים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q2_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שלישי 2016 - הפניקס תגמולים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q3_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שלישי 2016 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q3_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שלישי 2016 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q3_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון רביעי 2016 - הפניקס תגמולים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q4_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון רביעי 2016 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q4_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון רביעי 2016 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q4_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "<<",
      "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=3",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "< הבא",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=2",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    }
+   ]
+  },
+  "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx": {
+   "product": "גמל",
+   "status": 200,
+   "method": "requests",
+   "text_hash": "746dcaf5da79f2b74d553904dbea76f864d4bfb5",
+   "text_head": "iframe-yield-components - הפניקס iframe-yield-components iframe-yield-components ייתכן שאתה מנסה לגשת לאתר זה מדפדפן מאובטח בשרת. הפוך קבצי Script לזמינים וטען מחדש דף זה. מרכיבי תשואה חודשית ינואר - דצמבר 2017 - הפניקס השתלמות ינואר - דצמבר 2017 - הפניקס מרכזית לפיצויים ינואר - דצמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ספטמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ספטמבר 2017 - הפניקס השתלמות ינואר - ספטמבר 2017 - הפניקס מרכזית לפיצויים ינואר - יוני 2017 - הפניקס תגמולים ופיצויים ינואר - יוני 2017 - הפניקס השתלמות ינואר - יוני 2017 - הפניקס מרכזית לפיצויים מאי 2017 - הפניקס תגמולים ופיצויי",
+   "items": [
+    {
+     "text": "רבעון ראשון 2017 - הפניקס תגמולים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q1_17.pdf",
      "year": "2017",
      "iframe": false,
      "doc": true,
      "internal": true
     },
     {
-     "text": "ינואר 2017 - הפניקס תגמולים ופיצויים",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_1_17.pdf",
+     "text": "רבעון ראשון 2017 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q1_17.pdf",
      "year": "2017",
      "iframe": false,
      "doc": true,
      "internal": true
     },
     {
-     "text": "ינואר 2017 - הפניקס מרכזית לפיצויים",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_1_17.pdf",
+     "text": "רבעון ראשון 2017 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q1_17.pdf",
      "year": "2017",
      "iframe": false,
      "doc": true,
      "internal": true
     },
     {
-     "text": "ינואר 2017 - הפניקס השתלמות",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_1_17.pdf",
+     "text": "מרכיבי תשואה חודשית ינואר - דצמבר 2017 - הפניקס השתלמות ינואר - דצמבר 2017 - הפניקס מרכזית לפיצויים ינואר - דצמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ספטמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ס הורדה",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מאי 2017 - הפניקס תגמולים ופיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_5_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2017 - הפניקס תגמולים ופיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_01-09_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2017 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_01-09_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2017 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_01-09_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2017 - הפניקס תגמולים ופיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_6_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2017 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_6_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2017 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_6_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2017 - הפניקס תגמולים ופיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_12_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2017 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_12_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2017 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_12_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שני 2016 - הפניקס תגמולים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q2_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שלישי 2016 - הפניקס תגמולים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q3_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שלישי 2016 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q3_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שלישי 2016 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q3_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון רביעי 2016 - הפניקס תגמולים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q4_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון רביעי 2016 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q4_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון רביעי 2016 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q4_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "<<",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=3",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "< הבא",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=2",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    }
+   ]
+  },
+  "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=4": {
+   "product": "גמל",
+   "status": 200,
+   "method": "requests",
+   "text_hash": "77b017eadc70c4ce2f3322870799a180bd7dc718",
+   "text_head": "iframe עמוד 4 עמוד 4 - yield iframe-yield-components iframe-yield-components ייתכן שאתה מנסה לגשת לאתר זה מדפדפן מאובטח בשרת. הפוך קבצי Script לזמינים וטען מחדש דף זה. מרכיבי תשואה חודשית ינואר - דצמבר 2017 - הפניקס השתלמות ינואר - דצמבר 2017 - הפניקס מרכזית לפיצויים ינואר - דצמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ספטמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ספטמבר 2017 - הפניקס השתלמות ינואר - ספטמבר 2017 - הפניקס מרכזית לפיצויים ינואר - יוני 2017 - הפניקס תגמולים ופיצויים ינואר - יוני 2017 - הפניקס השתלמות ינואר - יוני 2017 - הפניקס מרכזית לפיצויים מאי 2017 - הפניקס תגמולים ופיצויים <<",
+   "items": [
+    {
+     "text": "רבעון ראשון 2017 - הפניקס תגמולים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q1_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון ראשון 2017 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q1_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון ראשון 2017 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q1_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מרכיבי תשואה חודשית ינואר - דצמבר 2017 - הפניקס השתלמות ינואר - דצמבר 2017 - הפניקס מרכזית לפיצויים ינואר - דצמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ספטמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ס הורדה",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=4",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "מאי 2017 - הפניקס תגמולים ופיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_5_17.pdf",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2017 - הפניקס תגמולים ופיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_01-09_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2017 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_01-09_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - ספטמבר 2017 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_01-09_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2017 - הפניקס תגמולים ופיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_6_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2017 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_6_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - יוני 2017 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_6_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2017 - הפניקס תגמולים ופיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_12_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2017 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_12_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2017 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_12_17.xls",
      "year": "2017",
      "iframe": false,
      "doc": true,
@@ -4674,8 +5724,16 @@
      "internal": true
     },
     {
+     "text": "<<",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=3",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
      "text": "< הבא",
-     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=4",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=5",
      "year": null,
      "iframe": false,
      "doc": false,
@@ -4699,115 +5757,204 @@
     }
    ]
   },
-  "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=2": {
+  "https://cdn.glassix.com/clients/widget-in-iframe.html?apiKey=90741d7a-0786-4763-a958-90082e8cb8df&snippetId=aCrcNNrXAG0gjuBLE4Ee": {
+   "product": null,
+   "status": 200,
+   "method": "browser",
+   "text_hash": null,
+   "text_head": "",
+   "items": [
+    {
+     "text": "(iframe)",
+     "href": "https://static.glassix.com/widget/conversations/e7bdbbae-c1ff-4047-9468-beb6a0f4a3f3?conversational-flow-id=224efc21-7e9c-45cc-8fd8-1b5f2bd806b2&culture=he-IL&default-department-id=90741d7a-0786-4763-a958-90082e8cb8df&h=&has-had-conversations=false&host-origin=https%3A%2F%2Fcdn.glassix.com&host-page-title=Glassix%20Chat&is-embedded=true&loaderBg=%23111C3F&snippet-id=aCrcNNrXAG0gjuBLE4Ee&unique-identifier=644d7039-a872-4bfd-8387-b4643b1bd166&w=&was-unique-identifier-provided=false",
+     "year": null,
+     "iframe": true,
+     "doc": false,
+     "internal": false
+    }
+   ]
+  },
+  "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=5": {
    "product": "גמל",
    "status": 200,
    "method": "requests",
-   "text_hash": "392c3b5a2b06bfde1812d70dff38bef54d31230f",
-   "text_head": "iframe עמוד 2 עמוד 2 - yield iframe-yield-components iframe-yield-components ייתכן שאתה מנסה לגשת לאתר זה מדפדפן מאובטח בשרת. הפוך קבצי Script לזמינים וטען מחדש דף זה. מרכיבי תשואה חודשית מאי 2017 - הפניקס השתלמות מאי 2017 - הפניקס מרכזית לפיצויים אפריל 2017 - הפניקס מרכזית לפיצויים אפריל 2017 - הפניקס השתלמות אפריל 2017 - הפניקס תגמולים ופיצויים מרץ 2017 - הפניקס מרכזית לפיצויים מרץ 2017 - הפניקס השתלמות מרץ 2017 - הפניקס תגמולים ופיצויים פברואר 2017 - הפניקס מרכזית לפיצויים פברואר 2017 - הפניקס השתלמות << | < הבא | 1 2 3 | הקודם > | >> הורדת טפסים למחשב הורדה הטפסים שנבחרו יורדו למחשב שלך כק",
+   "text_hash": "edc96e0bdb1e5d1a39123130c24315db0a181ea1",
+   "text_head": "iframe עמוד 5 עמוד 5 - yield iframe-yield-components iframe-yield-components ייתכן שאתה מנסה לגשת לאתר זה מדפדפן מאובטח בשרת. הפוך קבצי Script לזמינים וטען מחדש דף זה. מרכיבי תשואה חודשית ינואר - דצמבר 2017 - הפניקס השתלמות ינואר - דצמבר 2017 - הפניקס מרכזית לפיצויים ינואר - דצמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ספטמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ספטמבר 2017 - הפניקס השתלמות ינואר - ספטמבר 2017 - הפניקס מרכזית לפיצויים ינואר - יוני 2017 - הפניקס תגמולים ופיצויים ינואר - יוני 2017 - הפניקס השתלמות ינואר - יוני 2017 - הפניקס מרכזית לפיצויים מאי 2017 - הפניקס תגמולים ופיצויים <<",
    "items": [
     {
-     "text": "פברואר 2017 - הפניקס מרכזית לפיצויים",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_2_17.pdf",
+     "text": "רבעון ראשון 2017 - הפניקס תגמולים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q1_17.pdf",
      "year": "2017",
      "iframe": false,
      "doc": true,
      "internal": true
     },
     {
-     "text": "פברואר 2017 - הפניקס השתלמות",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_2_17.pdf",
+     "text": "רבעון ראשון 2017 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q1_17.pdf",
      "year": "2017",
      "iframe": false,
      "doc": true,
      "internal": true
     },
     {
-     "text": "מרץ 2017 - הפניקס תגמולים ופיצויים",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_3_17.pdf",
+     "text": "רבעון ראשון 2017 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q1_17.pdf",
      "year": "2017",
      "iframe": false,
      "doc": true,
      "internal": true
     },
     {
-     "text": "מרץ 2017 - הפניקס מרכזית לפיצויים",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_3_17.pdf",
+     "text": "מרכיבי תשואה חודשית ינואר - דצמבר 2017 - הפניקס השתלמות ינואר - דצמבר 2017 - הפניקס מרכזית לפיצויים ינואר - דצמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ספטמבר 2017 - הפניקס תגמולים ופיצויים ינואר - ס הורדה",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=5",
      "year": "2017",
      "iframe": false,
      "doc": true,
      "internal": true
     },
     {
-     "text": "מרץ 2017 - הפניקס השתלמות",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_3_17.pdf",
+     "text": "מאי 2017 - הפניקס תגמולים ופיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_5_17.pdf",
      "year": "2017",
      "iframe": false,
      "doc": true,
      "internal": true
     },
     {
-     "text": "מרכיבי תשואה חודשית מאי 2017 - הפניקס השתלמות מאי 2017 - הפניקס מרכזית לפיצויים אפריל 2017 - הפניקס מרכזית לפיצויים אפריל 2017 - הפניקס השתלמות אפריל 2017 - הפניקס תגמולים ופיצויים מרץ 2017 - הפניקס מ הורדה",
-     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=2",
+     "text": "ינואר - ספטמבר 2017 - הפניקס תגמולים ופיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_01-09_17.xls",
      "year": "2017",
      "iframe": false,
      "doc": true,
      "internal": true
     },
     {
-     "text": "מאי 2017 - הפניקס מרכזית לפיצויים",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_5_17.pdf",
+     "text": "ינואר - ספטמבר 2017 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_01-09_17.xls",
      "year": "2017",
      "iframe": false,
      "doc": true,
      "internal": true
     },
     {
-     "text": "מאי 2017 - הפניקס השתלמות",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_5_17.pdf",
+     "text": "ינואר - ספטמבר 2017 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_01-09_17.xls",
      "year": "2017",
      "iframe": false,
      "doc": true,
      "internal": true
     },
     {
-     "text": "אפריל 2017 - הפניקס תגמולים ופיצויים",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_4_17.pdf",
+     "text": "ינואר - יוני 2017 - הפניקס תגמולים ופיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_6_17.xls",
      "year": "2017",
      "iframe": false,
      "doc": true,
      "internal": true
     },
     {
-     "text": "אפריל 2017 - הפניקס מרכזית לפיצויים",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_4_17.pdf",
+     "text": "ינואר - יוני 2017 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_6_17.xls",
      "year": "2017",
      "iframe": false,
      "doc": true,
      "internal": true
     },
     {
-     "text": "אפריל 2017 - הפניקס השתלמות",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_4_17.pdf",
+     "text": "ינואר - יוני 2017 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_6_17.xls",
      "year": "2017",
      "iframe": false,
      "doc": true,
      "internal": true
     },
     {
-     "text": "רבעון שני 2016 - הפניקס מרכזית לפיצויים",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q2_16.pdf",
+     "text": "ינואר - דצמבר 2017 - הפניקס תגמולים ופיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/sua_lefi_afik_tagmulim_gemel_12_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2017 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_gemel_12_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "ינואר - דצמבר 2017 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_hishtalmut_gemel_12_17.xls",
+     "year": "2017",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שני 2016 - הפניקס תגמולים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q2_16.pdf",
      "year": "2016",
      "iframe": false,
      "doc": true,
      "internal": true
     },
     {
-     "text": "רבעון שני 2016 - הפניקס השתלמות",
-     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q2_16.pdf",
+     "text": "רבעון שלישי 2016 - הפניקס תגמולים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q3_16.pdf",
      "year": "2016",
      "iframe": false,
      "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שלישי 2016 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q3_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון שלישי 2016 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q3_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון רביעי 2016 - הפניקס תגמולים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_tagmulim_q4_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון רביעי 2016 - הפניקס מרכזית לפיצויים",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_merkazit_q4_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "רבעון רביעי 2016 - הפניקס השתלמות",
+     "href": "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/tsua_lefi_afik_histalmut_q4_16.pdf",
+     "year": "2016",
+     "iframe": false,
+     "doc": true,
+     "internal": true
+    },
+    {
+     "text": "הקודם >",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=4",
+     "year": null,
+     "iframe": false,
+     "doc": false,
      "internal": true
     },
     {
@@ -4827,6 +5974,22 @@
      "internal": true
     },
     {
+     "text": "< הבא",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=6",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
+     "text": "1 2 3 2",
+     "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=2",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    },
+    {
      "text": "1 2 3 1",
      "href": "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=1",
      "year": null,
@@ -4836,7 +5999,7 @@
     }
    ]
   },
-  "https://static.glassix.com/widget/conversations/e7bdbbae-c1ff-4047-9468-beb6a0f4a3f3?conversational-flow-id=224efc21-7e9c-45cc-8fd8-1b5f2bd806b2&culture=he-IL&default-department-id=90741d7a-0786-4763-a958-90082e8cb8df&h=&has-had-conversations=false&host-origin=https%3A%2F%2Fcdn.glassix.com&host-page-title=Glassix%20Chat&is-embedded=true&loaderBg=%23111C3F&snippet-id=aCrcNNrXAG0gjuBLE4Ee&unique-identifier=4266d48a-aa9b-482d-b5d0-08739c2a87c3&w=&was-unique-identifier-provided=false": {
+  "https://static.glassix.com/widget/conversations/e7bdbbae-c1ff-4047-9468-beb6a0f4a3f3?conversational-flow-id=224efc21-7e9c-45cc-8fd8-1b5f2bd806b2&culture=he-IL&default-department-id=90741d7a-0786-4763-a958-90082e8cb8df&h=&has-had-conversations=false&host-origin=https%3A%2F%2Fcdn.glassix.com&host-page-title=Glassix%20Chat&is-embedded=true&loaderBg=%23111C3F&snippet-id=aCrcNNrXAG0gjuBLE4Ee&unique-identifier=644d7039-a872-4bfd-8387-b4643b1bd166&w=&was-unique-identifier-provided=false": {
    "product": null,
    "status": 200,
    "method": "browser",
@@ -5590,7 +6753,7 @@
     },
     {
      "text": "אפליקציית הפניקס עכשיו אפשר לעשות הכול במקום אחד לראות מידע אישי הפוליסות, המוצרים, התביעות וכל המידע שלכם לבדוק מה קורה עדכונים לגבי הנושאים והבקשות שבטיפול לבצע פעולות שינויים, עדכונים, חידושים ועוד להוריד מסמכים טפסים, מסמכים ודוחות אישיים להורדת האפליקציה להורדת האפליקציה להורדת האפליקציה",
-     "href": "https://www.fnx.co.il/customer-service/app/?af_status=Non-organic&shortlink=nucape4s&onelink_id=xMZ7&deep_link_value=InsuranceProductsStackNavigator%2FInsurancesProductsScreen&pid=Marketing_Automation_EMAIL&af_dp=pinfoapp%3A%2F%2Fonelink&af_xp=email&c=web_to_insurence_nahal&source_caller=ui",
+     "href": "https://www.fnx.co.il/customer-service/app/?shortlink=nucape4s&af_status=Non-organic&source_caller=ui&onelink_id=xMZ7&af_xp=email&af_dp=pinfoapp%3A%2F%2Fonelink&deep_link_value=InsuranceProductsStackNavigator%2FInsurancesProductsScreen&c=web_to_insurence_nahal&pid=Marketing_Automation_EMAIL",
      "year": null,
      "iframe": false,
      "doc": true,
@@ -5696,38 +6859,6 @@
   },
   "https://www.fnx.co.il/pension_retirement/": {
    "product": "פנסיה",
-   "status": 202,
-   "method": "requests",
-   "text_hash": null,
-   "text_head": "",
-   "items": []
-  },
-  "https://www.fnx.co.il/pension-savings/immediate-pension/": {
-   "product": "פנסיה",
-   "status": 202,
-   "method": "requests",
-   "text_hash": null,
-   "text_head": "",
-   "items": []
-  },
-  "https://www.fnx.co.il/gemel/endofyear_deposite/": {
-   "product": "גמל",
-   "status": 202,
-   "method": "requests",
-   "text_hash": null,
-   "text_head": "",
-   "items": []
-  },
-  "https://www.fnx.co.il/pension-savings/investment-tracks/": {
-   "product": "פנסיה",
-   "status": 202,
-   "method": "requests",
-   "text_hash": null,
-   "text_head": "",
-   "items": []
-  },
-  "https://www.fnx.co.il/gemel/merging2/": {
-   "product": "גמל",
    "status": 202,
    "method": "requests",
    "text_hash": null,
