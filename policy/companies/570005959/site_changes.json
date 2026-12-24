@@ -1,479 +1,56 @@
 [
  {
-  "kind": "new_page",
+  "kind": "page_changed",
   "page": "https://ktagmulimhaifa.co.il/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%94%d7%a9%d7%a7%d7%a2%d7%95%d7%aa/",
-  "text": "10 items",
+  "text": "טקסט העמוד השתנה (אותם קישורים)",
   "href": "https://ktagmulimhaifa.co.il/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%94%d7%a9%d7%a7%d7%a2%d7%95%d7%aa/",
   "legal_id": "570005959",
   "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "text_changed",
-  "page": "https://ktagmulimhaifa.co.il/about/",
-  "text": "מדיניות ונהלים -> נהלים",
-  "href": "https://ktagmulimhaifa.co.il/policy/",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "text_changed",
-  "page": "https://ktagmulimhaifa.co.il/forms/",
-  "text": "מדיניות ונהלים -> נהלים",
-  "href": "https://ktagmulimhaifa.co.il/policy/",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "text_changed",
-  "page": "https://ktagmulimhaifa.co.il/https-optimus-member-malam-payroll-com-login-haifa/",
-  "text": "מדיניות ונהלים -> נהלים",
-  "href": "https://ktagmulimhaifa.co.il/policy/",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "text_changed",
-  "page": "https://ktagmulimhaifa.co.il/takanon/",
-  "text": "מדיניות ונהלים -> נהלים",
-  "href": "https://ktagmulimhaifa.co.il/policy/",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "text_changed",
-  "page": "https://ktagmulimhaifa.co.il/amitim/",
-  "text": "מדיניות ונהלים -> נהלים",
-  "href": "https://ktagmulimhaifa.co.il/policy/",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "text_changed",
-  "page": "https://ktagmulimhaifa.co.il/reportsfinance/",
-  "text": "מדיניות ונהלים -> נהלים",
-  "href": "https://ktagmulimhaifa.co.il/policy/",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/reportsfinance/",
-  "text": "דוחות כספיים לשנת 2022",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2023/03/570005959A_422.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/reportsfinance/",
-  "text": "דוחות כספיים ודירקטוריון ל- 30.09.2022",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2022/11/570005959A_322.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/reportsfinance/",
-  "text": "דוחות כספיים ודירקטוריון 30.06.2022",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2022/08/%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%99%D7%9D-%D7%A8%D7%91%D7%A2%D7%95%D7%9F-%D7%A9%D7%A0%D7%99-2022.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/reportsfinance/",
-  "text": "דוח כספי ודירקטוריון ל- 31.03.2022",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2022/05/%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%99%D7%9D-31.03.2022.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/reportsfinance/",
-  "text": "דוחות כספיים שנת 2021",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2022/03/%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%99%D7%9D-2021.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/reportsfinance/",
-  "text": "דוח כספי ודירקטוריון ל- 30.09.2021",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2021/12/%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%99%D7%9D-30.09.2021.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/reportsfinance/",
-  "text": "דוח כספי ודירקטוריון ל- 30.06.2021",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2021/08/%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%99%D7%9D-30.06.2021.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/reportsfinance/",
-  "text": "דוח כספי ודירקטוריון ל- .03.2021 31",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2021/05/%D7%93%D7%95%D7%97-%D7%9B%D7%A1%D7%A4%D7%99-%D7%9C-31-%D7%91%D7%9E%D7%A8%D7%A5-2021.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/reportsfinance/",
-  "text": "דוחות כספיים שנת 2020",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2021/03/%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%99%D7%9D-%D7%A9%D7%A0%D7%AA-2020.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/reportsfinance/",
-  "text": "דוחות כספיים 30.06.2020",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2021/06/%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%99%D7%9D-30.06.2021.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/reportsfinance/",
-  "text": "דוח כספי מרץ 2020",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2020/06/%D7%93%D7%95%D7%97-%D7%9B%D7%A1%D7%A4%D7%99-%D7%9E%D7%A8%D7%A5-2020.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/reportsfinance/",
-  "text": "דוח כספי ודירקטוריון רבעון 3 2020",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2020/11/%D7%93%D7%95%D7%97-%D7%9B%D7%A1%D7%A4%D7%99-%D7%95%D7%93%D7%99%D7%A8%D7%A7%D7%98%D7%95%D7%A8%D7%99%D7%95%D7%9F-%D7%A8%D7%91%D7%A2%D7%95%D7%9F-3-2020.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/reportsfinance/",
-  "text": "דוח דירקטוריון מרץ 2020",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2020/06/%D7%93%D7%95%D7%97-%D7%93%D7%99%D7%A8%D7%A7%D7%98%D7%95%D7%A8%D7%99%D7%95%D7%9F-%D7%9E%D7%A8%D7%A5-2020.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/reportsfinance/",
-  "text": "חוות דעת רוח דוח כספי 31.3.19",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2019/05/%D7%97%D7%95%D7%95%D7%AA-%D7%93%D7%A2%D7%AA-%D7%A8%D7%95%D7%97-%D7%93%D7%95%D7%97-%D7%9B%D7%A1%D7%A4%D7%99-31.3.19.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/reportsfinance/",
-  "text": "דוחות כספיים 31.12.2019",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2021/06/%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%9B%D7%A1%D7%A4%D7%99%D7%99%D7%9D-31.12.2019.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/reportsfinance/",
-  "text": "דוח כספי 31.3.19",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2019/05/%D7%93%D7%95%D7%97-%D7%9B%D7%A1%D7%A4%D7%99-31.3.19-%D7%97%D7%AA%D7%95%D7%9D.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/reportsfinance/",
-  "text": "דוח כספי 30.06.2019",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2019/08/%D7%93%D7%95%D7%97-%D7%9B%D7%A1%D7%A4%D7%99-30.06.2019.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/reportsfinance/",
-  "text": "דוח כספי 09.2019",
-  "href": "https://box2051.temp.domains/~ktagmuli/wp-content/uploads/2019/12/%D7%93%D7%95%D7%97-%D7%9B%D7%A1%D7%A4%D7%99-09.2019.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/reportsfinance/",
-  "text": "דוח דירקטוריון 31.3.19",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2019/05/%D7%93%D7%95%D7%97-%D7%93%D7%99%D7%A8%D7%A7%D7%98%D7%95%D7%A8%D7%99%D7%95%D7%9F-31.3.19-%D7%97%D7%AA%D7%95%D7%9D.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/reportsfinance/",
-  "text": "דוח דירקטוריון 30.06.2019",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2019/08/%D7%93%D7%95%D7%97-%D7%93%D7%99%D7%A8%D7%A7%D7%98%D7%95%D7%A8%D7%99%D7%95%D7%9F-30.06.2019.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/reportsfinance/",
-  "text": "דוח דירקטוריון 09.2019",
-  "href": "https://box2051.temp.domains/~ktagmuli/wp-content/uploads/2019/12/%D7%93%D7%95%D7%97-%D7%93%D7%99%D7%A8%D7%A7%D7%98%D7%95%D7%A8%D7%99%D7%95%D7%9F-09.2019.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
+  "detected": "2026-12-24T12:31:16+00:00"
  },
  {
   "kind": "removed_item",
   "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות תגמול נושא משרה לשנת 2022",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2022/07/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%AA%D7%92%D7%9E%D7%95%D7%9C-%D7%A0%D7%95%D7%A9%D7%90-%D7%9E%D7%A9%D7%A8%D7%94-%D7%9C%D7%A9%D7%A0%D7%AA-2022.doc",
+  "text": "מדיניות השקעה חיפה 2026",
+  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2026/01/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%94-%D7%97%D7%99%D7%A4%D7%94-2026.pdf",
   "legal_id": "570005959",
   "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
+  "detected": "2026-12-24T12:31:16+00:00"
  },
  {
   "kind": "removed_item",
   "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות השקעה מסלול 60 ומעלה 2022",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2022/01/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%94-%D7%9E%D7%A1%D7%9C%D7%95%D7%9C-60-%D7%95%D7%9E%D7%A2%D7%9C%D7%94-2022.pptx",
+  "text": "מדיניות השקעה חיפה 2025",
+  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2025/01/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%94-%D7%97%D7%99%D7%A4%D7%94-2025.pdf",
   "legal_id": "570005959",
   "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
+  "detected": "2026-12-24T12:31:16+00:00"
  },
  {
   "kind": "removed_item",
   "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות השקעה מסלול 50-60 לשנת 2022",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2022/01/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%94-%D7%9E%D7%A1%D7%9C%D7%95%D7%9C-50-60-2022.pptx",
+  "text": "מדיניות השקעה מוצהרת לשנת 2024",
+  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2023/12/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%9E%D7%95%D7%A6%D7%94%D7%A8%D7%AA-%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA-%D7%97%D7%99%D7%A4%D7%94-%D7%9C%D7%A9%D7%A0%D7%AA-2024.pdf",
   "legal_id": "570005959",
   "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
+  "detected": "2026-12-24T12:31:16+00:00"
  },
  {
   "kind": "removed_item",
   "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות השקעה מסלול 50 ומטה 2022",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2022/01/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%94-%D7%9E%D7%A1%D7%9C%D7%95%D7%9C-50-%D7%95%D7%9E%D7%98%D7%94-2022.pptx",
+  "text": "מדיניות השקעה מסלול 50-60 שנת 2023",
+  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2023/04/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%94-%D7%97%D7%99%D7%A4%D7%94-2023pptx.pdf",
   "legal_id": "570005959",
   "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
+  "detected": "2026-12-24T12:31:16+00:00"
  },
  {
   "kind": "removed_item",
   "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות תגמול נושא משרה לשנת 2021",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2021/06/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%AA%D7%92%D7%9E%D7%95%D7%9C-%D7%A0%D7%95%D7%A9%D7%90-%D7%9E%D7%A9%D7%A8%D7%94-2021.pdf",
+  "text": "מדיניות השקעה מוצהרת לשנת 2023",
+  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2023/01/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%94-%D7%97%D7%99%D7%A4%D7%94-2023.pdf",
   "legal_id": "570005959",
   "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות השקעות לשנת 2021 מסלול 50-60",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2021/01/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-50-60%D7%94%D7%A9%D7%A7%D7%A2%D7%94-2021.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות השקעה מסלול 50 ומטה 2021",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2021/05/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%94-%D7%9E%D7%A1%D7%9C%D7%95%D7%9C-50-%D7%95%D7%9E%D7%98%D7%94.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות השקעה לשנת 2021 מסלול 60 פלוס",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2021/01/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%94-60-%D7%A4%D7%9C%D7%95%D7%A1.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות השקעה לשנת 2021 מסלול 50 ומטה",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2021/01/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%94-%D7%9E%D7%A1%D7%9C%D7%95%D7%9C-50-%D7%95%D7%9E%D7%98%D7%94.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות השקעה 60 פלוס 2021",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2021/05/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%94-60-%D7%A4%D7%9C%D7%95%D7%A1.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות השקעה 50-60 2021",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2021/09/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-50-60%D7%94%D7%A9%D7%A7%D7%A2%D7%94-2021.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות השקעה 50-60 2021",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2021/05/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-50-60%D7%94%D7%A9%D7%A7%D7%A2%D7%94-2021.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות תגמול נושא משרה לשנת 2020",
-  "href": "https://box2051.temp.domains/~ktagmuli/wp-content/uploads/2020/01/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%AA%D7%92%D7%9E%D7%95%D7%9C-%D7%A9%D7%A0%D7%AA-2020.doc",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות השקעות לשנת 2020 מסלול עד 50",
-  "href": "https://box2051.temp.domains/~ktagmuli/wp-content/uploads/2020/01/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA-%D7%9C%D7%A9%D7%A0%D7%AA-2020-%D7%9E%D7%A1%D7%9C%D7%95%D7%9C-%D7%A2%D7%93-50.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות השקעות לשנת 2020 מסלול 60 ומעלה",
-  "href": "http://box2051.temp.domains/~ktagmuli/wp-content/uploads/2020/01/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA-%D7%9C%D7%A9%D7%A0%D7%AA-2020-%D7%9E%D7%A1%D7%9C%D7%95%D7%9C-60-%D7%95%D7%9E%D7%A2%D7%9C%D7%94.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות השקעות לשנת 2020 מסלול 50-60",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2020/01/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA-%D7%9C%D7%A9%D7%A0%D7%AA-2020-%D7%9E%D7%A1%D7%9C%D7%95%D7%9C-50-60-1.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות השקעות מסלול עד 50 שנת 2019",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2019/01/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA-%D7%9E%D7%A1%D7%9C%D7%95%D7%9C-%D7%A2%D7%93-50-%D7%A9%D7%A0%D7%AA-2019.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות השקעות מסלול מעל 60 שנת 2019",
-  "href": "https://ktagmulimhaifa.co.il/wp-content/uploads/2019/01/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA-%D7%9E%D7%A1%D7%9C%D7%95%D7%9C-%D7%9E%D7%A2%D7%9C-60-%D7%A9%D7%A0%D7%AA-2019.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות השקעה מסלול 50-60 שנת 2019",
-  "href": "https://box2051.temp.domains/~ktagmuli/wp-content/uploads/2019/12/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%94-%D7%A9%D7%A0%D7%AA-2019.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות השקעה לשנת 2018 מסלול_60 ומעלה",
-  "href": "http://box2051.temp.domains/~ktagmuli/wp-content/uploads/2018/05/2018-%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%97%D7%99%D7%A4%D7%94_%D7%9E%D7%A2%D7%9C-60.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות השקעה לשנת 2018 מסלול עד 50",
-  "href": "https://box2051.temp.domains/~ktagmuli/wp-content/uploads/2018/05/2018-%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%94-%D7%9E%D7%AA%D7%97%D7%AA-%D7%9C-50.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות השקעה לשנת 2018 מסלול 50-60",
-  "href": "http://box2051.temp.domains/~ktagmuli/wp-content/uploads/2018/05/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A7%D7%A2%D7%94-%D7%92%D7%99%D7%9C-50-60-2018.pdf",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות תגמול נושאי משרה 2015-2018",
-  "href": "https://box2051.temp.domains/~ktagmuli/wp-content/uploads/2018/05/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%AA%D7%92%D7%9E%D7%95%D7%9C-%D7%9E%D7%A9%D7%A8%D7%94-2015-2018.doc",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות תגמול נושא משרה לשנת 2014",
-  "href": "https://box2051.temp.domains/~ktagmuli/wp-content/uploads/2018/05/2014-%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%AA%D7%92%D7%9E%D7%95%D7%9C-%D7%A0%D7%95%D7%A9%D7%90%D7%99-%D7%9E%D7%A9%D7%A8%D7%94.doc",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
- },
- {
-  "kind": "removed_item",
-  "page": "https://ktagmulimhaifa.co.il/policy/",
-  "text": "מדיניות תגמול נושאי משרה לשנת 2013",
-  "href": "https://box2051.temp.domains/~ktagmuli/wp-content/uploads/2018/05/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%AA%D7%92%D7%9E%D7%95%D7%9C-%D7%A0%D7%95%D7%A9%D7%90%D7%99-%D7%9E%D7%A9%D7%A8%D7%94-2013.doc",
-  "legal_id": "570005959",
-  "company": "קופת\"ג של עובדי עירית חיפה",
-  "detected": "2026-12-23T12:32:30+00:00"
+  "detected": "2026-12-24T12:31:16+00:00"
  }
 ]
