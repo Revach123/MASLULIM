@@ -1,7 +1,7 @@
 {
  "legal_id": "512237744",
  "company": "מגדל מקפת קרנות פנסיה וקופות גמל בע\"מ",
- "run": "2026-12-23T12:52:16+00:00",
+ "run": "2026-12-25T12:46:53+00:00",
  "errors": [],
  "seeds": {
   "config": 0,
@@ -34,11 +34,13 @@
   "https://www.migdal.co.il/regulations/: 404",
   "https://undefined/: browser:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://undefined/",
   "https://www.migdal.co.il/regulations/provident-funds-funds-transfer: ERR",
-  "http://my.migdal.co.il/mymigdal/onlinepurchase/retirementpensionsimulation: ERR"
+  "https://my.migdal.co.il/pensionary-savings/advanced-study-funds/taxation-advanced-study-funds: ERR",
+  "http://my.migdal.co.il/mymigdal/onlinepurchase/retirementpensionsimulation: ERR",
+  "https://www.migdal.co.il/regulations/taxation-pension: ERR"
  ],
- "candidates": 514,
- "docs": 514,
- "new_docs": 2,
+ "candidates": 483,
+ "docs": 483,
+ "new_docs": 1,
  "index_size": 509,
- "seconds": 956
+ "seconds": 684
 }
