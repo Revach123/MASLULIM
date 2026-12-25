@@ -1,7 +1,7 @@
 {
  "extension_version": "2.57.0",
  "started": "2026-12-25T00:05:11.462Z",
- "updated": "2026-12-25T00:08:11.645Z",
+ "updated": "2026-12-25T00:11:11.652Z",
  "final": false,
  "stopped": false,
  "rules_from_github": true,
@@ -37,10 +37,10 @@
  "active": [
   {
    "name": "איילון קופות גמל בע\"מ - מרכיבי תשואה",
-   "page": "https://www.ayalon-ins.co.il/savings/app",
-   "page_no": 20,
+   "page": "https://www.ayalon-ins.co.il/investment-committees",
+   "page_no": 29,
    "pages": 29,
-   "step": "פותח אקורדיונים ואוסף קישורים"
+   "step": "טוען עמוד"
   }
  ],
  "sites": [
