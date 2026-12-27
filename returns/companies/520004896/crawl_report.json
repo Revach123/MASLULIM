@@ -1,7 +1,7 @@
 {
  "legal_id": "520004896",
  "company": "מגדל חברה לביטוח בע\"מ",
- "run": "2026-12-26T12:36:15+00:00",
+ "run": "2026-12-27T12:47:44+00:00",
  "errors": [],
  "seeds": {
   "config": 0,
@@ -21,14 +21,16 @@
  "pages_failed": [
   "https://www.migdal.co.il/regulations/: 404",
   "https://undefined/: browser:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://undefined/",
+  "https://my.migdal.co.il/pension-funds/support/operating-fees: ERR",
+  "https://my.migdal.co.il/makefet/pension-funds-consolidation?_gl=1*8jbvub*_gcl_au*OTIzNDY2MTE0LjE3NTA5MTgwNTQ.*_ga*MjAzMTMwMTg2Ni4xNzUwOTE4MDUw*_ga_PK7X7KDXKV*czE3NTA5MTgwNTEkbzEkZzEkdDE3NTA5MjE2MTckajEyJGwwJGgw: ERR",
+  "https://www.migdal.co.il/regulations/investors-relations-social-invesments: ERR",
   "https://www.migdal.co.il/product/investment-provident-fund: ERR",
   "https://www.migdal.co.il/regulations/provident-funds-funds-transfer: ERR",
-  "https://my.migdal.co.il/pensionary-savings/advanced-study-funds/taxation-advanced-study-funds: ERR",
-  "http://my.migdal.co.il/mymigdal/onlinepurchase/retirementpensionsimulation: ERR"
+  "https://my.migdal.co.il/pensionary-savings/advanced-study-funds/taxation-advanced-study-funds: ERR"
  ],
  "candidates": 502,
  "docs": 502,
- "new_docs": 1,
+ "new_docs": 2,
  "index_size": 509,
- "seconds": 685
+ "seconds": 572
 }
