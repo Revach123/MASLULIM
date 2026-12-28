@@ -1,15 +1,35 @@
 {
  "legal_id": "520023185",
  "company": "הפניקס חברה לביטוח בע\"מ",
- "run": "2026-12-27T12:57:36+00:00",
+ "run": "2026-12-28T15:44:49+00:00",
  "errors": [
   "//digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx -> not_a_document",
+  "al-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx?page=1 -> not_a_document",
+  "https://digital-content.fnx.co.il/SPF/iframe-monthly-yield-components.aspx -> not_a_document",
+  "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx -> not_a_document",
+  "https://digital-content.fnx.co.il/SPF/iframe-phoenix-general-pension-yield-components.aspx -> not_a_document",
   "tps://digital-content.fnx.co.il/SPF/iframe-basic-member-pension-fund-yield-components.aspx -> not_a_document",
-  "al-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx?page=1 -> not_a_document"
+  "al-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx?page=2 -> not_a_document",
+  "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=3 -> not_a_document",
+  "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=2 -> not_a_document",
+  "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=1 -> not_a_document",
+  "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=4 -> not_a_document",
+  "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=5 -> not_a_document",
+  "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=6 -> not_a_document",
+  "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=7 -> not_a_document",
+  "https://digital-content.fnx.co.il/SPF/iframe-quarterly-yield-components-ted-yud.aspx -> not_a_document",
+  "https://digital-content.fnx.co.il/SPF/iframe-namal-markivei-tsuua.aspx -> not_a_document",
+  "https://www.fnx.co.il/SPF/לפיצויים-מרכיבי-תשואה-חני-רבעון4-24.xlsx -> 202",
+  "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx?page=8 -> not_a_document",
+  "tps://digital-content.fnx.co.il/SPF/iframe-quarterly-yield-components-ted-yud.aspx?page=10 -> not_a_document",
+  "ttps://digital-content.fnx.co.il/SPF/iframe-quarterly-yield-components-ted-yud.aspx?page=2 -> not_a_document",
+  "ttps://digital-content.fnx.co.il/SPF/iframe-quarterly-yield-components-ted-yud.aspx?page=3 -> not_a_document",
+  "ttps://digital-content.fnx.co.il/SPF/iframe-quarterly-yield-components-ted-yud.aspx?page=4 -> not_a_document",
+  "download budget reached - ממשיכים בריצה הבאה"
  ],
  "seeds": {
   "config": 0,
-  "discovered": 25,
+  "discovered": 38,
   "policy_snapshot": 4,
   "policy_snapshot_docs": 0,
   "gap_search": 0,
@@ -28,16 +48,11 @@
   ],
   "urls": []
  },
- "pages": 12,
- "pages_failed": [
-  "https://www.fnx.co.il/SPF/iframe-phoenix-general-pension-yield-components.aspx: 403",
-  "https://www.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx?page=2: 403",
-  "https://www.fnx.co.il/SPF/iframe-monthly-yield-components.aspx: 403",
-  "https://www.fnx.co.il/SPF/iframe-yield-components.aspx: 403"
- ],
- "candidates": 23,
- "docs": 20,
- "new_docs": 2,
- "index_size": 111,
- "seconds": 1290
+ "pages": 42,
+ "pages_failed": [],
+ "candidates": 425,
+ "docs": 298,
+ "new_docs": 239,
+ "index_size": 351,
+ "seconds": 2052
 }
