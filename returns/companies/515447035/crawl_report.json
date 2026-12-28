@@ -1,12 +1,28 @@
 {
  "legal_id": "515447035",
  "company": "הפניקס חח\"י קופה מרכזית לקצבה בע\"מ",
- "run": "2026-12-10T21:59:38+00:00",
+ "run": "2026-12-28T15:29:26+00:00",
  "errors": [
-  "https://www.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx -> not_a_document",
+  "//digital-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx -> not_a_document",
   "https://digital-content.fnx.co.il/SPF/iframe-phoenix-general-pension-yield-components.aspx -> not_a_document",
-  "https://www.fnx.co.il/SPF/iframe-phoenix-general-pension-yield-components.aspx -> not_a_document",
-  "https://www.fnx.co.il/SPF/iframe-basic-member-pension-fund-yield-components.aspx -> not_a_document"
+  "tps://digital-content.fnx.co.il/SPF/iframe-basic-member-pension-fund-yield-components.aspx -> not_a_document",
+  "https://digital-content.fnx.co.il/SPF/iframe-monthly-yield-components.aspx -> not_a_document",
+  "https://digital-content.fnx.co.il/SPF/iframe-quarterly-yield-components-ted-yud.aspx -> not_a_document",
+  "https://digital-content.fnx.co.il/SPF/iframe-yield-components.aspx -> not_a_document",
+  "al-content.fnx.co.il/SPF/iframe-phoenix-all-embracing-pension-yield-components.aspx?page=2 -> not_a_document",
+  "https://digital-content.fnx.co.il/SPF/iframe-namal-markivei-tsuua.aspx -> not_a_document",
+  "https://www.fnx.co.il/SPF/לפיצויים-מרכיבי-תשואה-חני-רבעון4-24.xlsx -> 202",
+  "https://digital-content.fnx.co.il/SPF/iframe-monthly-yield-components.aspx?page=2 -> not_a_document",
+  "tps://digital-content.fnx.co.il/SPF/iframe-quarterly-yield-components-ted-yud.aspx?page=10 -> not_a_document",
+  "ttps://digital-content.fnx.co.il/SPF/iframe-quarterly-yield-components-ted-yud.aspx?page=2 -> not_a_document",
+  "ttps://digital-content.fnx.co.il/SPF/iframe-quarterly-yield-components-ted-yud.aspx?page=3 -> not_a_document",
+  "ttps://digital-content.fnx.co.il/SPF/iframe-quarterly-yield-components-ted-yud.aspx?page=4 -> not_a_document",
+  "fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/markivey_tsua_keren_tet_yud_0106_17.xls -> 202",
+  "http://www.fnx.co.il/sites/docs/genery/markivey_tsua_chodshit/keren_tet_yud_q109.pdf -> 202",
+  "ttps://digital-content.fnx.co.il/SPF/iframe-quarterly-yield-components-ted-yud.aspx?page=5 -> not_a_document",
+  "ttps://digital-content.fnx.co.il/SPF/iframe-quarterly-yield-components-ted-yud.aspx?page=6 -> not_a_document",
+  "ttps://digital-content.fnx.co.il/SPF/iframe-quarterly-yield-components-ted-yud.aspx?page=7 -> not_a_document",
+  "download budget reached - ממשיכים בריצה הבאה"
  ],
  "seeds": {
   "config": 0,
@@ -22,11 +38,20 @@
   "queries": [],
   "urls": []
  },
- "pages": 10,
- "pages_failed": [],
- "candidates": 37,
- "docs": 33,
- "new_docs": 1,
- "index_size": 70,
- "seconds": 1153
+ "pages": 45,
+ "pages_failed": [
+  "https://www.fnx.co.il/SPF/: 404",
+  "https://www.fnx.co.il/gemel/child_investment/: 202",
+  "https://www.fnx.co.il/pension-savings/pensya-self-employee/: 202",
+  "https://www.fnx.co.il/pension-savings/managers-insurance/: 202",
+  "https://www.fnx.co.il/gemel/: 202",
+  "https://www.fnx.co.il/gemel/gemelhashkaa/: 202",
+  "https://www.fnx.co.il/gemel/tikon190/: 202",
+  "https://www.fnx.co.il/gemel/employee/: 202"
+ ],
+ "candidates": 284,
+ "docs": 205,
+ "new_docs": 184,
+ "index_size": 254,
+ "seconds": 2025
 }
