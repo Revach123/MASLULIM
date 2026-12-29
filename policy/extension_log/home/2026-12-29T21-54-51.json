@@ -117,6 +117,19 @@
    "seconds": 68,
    "new": [],
    "log_tail": "[520028390] sitemap policy pages: 0\n[520028390] קרנות השתלמות למורים תיכוניים, מורי סמינרים ומפקחים - חברה מנהלת בע\"מ: pages=20 docs=53 errs=5\n[crawl] new/changed docs this run: 53\n"
+  },
+  {
+   "legal_id": "520030677",
+   "name": "איילון חברה לביטוח בע\"מ",
+   "status": "ok",
+   "blocked": false,
+   "new_docs": 0,
+   "known_docs": 1,
+   "skipped": 0,
+   "meta_updates": 0,
+   "seconds": 471,
+   "new": [],
+   "log_tail": " challenge, skipping: https://www.ayalon-ins.co.il/savings/nispah_prat/\n[snapshot] bot challenge, skipping: https://www.ayalon-ins.co.il/investments\n[snapshot] bot challenge, skipping: http://validate.perfdrive.com/9173f36d92939444046c6ccf70c6d670/?ssa=b77540f1-6105-4bcc-8a18-83aa32d1f7a5&ssb=22523294849&ssc=https%3A%2F%2Fwww.ayalon-ins.co.il%2F&ssi=59a07f06-bpnz-42c2-ac5f-ef13cb72ecc2&ssk=support@shieldsquare.com&ssm=38270729673642131107752835490070&ssn=433764e9849fd5bf91320b03c2e0df777f938d14f015-fc8c-411e-b96057&sso=ffcb2b4d-1b5993c2f77f0ae24529f0adbbc8e8917e1e0d60327085cb&ssp=91569450981798531699179859206518675&ssq=12623318294217911084782942930519836117960&ssr=ODQuMTMuODEuMTY2&sst=Mozilla/5.0%20(X11;%20Linux%20x86_64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/124%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNzk5YTZkMjctNWY1Yi00YjI5LWIzMWQtMzE1ZTM1ZmJiZjQyMS0xNzk4NTgyOTQyNDAyMC0wMTQ5MGFjNzI5OTQwN2ZjM2UyMTAiLCJfX3V6bWYiOiI3ZjkwMDA4ZDE0ZjAxNS1mYzhjLTQxMWUtYmI0ZC0xYjU5OTNjMmY3N2YxLTE3OTg1ODI5NDI0MDIwLTAwNjNkOThiYzhmM2IzYTFmNjkxMCIsInJkIjoiYXlhbG9uLWlucy5jby5pbCJ9\n[520030677] איילון חברה לביטוח בע\"מ: pages=5 docs=0 errs=0\n[crawl] new/changed docs this run: 0\n"
   }
  ]
 }
