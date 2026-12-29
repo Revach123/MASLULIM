@@ -824,12 +824,18 @@
  "https://www.555.co.il/sites/default/files/Forms/Mediniut_Hatzbaa_2027.pdf": {
   "legal_id": "513910703",
   "first_seen": "2026-12-29T11:48:22+00:00",
-  "last_seen": "2026-12-29T11:48:22+00:00",
-  "file": "policy/companies/513910703/raw/513910703/3264ef7e1e4f_Mediniut_Hatzbaa_2027.pdf",
-  "sha256": "3264ef7e1e4f13c11b0dbfadcd9c2dd23a44de58cee19281863187bfc129bb76",
+  "last_seen": "2026-12-29T17:17:00.379Z",
+  "file": "policy/companies/513910703/raw/513910703/b652965da9ae_Mediniut_Hatzbaa_2027.pdf",
+  "sha256": "b652965da9ae34980c840097506de549069e73b6f3e1beeefd61d374c6c3d3c9",
   "size": 3057378,
-  "parsed_sha": "3264ef7e1e4f13c11b0dbfadcd9c2dd23a44de58cee19281863187bfc129bb76",
-  "history": [],
+  "parsed_sha": "b652965da9ae34980c840097506de549069e73b6f3e1beeefd61d374c6c3d3c9",
+  "history": [
+   {
+    "sha256": "3264ef7e1e4f13c11b0dbfadcd9c2dd23a44de58cee19281863187bfc129bb76",
+    "file": "policy/companies/513910703/raw/513910703/3264ef7e1e4f_Mediniut_Hatzbaa_2027.pdf",
+    "last_seen": "2026-12-29T11:48:22+00:00"
+   }
+  ],
   "link_text": "לצפייה",
   "source_page": "https://www.555.co.il/about/financial_reports/votes.html",
   "via": "extension",
