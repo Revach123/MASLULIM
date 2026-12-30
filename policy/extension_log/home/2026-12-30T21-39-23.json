@@ -52,6 +52,19 @@
    "seconds": 85,
    "new": [],
    "log_tail": "[514956465] search (גמל,פנסיה): 0\n[514956465] sitemap policy pages: 1\n  /מוצרים/גמל-ופנסיה/מידע-כללי-ורגולציה/הצהרה-על-מדיניות-השקעה/\n[514956465] מור גמל ופנסיה בע\"מ: pages=40 docs=68 errs=1\n[crawl] new/changed docs this run: 2\n"
+  },
+  {
+   "legal_id": "517085874",
+   "name": "איילון קופות גמל בע\"מ",
+   "status": "ok",
+   "blocked": false,
+   "new_docs": 0,
+   "known_docs": 6,
+   "skipped": 0,
+   "meta_updates": 0,
+   "seconds": 180,
+   "new": [],
+   "log_tail": "[517085874] sitemap policy pages: 0\n[snapshot] bot challenge, skipping: https://www.ayalon-ins.co.il/\n[snapshot] bot challenge, skipping: http://validate.perfdrive.com/9173f36d92939444046c6ccf70c6d670/?ssa=c532b89c-7f37-43e6-94e4-329d0ba230e1&ssb=12427247464&ssc=https%3A%2F%2Fwww.ayalon-ins.co.il%2F&ssi=0468f722-bpnz-4daa-9a93-199126b537d5&ssk=support@shieldsquare.com&ssm=92373929910996643100668857312943&ssn=71904f2f3b1c0d1dbaea559d48c064810af4101996d5-06db-400f-94d80f&sso=074c820f-e2bc953ce0f39bbcd8e82244bf5b7e8bedd75aad3c6323ef&ssp=15606586321798699184179867132235543&ssq=67507316793364793849467933196413349967697&ssr=ODQuMTMuODEuMTY2&sst=Mozilla/5.0%20(X11;%20Linux%20x86_64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/124%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAxMDE5OTZkNS0wNmRiLTQwMGYtOTIwZi1lMmJjOTUzY2UwZjMxLTE3OTg2Njc5MzMzNzEwLTAwNmVjMzFhM2FhYWNmYjFiYmQxMCIsInJkIjoiYXlhbG9uLWlucy5jby5pbCIsInV6bXgiOiI3ZmMwMDBlOWQwY2M4Ny0zZjg4LTQ1ODgtODY1Yy03M2JkZjhhYWFiZGYxLTE3OTg2Njc5MzMzNzEwLTAxNGM5ZjFiMmM3NWE5MTA5MjIxMCJ9\n[517085874] איילון קופות גמל בע\"מ: pages=2 docs=0 errs=0\n[crawl] new/changed docs this run: 0\n"
   }
  ]
 }
