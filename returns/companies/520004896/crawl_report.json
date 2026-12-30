@@ -1,7 +1,7 @@
 {
  "legal_id": "520004896",
  "company": "מגדל חברה לביטוח בע\"מ",
- "run": "2026-12-28T15:34:05+00:00",
+ "run": "2026-12-30T13:52:25+00:00",
  "errors": [],
  "seeds": {
   "config": 0,
@@ -28,9 +28,9 @@
   "https://www.migdal.co.il/regulations/taxation-pension: ERR",
   "https://my.migdal.co.il/life-insurance/supplementary-to-pension: ERR"
  ],
- "candidates": 485,
- "docs": 485,
+ "candidates": 514,
+ "docs": 514,
  "new_docs": 1,
  "index_size": 509,
- "seconds": 725
+ "seconds": 628
 }
