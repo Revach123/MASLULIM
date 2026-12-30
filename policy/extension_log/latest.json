@@ -1,7 +1,7 @@
 {
  "extension_version": "2.57.0",
  "started": "2026-12-30T18:01:29.023Z",
- "updated": "2026-12-30T18:16:29.218Z",
+ "updated": "2026-12-30T18:19:29.228Z",
  "final": false,
  "stopped": false,
  "rules_from_github": true,
@@ -30,9 +30,9 @@
  "active": [
   {
    "name": "איי. די. איי. חברה לביטוח בע\"מ - מרכיבי תשואה",
-   "page": "https://www.555.co.il/webapp/clientlogin/login.html?service=onlineform&action=3",
-   "page_no": 4,
-   "pages": 13,
+   "page": "https://www.555.co.il/financial_reports/report_31_12_23.html",
+   "page_no": 22,
+   "pages": 22,
    "step": "פותח אקורדיונים ואוסף קישורים"
   }
  ],
