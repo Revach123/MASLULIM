@@ -132,6 +132,19 @@
    "seconds": 472,
    "new": [],
    "log_tail": " challenge, skipping: https://www.ayalon-ins.co.il/savings/nispah_prat/\n[snapshot] bot challenge, skipping: https://www.ayalon-ins.co.il/investments\n[snapshot] bot challenge, skipping: http://validate.perfdrive.com/9173f36d92939444046c6ccf70c6d670/?ssa=01bcfd93-e31c-44b5-8ce2-0f5bd21b993a&ssb=39854224976&ssc=https%3A%2F%2Fwww.ayalon-ins.co.il%2F&ssi=9eb1f0fb-bpnz-471f-9206-eb71bf9443c7&ssk=support@shieldsquare.com&ssm=52328245664523859108650433444146&ssn=6f6aaf27c67e7159709683ea6372e518792a3a26c97f-4e91-4aeb-b92e08&sso=5dd359a3-cdff4982487a72d0c05a231395ffdd4a575502ca5fdde9c5&ssp=88191834311798793513179876192092442&ssq=86047455434904575191054349385822027361874&ssr=ODQuMTMuODEuMTY2&sst=Mozilla/5.0%20(X11;%20Linux%20x86_64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/124%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMTVmOWZmNDEtN2QxNy00ZTRmLWEyMmUtMWYwODhjZTQwMWQ0MS0xNzk4NzU0MzQ5NzMyMC0wMTQ2ZWNlNGFiZjIzMTBlNmQ1MTAiLCJyZCI6ImF5YWxvbi1pbnMuY28uaWwiLCJfX3V6bWYiOiI3ZjkwMDAzYTI2Yzk3Zi00ZTkxLTRhZWItYjlhMy1jZGZmNDk4MjQ4N2ExLTE3OTg3NTQzNDk3MzIwLTAwNmRlYWUwZWJjNTQwMTMyYTUxMCJ9\n[520030677] איילון חברה לביטוח בע\"מ: pages=5 docs=0 errs=0\n[crawl] new/changed docs this run: 0\n"
+  },
+  {
+   "legal_id": "520030990",
+   "name": "החברה המנהלת של מינהל קרן ההשתלמות לפקידים עובדי המנהל והשירותים בע\"מ",
+   "status": "ok",
+   "blocked": false,
+   "new_docs": 0,
+   "known_docs": 101,
+   "skipped": 116,
+   "meta_updates": 0,
+   "seconds": 79,
+   "new": [],
+   "log_tail": "[520030990] sitemap policy pages: 0\n[520030990] החברה המנהלת של מינהל קרן ההשתלמות לפקידים עובדי המנהל והשירותים בע\"מ: pages=10 docs=146 errs=1\n[crawl] new/changed docs this run: 116\n"
   }
  ]
 }
