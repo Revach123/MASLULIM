@@ -11,6 +11,7 @@
    אג"ח קונצרני -> אג"ח; Equity Funds / מניות בחו"ל / עוקב אחר מדדי מניות -> מניות), רק כשאין סתירה
    (ACC SICAV LI1165463954, LION III IE00B804LV55 - קרנות אג"ח שאינן באף מאגר).
 6. תיקון ISIN עם טעות בקידומת (repair_isin_typos) ונרמול שבר מניות > 1 (sanitize_fractions).
+7. מניות שדווחו ל-SEC כ-OTHER (ILF) מושלמות מרשימת ההחזקות (add_unlabeled_stocks), ואז קרן מניות (90%+ מניות, בלי אג"ח) נספרת כולה כמניות (complete_equity_funds).
 """
 from __future__ import annotations
 
@@ -21,9 +22,9 @@ from collections import Counter
 from pathlib import Path
 
 from .foreign_etf_reference import (
-    build_isin_fractions, classify_from_registry_names, classify_from_report_names, classify_via_openfigi_names,
+    add_unlabeled_stocks, build_isin_fractions, classify_from_registry_names, classify_from_report_names, classify_via_openfigi_names,
     collect_unclassified_foreign_isins, fetch_etf_universe, fetch_sec_etf_exposure, fetch_us_security_names,
-    official_fund_names, repair_isin_typos, sanitize_fractions,
+    complete_equity_funds, official_fund_names, repair_isin_typos, sanitize_fractions,
 )
 
 CACHE_PATH = Path(os.environ.get("FUND_CLASS_CACHE") or ".cache/fund_classification.json")
@@ -190,4 +191,9 @@ def build_foreign_fractions(source: list[dict], funds: list[dict], tag: str, cac
     print(f"[{tag}] {len(repaired)} ISIN עם טעות בקידומת המדינה (ספרת ביקורת) - סווגו לפי המתוקן: {repaired}")
     fixed = sanitize_fractions(isin_fractions, source)
     print(f"[{tag}] {len(fixed)} ISIN עם שבר מניות > 1 בקרן לא ממונפת - נורמלו: {fixed[:10]}")
+    held = {str(f.get("מספר קרן") or "").strip().upper() for f in funds}
+    relabeled = add_unlabeled_stocks(isin_fractions, sec_exposure, held)
+    print(f"[{tag}] {len(relabeled)} קרנות עם מניות שדווחו ל-SEC כ-OTHER - הושלמו מההחזקות: {relabeled}")
+    completed = complete_equity_funds(isin_fractions)
+    print(f"[{tag}] {len(completed)} קרנות מניות (90%+ מניות, בלי אג\"ח) - נספרות כולן כמניות")
     return isin_fractions, etf_universe, sec_exposure, official_names

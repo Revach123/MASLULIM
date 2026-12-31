@@ -30,6 +30,7 @@ from .derivatives_exposure import (
     is_equity_option, parse_underlying, swap_on_bond_etf, total_assets_by_key,
 )
 from .excel_io import to_ratio
+from .foreign_etf_reference import MIN_FULL_EQUITY
 from .funds_classification import fund_siveg, leverage_factor
 from .futures_notional import CONTRACT_SPECS, NON_EQUITY_ROOTS
 from .sheet_source import PCT_COL
@@ -362,7 +363,10 @@ def il_fund_equity(fund_ref: dict, exposure: dict[str, float] | None = None) -> 
     if str(fund_ref.get("סיווג ראשי") or "").startswith(NOT_EQUITY_MAINS):
         return 0.0
     from .fund_exposure_reference import fund_number_key
-    return (exposure or {}).get(fund_number_key(fund_ref.get("מספר קרן")) or "", 0.0)
+    frac = (exposure or {}).get(fund_number_key(fund_ref.get("מספר קרן")) or "", 0.0)
+    if MIN_FULL_EQUITY <= frac < 1.0 and str(fund_ref.get("סיווג ראשי") or "").startswith("מניות"):
+        return 1.0  # קרן מניות אקטיבית: היתרה מזומן תפעולי, לא השקעה אחרת (כמו complete_equity_funds)
+    return frac
 
 
 def foreign_fund_index(frac: dict, reported_name, full_name, country) -> tuple[str, str]:

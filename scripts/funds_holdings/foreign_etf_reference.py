@@ -514,6 +514,77 @@ def sanitize_fractions(isin_fractions: dict[str, dict[str, float]], source: list
     return fixed
 
 
+# קרן מניות מחזיקה תמיד מעט מזומן תפעולי ודיבידנדים לקבל, ולכן שבר המניות המדויק שלה הוא 92%-99%
+# (ACWX: 98.41%). היתרה אינה השקעה אחרת - הקרן כולה מניות, כמו קרן מחקה ישראלית שנספרת 1.
+MIN_FULL_EQUITY = 0.90
+MAX_FULL_EQUITY_BOND = 0.01   # עם אג"ח מעבר לכך - קרן מעורבת, נשארת לפי הפילוח
+MAX_FULL_EQUITY_SYNTH = 0.05  # מניות דרך נגזרים מעבר לכך (ממונפת / בחסר) - לא מעגלים
+
+
+def complete_equity_funds(isin_fractions: dict[str, dict[str, float]]) -> list[str]:
+    """קרן מניות (90%+ מניות, בלי אג"ח) -> שבר מניות 1, בכל שכבות המקור (SEC / N-PORT / Yahoo / FT).
+    בלי זה יתרת המזומן שלה מוצגת בדף ההחזקות כקרן שאינה מניות. מחזיר את ה-ISIN שהושלמו."""
+    done = []
+    for isin, frac in isin_fractions.items():
+        if (MIN_FULL_EQUITY <= (frac.get("equity") or 0.0) < 1.0
+                and abs(frac.get("bond") or 0.0) <= MAX_FULL_EQUITY_BOND
+                and (frac.get("synth") or 0.0) <= MAX_FULL_EQUITY_SYNTH):
+            isin_fractions[isin] = {**frac, "equity": 1.0, "bond": 0.0}
+            done.append(isin)
+    return done
+
+
+SEC_HOLDINGS_URL = "https://api.github.com/repos/Revach123/revach/contents/data/ETF/US/holdings/{series}.json"
+MIN_LABELED_EQUITY = 0.50  # רק קרן שרובה כבר מזוהה כמניות
+# נייר בקטגוריה OTHER שאינו מניה של חברה: קרן / סחורה / קריפטו / שטר
+_NOT_STOCK_NAME = re.compile(r"\b(?:ETF|ETN|ETC|ETP|FUNDS?|GOLD|SILVER|BITCOIN|ETHER(?:EUM)?|NOTES?|SWAP|FUTURES?|OPTIONS?)\b",
+                             re.IGNORECASE)
+
+
+def unlabeled_stock_weight(rows: list[dict]) -> float:
+    """שבר המניות שמנהל הקרן דיווח ל-SEC כ-OTHER במקום כמניה (ILF: Vale, Itau, Petrobras - ADR, 40%+
+    מהקרן): שורת OTHER עם ISIN ומשקל חיובי, שאינה קרן / סחורה / נגזר."""
+    return sum(r.get("w") or 0.0 for r in rows
+               if r.get("a") == "OTHER" and r.get("i") and (r.get("w") or 0) > 0
+               and not _NOT_STOCK_NAME.search(f"{r.get('n') or ''} {r.get('t') or ''}")) / 100
+
+
+def fetch_sec_holdings(series: str, session: requests.Session | None = None) -> list[dict]:
+    token = (os.environ.get(TOKEN_ENV) or "").strip()
+    if not token:
+        return []
+    s = session or requests.Session()
+    r = s.get(SEC_HOLDINGS_URL.format(series=series), headers={
+        "Authorization": f"Bearer {token}", "Accept": "application/vnd.github.raw"}, timeout=60)
+    r.raise_for_status()
+    return (r.json() or {}).get("rows") or []
+
+
+def add_unlabeled_stocks(isin_fractions: dict[str, dict[str, float]], sec_exposure: list[dict],
+                         held: set[str], fetch=fetch_sec_holdings) -> dict[str, float]:
+    """קרן מוחזקת (held) בלי אג"ח שרק 50%-90% ממנה מזוהה כמניות ב-SEC: מוסיף את המניות שדווחו כ-OTHER,
+    מתוך רשימת ההחזקות שלה. רק כשהתוצאה היא קרן מניות (90%+). מחזיר ISIN -> שבר חדש."""
+    out: dict[str, float] = {}
+    for rec in sec_exposure:
+        isin = _isin_key(rec.get("isin"))
+        frac = isin_fractions.get(isin) if isin in held else None
+        if not frac or not rec.get("seriesId"):
+            continue
+        eq = frac.get("equity") or 0.0
+        if (not MIN_LABELED_EQUITY <= eq < MIN_FULL_EQUITY or abs(frac.get("bond") or 0.0) > MAX_FULL_EQUITY_BOND
+                or (frac.get("synth") or 0.0) > MAX_FULL_EQUITY_SYNTH):
+            continue
+        try:
+            total = eq + unlabeled_stock_weight(fetch(rec["seriesId"]))
+        except Exception as e:  # רשת / אין קובץ החזקות - נשאר הפילוח של SEC
+            print(f"[foreign_etf] החזקות {isin} לא זמינות: {e}")
+            continue
+        if total >= MIN_FULL_EQUITY:
+            out[isin] = min(total, 1.0)
+            isin_fractions[isin] = {**frac, "equity": out[isin]}
+    return out
+
+
 def build_foreign_equity(funds: list[dict], isin_fractions: dict[str, dict[str, float]]) -> dict[str, dict[str, float]]:
     """מפתח -> {"קרן מחקה - מניות בחו\"ל": ..., "קרן מחקה - אג\"ח בחו\"ל": ...},
     לשורות "חוץ" בלבד (לא ישראליות, לא נסחרות ב-TASE - 'מספר קרן' הוא ה-ISIN
