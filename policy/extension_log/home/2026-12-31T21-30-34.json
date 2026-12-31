@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-31T21:30:34+00:00",
+ "sites": [
+  {
+   "legal_id": "510930654",
+   "name": "יחד רופאים - חברה לניהול קופות גמל בע\"מ",
+   "status": "ok",
+   "blocked": false,
+   "new_docs": 1,
+   "known_docs": 53,
+   "skipped": 0,
+   "meta_updates": 6,
+   "seconds": 633,
+   "new": [
+    "https://www.krn-rofim.co.il/wp-content/uploads/2026/12/מדיניות_השקעה_צפויה_2027_-_מסלול_S_P_500_קרן_השתלמות.pdf"
+   ],
+   "log_tail": "6%d7%a4%d7%95%d7%99%d7%94/2016_investment_policy-3/\n  https://www.krn-rofim.co.il/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%94%d7%a9%d7%a7%d7%a2%d7%94-%d7%a6%d7%a4%d7%95%d7%99%d7%94/2015_investment_policy-nostock/\n  https://www.krn-rofim.co.il/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%94%d7%a9%d7%a7%d7%a2%d7%94-%d7%a6%d7%a4%d7%95%d7%99%d7%94/2015_investment_policy/\n  https://www.krn-rofim.co.il/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%94%d7%a9%d7%a7%d7%a2%d7%94-%d7%a6%d7%a4%d7%95%d7%99%d7%94/2017_investment_policy-nostock/\n  https://www.krn-rofim.co.il/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%94%d7%a9%d7%a7%d7%a2%d7%94-%d7%a6%d7%a4%d7%95%d7%99%d7%94/2018_investment_policy/\n  https://www.krn-rofim.co.il/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%94%d7%a9%d7%a7%d7%a2%d7%94-%d7%a6%d7%a4%d7%95%d7%99%d7%94/2018_investment_policy-nostock/\n[510930654] יחד רופאים - חברה לניהול קופות גמל בע\"מ: pages=36 docs=77 errs=0\n[crawl] new/changed docs this run: 1\n"
+  }
+ ]
+}
