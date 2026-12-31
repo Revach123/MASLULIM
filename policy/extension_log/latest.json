@@ -1,7 +1,7 @@
 {
  "extension_version": "2.57.0",
  "started": "2026-12-31T19:01:29.002Z",
- "updated": "2026-12-31T19:02:26.588Z",
+ "updated": "2026-12-31T19:04:29.169Z",
  "final": false,
  "stopped": false,
  "rules_from_github": true,
@@ -24,10 +24,18 @@
   "_note_returns": "returns_rx: קבצי מרכיבי תשואה לאתרי kind=returns (מוגדרים ב-extension_sites.json מ-returns_extension בהגדרות האתר); נשמרים ב-policy/inbox/<id>/returns/"
  },
  "total_sites": 24,
- "done_sites": 1,
+ "done_sites": 2,
  "new_docs": 6,
  "skipped_complete": [],
- "active": [],
+ "active": [
+  {
+   "name": "מנורה מבטחים פנסיה וגמל בע\"מ",
+   "page": "https://www.menoramivt.co.il/funds/pension-14278",
+   "page_no": 46,
+   "pages": 119,
+   "step": "בודק אם העמוד השתנה"
+  }
+ ],
  "sites": [
   {
    "legal_id": "510930654",
@@ -99,6 +107,36 @@
     "77a30391966a_מדיניות_השקעה_צפויה_2027_-_מסלול_מניות_קופת_גמל_להשקעה.pdf",
     "a44738656b2b_מדיניות_השקעה_צפויה_2027_-_מסלול_S_P_500_קופת_גמל_להשקעה.pdf"
    ]
+  },
+  {
+   "legal_id": "511789190",
+   "name": "\"עתודות\" - קרן פנסיה לשכירים ועצמאיים בע\"מ",
+   "pages": [
+    {
+     "url": "https://atudotvatika.co.il/%d7%a0%d7%aa%d7%95%d7%a0%d7%99-%d7%94%d7%a7%d7%a8%d7%9f/",
+     "cache": "hit",
+     "links": 0,
+     "followed": [],
+     "files": 0,
+     "clicked": 0,
+     "captured": 0,
+     "selected": [],
+     "unselected_files": []
+    }
+   ],
+   "new_docs": 0,
+   "found": 0,
+   "selected": 0,
+   "had": 0,
+   "head_skip": 0,
+   "page_cache": 1,
+   "cache_hit": 1,
+   "mode": "map",
+   "errors": [],
+   "diag": [
+    "\"עתודות\" - קרן פנס: links=0 files=0 clicked=0 captured=0 selected=0"
+   ],
+   "new_files": []
   }
  ]
 }
