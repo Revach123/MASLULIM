@@ -2,46 +2,65 @@
  "year": "2027",
  "generated": "2027-01-02",
  "companies": {
+  "520023094": {
+   "complete": false,
+   "why": "tracks 0/1 (not in registry)",
+   "missing": []
+  },
   "520030941": {
    "complete": false,
    "why": "tracks 0/3 (not in registry)",
    "missing": []
   },
-  "570011767": {
-   "complete": true,
-   "why": "tracks 5/5 (not in registry)",
+  "511033060": {
+   "complete": false,
+   "why": "tracks 0/10 (not in registry)",
    "missing": []
   },
-  "510800402": {
+  "520042581": {
+   "complete": false,
+   "why": "tracks 0/10 (not in registry)",
+   "missing": []
+  },
+  "513621110": {
+   "complete": false,
+   "why": "registry 0/3",
+   "missing": [
+    "16084",
+    "16085",
+    "16086"
+   ]
+  },
+  "512008335": {
    "complete": false,
    "why": "registry 0/1",
    "missing": [
-    "383"
+    "16061"
    ]
-  },
-  "520022963": {
-   "complete": false,
-   "why": "tracks 0/1 (not in registry)",
-   "missing": []
-  },
-  "520030743": {
-   "complete": false,
-   "why": "tracks 0/1 (not in registry)",
-   "missing": []
-  },
-  "570005850": {
-   "complete": false,
-   "why": "tracks 0/2 (not in registry)",
-   "missing": []
-  },
-  "510806870": {
-   "complete": false,
-   "why": "tracks 0/6 (not in registry)",
-   "missing": []
   },
   "520029620": {
    "complete": false,
    "why": "tracks 0/3 (not in registry)",
+   "missing": []
+  },
+  "520019688": {
+   "complete": false,
+   "why": "tracks 0/1 (not in registry)",
+   "missing": []
+  },
+  "520042573": {
+   "complete": false,
+   "why": "tracks 0/3 (not in registry)",
+   "missing": []
+  },
+  "570005959": {
+   "complete": false,
+   "why": "tracks 0/3 (not in registry)",
+   "missing": []
+  },
+  "512237744": {
+   "complete": false,
+   "why": "tracks 0/98 (not in registry)",
    "missing": []
   },
   "517085874": {
@@ -49,9 +68,208 @@
    "why": "tracks 0/40 (not in registry)",
    "missing": []
   },
-  "520042607": {
+  "520028556": {
    "complete": false,
-   "why": "tracks 0/8 (not in registry)",
+   "why": "tracks 0/4 (not in registry)",
+   "missing": []
+  },
+  "520022351": {
+   "complete": false,
+   "why": "tracks 0/1 (not in registry)",
+   "missing": []
+  },
+  "512065202": {
+   "complete": false,
+   "why": "registry 0/3",
+   "missing": [
+    "15940",
+    "15941",
+    "16068"
+   ]
+  },
+  "520022963": {
+   "complete": false,
+   "why": "tracks 0/1 (not in registry)",
+   "missing": []
+  },
+  "520004078": {
+   "complete": false,
+   "why": "registry 0/2",
+   "missing": [
+    "198",
+    "8591"
+   ]
+  },
+  "570009449": {
+   "complete": true,
+   "why": "tracks 3/3 (not in registry)",
+   "missing": []
+  },
+  "512267592": {
+   "complete": false,
+   "why": "registry 0/1",
+   "missing": [
+    "16073"
+   ]
+  },
+  "512711409": {
+   "complete": false,
+   "why": "tracks 0/10 (not in registry)",
+   "missing": []
+  },
+  "514767490": {
+   "complete": false,
+   "why": "tracks 0/13 (not in registry)",
+   "missing": []
+  },
+  "520027954": {
+   "complete": false,
+   "why": "tracks 0/6 (not in registry)",
+   "missing": []
+  },
+  "513611509": {
+   "complete": false,
+   "why": "tracks 0/27 (not in registry)",
+   "missing": []
+  },
+  "511789190": {
+   "complete": false,
+   "why": "tracks 0/2 (not in registry)",
+   "missing": []
+  },
+  "512245812": {
+   "complete": false,
+   "why": "tracks 0/104 (not in registry)",
+   "missing": []
+  },
+  "511880460": {
+   "complete": false,
+   "why": "tracks 0/37 (not in registry)",
+   "missing": []
+  },
+  "512244146": {
+   "complete": false,
+   "why": "tracks 0/84 (not in registry)",
+   "missing": []
+  },
+  "510960586": {
+   "complete": true,
+   "why": "tracks 10/10 (not in registry)",
+   "missing": []
+  },
+  "570005850": {
+   "complete": false,
+   "why": "tracks 0/2 (not in registry)",
+   "missing": []
+  },
+  "520020447": {
+   "complete": false,
+   "why": "tracks 0/1 (not in registry)",
+   "missing": []
+  },
+  "570007476": {
+   "complete": false,
+   "why": "tracks 0/2 (not in registry)",
+   "missing": []
+  },
+  "520027715": {
+   "complete": false,
+   "why": "tracks 0/7 (not in registry)",
+   "missing": []
+  },
+  "520031824": {
+   "complete": false,
+   "why": "tracks 0/5 (not in registry)",
+   "missing": []
+  },
+  "520027251": {
+   "complete": false,
+   "why": "tracks 0/6 (not in registry)",
+   "missing": []
+  },
+  "510930654": {
+   "complete": true,
+   "why": "tracks 7/7 (not in registry)",
+   "missing": []
+  },
+  "520042540": {
+   "complete": false,
+   "why": "tracks 0/28 (not in registry)",
+   "missing": []
+  },
+  "520020504": {
+   "complete": false,
+   "why": "tracks 0/1 (not in registry)",
+   "missing": []
+  },
+  "510806870": {
+   "complete": false,
+   "why": "tracks 0/6 (not in registry)",
+   "missing": []
+  },
+  "520030677": {
+   "complete": false,
+   "why": "registry 0/2",
+   "missing": [
+    "8904",
+    "9688"
+   ]
+  },
+  "513026484": {
+   "complete": false,
+   "why": "tracks 0/125 (not in registry)",
+   "missing": []
+  },
+  "520030743": {
+   "complete": false,
+   "why": "tracks 0/1 (not in registry)",
+   "missing": []
+  },
+  "520042615": {
+   "complete": false,
+   "why": "tracks 0/6 (not in registry)",
+   "missing": []
+  },
+  "520028812": {
+   "complete": true,
+   "why": "tracks 1/1 (not in registry)",
+   "missing": []
+  },
+  "520004896": {
+   "complete": false,
+   "why": "tracks 0/33 (not in registry)",
+   "missing": []
+  },
+  "570024109": {
+   "complete": false,
+   "why": "registry 0/1",
+   "missing": [
+    "261"
+   ]
+  },
+  "514956465": {
+   "complete": false,
+   "why": "tracks 0/81 (not in registry)",
+   "missing": []
+  },
+  "520031659": {
+   "complete": false,
+   "why": "tracks 0/1 (not in registry)",
+   "missing": []
+  },
+  "510930670": {
+   "complete": false,
+   "why": "tracks 0/2 (not in registry)",
+   "missing": []
+  },
+  "570011767": {
+   "complete": true,
+   "why": "tracks 5/5 (not in registry)",
+   "missing": []
+  },
+  "510773922": {
+   "complete": true,
+   "why": "tracks 3/3 (not in registry)",
    "missing": []
   },
   "520023185": {
@@ -77,14 +295,78 @@
     "9578"
    ]
   },
-  "514956465": {
+  "510800402": {
    "complete": false,
-   "why": "tracks 0/81 (not in registry)",
+   "why": "registry 0/1",
+   "missing": [
+    "383"
+   ]
+  },
+  "513910703": {
+   "complete": false,
+   "why": "tracks 0/5 (not in registry)",
    "missing": []
   },
-  "520022351": {
+  "520022518": {
    "complete": false,
    "why": "tracks 0/1 (not in registry)",
+   "missing": []
+  },
+  "520005497": {
+   "complete": false,
+   "why": "tracks 0/1 (not in registry)",
+   "missing": []
+  },
+  "570009852": {
+   "complete": false,
+   "why": "tracks 0/2 (not in registry)",
+   "missing": []
+  },
+  "520028390": {
+   "complete": false,
+   "why": "tracks 0/6 (not in registry)",
+   "missing": []
+  },
+  "510927536": {
+   "complete": false,
+   "why": "registry 0/1",
+   "missing": [
+    "16065"
+   ]
+  },
+  "520030990": {
+   "complete": false,
+   "why": "tracks 0/3 (not in registry)",
+   "missing": []
+  },
+  "513452003": {
+   "complete": false,
+   "why": "tracks 0/3 (not in registry)",
+   "missing": []
+  },
+  "570002618": {
+   "complete": false,
+   "why": "tracks 0/6 (not in registry)",
+   "missing": []
+  },
+  "520028861": {
+   "complete": false,
+   "why": "tracks 0/4 (not in registry)",
+   "missing": []
+  },
+  "520032269": {
+   "complete": false,
+   "why": "tracks 0/7 (not in registry)",
+   "missing": []
+  },
+  "520034968": {
+   "complete": false,
+   "why": "tracks 0/2 (not in registry)",
+   "missing": []
+  },
+  "513173393": {
+   "complete": false,
+   "why": "tracks 0/79 (not in registry)",
    "missing": []
   },
   "515447035": {
@@ -92,9 +374,41 @@
    "why": "tracks 0/1 (not in registry)",
    "missing": []
   },
-  "513452003": {
+  "520042607": {
    "complete": false,
-   "why": "tracks 0/3 (not in registry)",
+   "why": "tracks 0/8 (not in registry)",
+   "missing": []
+  },
+  "520024647": {
+   "complete": false,
+   "why": "registry 0/1",
+   "missing": [
+    "137"
+   ]
+  },
+  "520030198": {
+   "complete": false,
+   "why": "tracks 0/1 (not in registry)",
+   "missing": []
+  },
+  "570014928": {
+   "complete": false,
+   "why": "tracks 0/7 (not in registry)",
+   "missing": []
+  },
+  "510694821": {
+   "complete": false,
+   "why": "tracks 0/1 (not in registry)",
+   "missing": []
+  },
+  "512362914": {
+   "complete": false,
+   "why": "tracks 0/7 (not in registry)",
+   "missing": []
+  },
+  "520024985": {
+   "complete": false,
+   "why": "tracks 0/6 (not in registry)",
    "missing": []
   },
   "511423048": {
@@ -105,323 +419,9 @@
     "8742"
    ]
   },
-  "514767490": {
-   "complete": false,
-   "why": "tracks 0/13 (not in registry)",
-   "missing": []
-  },
-  "512237744": {
-   "complete": false,
-   "why": "tracks 0/98 (not in registry)",
-   "missing": []
-  },
-  "510930670": {
-   "complete": false,
-   "why": "tracks 0/2 (not in registry)",
-   "missing": []
-  },
-  "570014928": {
-   "complete": false,
-   "why": "tracks 0/7 (not in registry)",
-   "missing": []
-  },
-  "511789190": {
-   "complete": false,
-   "why": "tracks 0/2 (not in registry)",
-   "missing": []
-  },
-  "570002618": {
-   "complete": false,
-   "why": "tracks 0/6 (not in registry)",
-   "missing": []
-  },
-  "510960586": {
-   "complete": true,
-   "why": "tracks 10/10 (not in registry)",
-   "missing": []
-  },
-  "520005497": {
-   "complete": false,
-   "why": "tracks 0/1 (not in registry)",
-   "missing": []
-  },
-  "520004078": {
-   "complete": false,
-   "why": "registry 0/2",
-   "missing": [
-    "198",
-    "8591"
-   ]
-  },
-  "511880460": {
-   "complete": false,
-   "why": "tracks 0/37 (not in registry)",
-   "missing": []
-  },
-  "512245812": {
-   "complete": false,
-   "why": "tracks 0/104 (not in registry)",
-   "missing": []
-  },
-  "513611509": {
-   "complete": false,
-   "why": "tracks 0/27 (not in registry)",
-   "missing": []
-  },
-  "570007476": {
-   "complete": false,
-   "why": "tracks 0/2 (not in registry)",
-   "missing": []
-  },
-  "520028390": {
-   "complete": false,
-   "why": "tracks 0/6 (not in registry)",
-   "missing": []
-  },
-  "510694821": {
-   "complete": false,
-   "why": "tracks 0/1 (not in registry)",
-   "missing": []
-  },
-  "520022518": {
-   "complete": false,
-   "why": "tracks 0/1 (not in registry)",
-   "missing": []
-  },
-  "510773922": {
-   "complete": true,
-   "why": "tracks 3/3 (not in registry)",
-   "missing": []
-  },
-  "512362914": {
-   "complete": false,
-   "why": "tracks 0/7 (not in registry)",
-   "missing": []
-  },
-  "520024647": {
-   "complete": false,
-   "why": "registry 0/1",
-   "missing": [
-    "137"
-   ]
-  },
-  "520020447": {
-   "complete": false,
-   "why": "tracks 0/1 (not in registry)",
-   "missing": []
-  },
-  "510930654": {
-   "complete": true,
-   "why": "tracks 7/7 (not in registry)",
-   "missing": []
-  },
-  "513910703": {
-   "complete": false,
-   "why": "tracks 0/5 (not in registry)",
-   "missing": []
-  },
-  "520027251": {
-   "complete": false,
-   "why": "tracks 0/6 (not in registry)",
-   "missing": []
-  },
-  "520031659": {
-   "complete": false,
-   "why": "tracks 0/1 (not in registry)",
-   "missing": []
-  },
-  "520042615": {
-   "complete": false,
-   "why": "tracks 0/6 (not in registry)",
-   "missing": []
-  },
-  "520023094": {
-   "complete": false,
-   "why": "tracks 0/1 (not in registry)",
-   "missing": []
-  },
-  "570009852": {
-   "complete": false,
-   "why": "tracks 0/2 (not in registry)",
-   "missing": []
-  },
-  "513026484": {
-   "complete": false,
-   "why": "tracks 0/125 (not in registry)",
-   "missing": []
-  },
-  "520030990": {
-   "complete": false,
-   "why": "tracks 0/3 (not in registry)",
-   "missing": []
-  },
-  "520004896": {
-   "complete": false,
-   "why": "tracks 0/33 (not in registry)",
-   "missing": []
-  },
-  "512065202": {
-   "complete": false,
-   "why": "registry 0/3",
-   "missing": [
-    "15940",
-    "15941",
-    "16068"
-   ]
-  },
-  "520034968": {
-   "complete": false,
-   "why": "tracks 0/2 (not in registry)",
-   "missing": []
-  },
-  "520030677": {
-   "complete": false,
-   "why": "registry 0/2",
-   "missing": [
-    "8904",
-    "9688"
-   ]
-  },
-  "512267592": {
-   "complete": false,
-   "why": "registry 0/1",
-   "missing": [
-    "16073"
-   ]
-  },
-  "512244146": {
-   "complete": false,
-   "why": "tracks 0/84 (not in registry)",
-   "missing": []
-  },
-  "510927536": {
-   "complete": false,
-   "why": "registry 0/1",
-   "missing": [
-    "16065"
-   ]
-  },
   "520042177": {
    "complete": false,
    "why": "tracks 0/37 (not in registry)",
-   "missing": []
-  },
-  "512008335": {
-   "complete": false,
-   "why": "registry 0/1",
-   "missing": [
-    "16061"
-   ]
-  },
-  "513621110": {
-   "complete": false,
-   "why": "registry 0/3",
-   "missing": [
-    "16084",
-    "16085",
-    "16086"
-   ]
-  },
-  "520027715": {
-   "complete": false,
-   "why": "tracks 0/7 (not in registry)",
-   "missing": []
-  },
-  "520020504": {
-   "complete": false,
-   "why": "tracks 0/1 (not in registry)",
-   "missing": []
-  },
-  "520030198": {
-   "complete": false,
-   "why": "tracks 0/1 (not in registry)",
-   "missing": []
-  },
-  "570024109": {
-   "complete": false,
-   "why": "registry 0/1",
-   "missing": [
-    "261"
-   ]
-  },
-  "520042540": {
-   "complete": false,
-   "why": "tracks 0/28 (not in registry)",
-   "missing": []
-  },
-  "520028861": {
-   "complete": false,
-   "why": "tracks 0/4 (not in registry)",
-   "missing": []
-  },
-  "513173393": {
-   "complete": false,
-   "why": "tracks 0/79 (not in registry)",
-   "missing": []
-  },
-  "520028556": {
-   "complete": false,
-   "why": "tracks 0/4 (not in registry)",
-   "missing": []
-  },
-  "570009449": {
-   "complete": true,
-   "why": "tracks 3/3 (not in registry)",
-   "missing": []
-  },
-  "520024985": {
-   "complete": false,
-   "why": "tracks 0/6 (not in registry)",
-   "missing": []
-  },
-  "520042581": {
-   "complete": false,
-   "why": "tracks 0/10 (not in registry)",
-   "missing": []
-  },
-  "511033060": {
-   "complete": false,
-   "why": "tracks 0/10 (not in registry)",
-   "missing": []
-  },
-  "520028812": {
-   "complete": true,
-   "why": "tracks 1/1 (not in registry)",
-   "missing": []
-  },
-  "520019688": {
-   "complete": false,
-   "why": "tracks 0/1 (not in registry)",
-   "missing": []
-  },
-  "570005959": {
-   "complete": false,
-   "why": "tracks 0/3 (not in registry)",
-   "missing": []
-  },
-  "520027954": {
-   "complete": false,
-   "why": "tracks 0/6 (not in registry)",
-   "missing": []
-  },
-  "520031824": {
-   "complete": false,
-   "why": "tracks 0/5 (not in registry)",
-   "missing": []
-  },
-  "520032269": {
-   "complete": false,
-   "why": "tracks 0/7 (not in registry)",
-   "missing": []
-  },
-  "520042573": {
-   "complete": false,
-   "why": "tracks 0/3 (not in registry)",
-   "missing": []
-  },
-  "512711409": {
-   "complete": false,
-   "why": "tracks 0/10 (not in registry)",
    "missing": []
   }
  }
