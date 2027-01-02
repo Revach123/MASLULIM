@@ -1,7 +1,7 @@
 {
  "legal_id": "515447035",
  "company": "הפניקס חח\"י קופה מרכזית לקצבה בע\"מ",
- "taken": "2027-01-01T13:03:28+00:00",
+ "taken": "2027-01-02T11:45:37+00:00",
  "pages": {
   "https://www.fnx.co.il/pension-savings/iec-pension/": {
    "product": "פנסיה",
@@ -970,9 +970,18 @@
    "product": "פנסיה",
    "status": 200,
    "method": "browser",
-   "text_hash": null,
-   "text_head": "",
-   "items": []
+   "text_hash": "7fb614c00de0e92cb7305e1f1cece3f55e261440",
+   "text_head": "משהו השתבש אנא נסו שנית במועד מאוחר יותר או פנו למוקד שירות הלקוחות *3455 אבטחת מידע מדיניות פרטיות תנאי שימוש כל הזכויות שמורות להפניקס 2023",
+   "items": [
+    {
+     "text": "מדיניות פרטיות",
+     "href": "https://error.fnx.co.il/privacy",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    }
+   ]
   },
   "https://www.fnx.co.il/SPF/iframe-the-expected-investment-policy-2024.aspx": {
    "product": "פנסיה",
@@ -10458,7 +10467,7 @@
    "items": [
     {
      "text": "(iframe)",
-     "href": "https://static.glassix.com/widget/conversations/e7bdbbae-c1ff-4047-9468-beb6a0f4a3f3?conversational-flow-id=224efc21-7e9c-45cc-8fd8-1b5f2bd806b2&culture=he-IL&default-department-id=90741d7a-0786-4763-a958-90082e8cb8df&h=&has-had-conversations=false&host-origin=https%3A%2F%2Fcdn.glassix.com&host-page-title=Glassix%20Chat&is-embedded=true&loaderBg=%23111C3F&snippet-id=aCrcNNrXAG0gjuBLE4Ee&unique-identifier=3eb21fd4-194e-4b9f-9e54-e820336a243a&w=&was-unique-identifier-provided=false",
+     "href": "https://static.glassix.com/widget/conversations/e7bdbbae-c1ff-4047-9468-beb6a0f4a3f3?conversational-flow-id=224efc21-7e9c-45cc-8fd8-1b5f2bd806b2&culture=he-IL&default-department-id=90741d7a-0786-4763-a958-90082e8cb8df&h=&has-had-conversations=false&host-origin=https%3A%2F%2Fcdn.glassix.com&host-page-title=Glassix%20Chat&is-embedded=true&loaderBg=%23111C3F&snippet-id=aCrcNNrXAG0gjuBLE4Ee&unique-identifier=37192558-bf33-464a-a817-42c037c5051c&w=&was-unique-identifier-provided=false",
      "year": null,
      "iframe": true,
      "doc": false,
@@ -10572,9 +10581,18 @@
    "product": null,
    "status": 200,
    "method": "browser",
-   "text_hash": null,
-   "text_head": "",
-   "items": []
+   "text_hash": "7fb614c00de0e92cb7305e1f1cece3f55e261440",
+   "text_head": "משהו השתבש אנא נסו שנית במועד מאוחר יותר או פנו למוקד שירות הלקוחות *3455 אבטחת מידע מדיניות פרטיות תנאי שימוש כל הזכויות שמורות להפניקס 2023",
+   "items": [
+    {
+     "text": "מדיניות פרטיות",
+     "href": "https://error.fnx.co.il/privacy",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    }
+   ]
   },
   "https://www.fnx.co.il/SPF/iframe-the-expected-investment-policy-2011.aspx": {
    "product": null,
@@ -10597,9 +10615,18 @@
    "product": null,
    "status": 200,
    "method": "browser",
-   "text_hash": null,
-   "text_head": "",
-   "items": []
+   "text_hash": "7fb614c00de0e92cb7305e1f1cece3f55e261440",
+   "text_head": "משהו השתבש אנא נסו שנית במועד מאוחר יותר או פנו למוקד שירות הלקוחות *3455 אבטחת מידע מדיניות פרטיות תנאי שימוש כל הזכויות שמורות להפניקס 2023",
+   "items": [
+    {
+     "text": "מדיניות פרטיות",
+     "href": "https://error.fnx.co.il/privacy",
+     "year": null,
+     "iframe": false,
+     "doc": false,
+     "internal": true
+    }
+   ]
   }
  }
 }
